@@ -8,14 +8,14 @@ refreshed from the public iTunes lookup API by `python3 tools/build.py --refresh
 HUBS = [
     {
         "key": "health",
-        "desc": 'Eight focused iPhone health trackers for GLP-1, TRT, supplements, hair loss, eczema, PCOS, fatty liver and GERD. Organize logs and labs. Not medical advice.',
+        "desc": 'Seven focused iPhone health trackers for GLP-1, supplements, hair loss, eczema, PCOS, fatty liver and GERD. Organize logs and labs. Not medical advice.',
         "slug": "health",
         "name": "Health",
         "title": "Health tracking apps",
         "h1": "Health apps for <em>one condition</em> at a time.",
-        "eyebrow": "Health · 8 apps",
-        "meta": "Eight focused iPhone apps for GLP-1, TRT, supplements, hair loss, eczema, PCOS, fatty liver and GERD. They organize your logs, explain your own lab numbers and prepare you for appointments. Not medical advice.",
-        "short": "Trackers for GLP-1, TRT, supplements, hair loss, eczema, PCOS, fatty liver and reflux.",
+        "eyebrow": "Health · 7 apps",
+        "meta": "Seven focused iPhone apps for GLP-1, supplements, hair loss, eczema, PCOS, fatty liver and GERD. They organize your logs, explain your own lab numbers and prepare you for appointments. Not medical advice.",
+        "short": "Trackers for GLP-1, supplements, hair loss, eczema, PCOS, fatty liver and reflux.",
         "intro": [
             "Each app here is built around one condition or routine. They keep your symptoms, doses, meals and lab results in one private record, explain the numbers on your own reports in plain language, and turn months of notes into a short summary you can bring to an appointment.",
             "They do not diagnose, prescribe or replace your clinician. AI answers are grounded in published guidance from bodies such as the FDA, NIH and Mayo Clinic, and every app page lists what the app does not do.",
@@ -28,7 +28,7 @@ HUBS = [
             ("Is my health data shared?",
              "Most of the trackers keep your record on your iPhone and need no account. Where a feature uses a cloud AI model, the app's page explains what is sent and when. Each app's privacy label is also listed on its App Store page."),
             ("Which app should I start with?",
-             "Pick the one that matches your situation: JabWell for GLP-1 injections, Calibrum for testosterone therapy, StackSnap for supplements, Folik for hair loss, Salvora for eczema, Cysta AI for PCOS, Hepatica for fatty liver and Refluxora for GERD or silent reflux."),
+             "Pick the one that matches your situation: JabWell for GLP-1 injections, StackSnap for supplements, Folik for hair loss, Salvora for eczema, Cysta AI for PCOS, Hepatica for fatty liver and Refluxora for GERD or silent reflux."),
         ],
     },
     {
@@ -136,8 +136,6 @@ APPS = [
     # ── Health
     {"slug": "jabwell", "name": "JabWell", "hub": "health", "store_id": 6764151811, "guide": "best-glp1-tracker-apps-2026", "guide_title": "Best GLP-1 tracker apps 2026", "seo_title": 'JabWell: GLP-1 Tracker & AI Nurse for Ozempic, Mounjaro', "guide_seo_title": 'Best GLP-1 Tracker Apps 2026: 7 iPhone Apps Compared', "seo_desc": 'GLP-1 shot tracker for Ozempic, Wegovy, Mounjaro and Zepbound, with an AI nurse grounded in FDA guidance, side-effect logs and dose history. iPhone.', "guide_seo_desc": 'We compare 7 GLP-1 tracker apps for iPhone on injection logs, side effects, AI help, privacy and price, and say where competitors are the better pick.',
      "tagline": "GLP-1 shot tracker with an AI nurse for Ozempic, Wegovy, Mounjaro and Zepbound users.", "tag": "GLP-1"},
-    {"slug": "calibrum", "name": "Calibrum", "hub": "health", "store_id": 6765701652, "guide": "best-trt-tracker-apps-2026", "guide_title": "Best TRT tracker apps 2026", "seo_title": 'Calibrum: TRT Tracker & Testosterone Lab Decoder', "guide_seo_title": 'Best TRT Tracker Apps 2026: 7 iPhone Apps Compared', "seo_desc": 'TRT tracker for men on testosterone therapy: log injections, decode your labs, prepare for doctor visits and ask a cited AI coach. iPhone.', "guide_seo_desc": 'We compare 7 TRT tracker apps for iPhone on injection logs, lab tracking, AI help, privacy and price, with honest notes on where others win.',
-     "tagline": "TRT tracker that decodes your labs and helps you prepare for doctor visits.", "tag": "TRT"},
     {"slug": "stacksnap", "name": "StackSnap", "hub": "health", "store_id": 6761888709, "guide": "best-supplement-tracker-apps-2026", "guide_title": "Best supplement tracker apps 2026", "seo_title": 'StackSnap: Supplement Tracker & Vitamin Label Scanner', "guide_seo_title": 'Best Supplement Tracker Apps 2026, Ranked', "seo_desc": 'Scan supplement labels, spot duplicate nutrients and over-limit doses, and see what your stack really costs per month. iPhone app.', "guide_seo_desc": 'Honest ranking of the best supplement tracker apps for iPhone: label scanning, interaction flags, cost tracking and where each app falls short.',
      "tagline": "Scan supplement labels, spot duplicate nutrients and see what your stack really costs.", "tag": "Supplements"},
     {"slug": "folik", "name": "Folik", "hub": "health", "store_id": 6766260530, "guide": "best-hair-loss-tracker-apps-2026", "guide_title": "Best hair loss tracker apps 2026", "seo_title": 'Folik: Hair Loss Tracker & Free Norwood Calculator', "guide_seo_title": 'Best Hair Loss Tracker Apps 2026: 7 Apps Compared', "seo_desc": 'Hair-loss coach with a free Norwood/Ludwig stage estimate, monthly progress photos and an AI coach that cites dermatology sources. iPhone.', "guide_seo_desc": 'We compare 7 hair loss tracker apps for iPhone on photo tracking, staging, treatment logs, AI help and price, including where others win.',

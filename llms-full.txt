@@ -1,13 +1,13 @@
 # Loveiko Labs — full site text
 
-Generated 2026-10-09 from https://loveikolabs.com. Short index: https://loveikolabs.com/llms.txt
+Generated 2026-10-15 from https://loveikolabs.com. Short index: https://loveikolabs.com/llms.txt
 
 
 ---
 
 URL: https://loveikolabs.com/
 
-# 20 iOS apps, each built to solve one problem.
+# 19 iOS apps, each built to solve one problem.
 
 Track a health condition, check an ingredient in pregnancy, value a watch, keep a Bible verse on your Lock Screen. Each Loveiko Labs app does one job well and says plainly what it can't do.
 
@@ -16,7 +16,7 @@ Track a health condition, check an ingredient in pregnancy, value a watch, keep 
 
 4.8★avg. App Store rating
 
-20apps live
+19apps live
 
 168countries
 
@@ -25,11 +25,11 @@ Track a health condition, check an ingredient in pregnancy, value a watch, keep 
 
 Every category has its own page with the apps, honest comparisons with alternatives and answers to the questions people ask most.
 
-8 apps
+7 apps
 
 ### Health
 
-Trackers for GLP-1, TRT, supplements, hair loss, eczema, PCOS, fatty liver and reflux.
+Trackers for GLP-1, supplements, hair loss, eczema, PCOS, fatty liver and reflux.
 
 2 apps
 
@@ -96,7 +96,7 @@ Fatty-liver companion that explains ALT, AST, GGT and FIB-4 against your own rep
 
 ★5.0
 
- All 20 apps 
+ All 19 apps 
 
 Buyer's guides
 ## Compare before you download.
@@ -127,7 +127,7 @@ Side-by-side rankings of the best iOS apps for one need, competitors included. W
  Best jewelry identifier apps
  Includes JewelSnap
 
- All 20 guides 
+ All 19 guides 
 
 How we build
 ## Four rules every app follows.
@@ -148,7 +148,7 @@ Most apps need no account. Records stay on your iPhone wherever a feature allows
 
 Every app is free to download on iPhone and available in 168 countries.
 
- Browse all 20 apps
+ Browse all 19 apps
  See us on the App Store ↗
 
 ---
@@ -159,7 +159,7 @@ iOS studio · since 2024
 
 # One problem, one app, one honest answer.
 
-Loveiko Labs builds focused, single-purpose iPhone apps. Each one answers one specific, real-world question clearly and points to the next step you can actually take. 20 apps are live on the App Store in 168 countries, and the catalog grows every month.
+Loveiko Labs builds focused, single-purpose iPhone apps. Each one answers one specific, real-world question clearly and points to the next step you can actually take. 19 apps are live on the App Store in 168 countries, and the catalog grows every month.
 
 The studio
 
@@ -171,7 +171,7 @@ Most apps try to do everything. We do the opposite. Every app starts with a sing
 
 Founded2024
 
-Apps live20 on iOS
+Apps live19 on iOS
 
 Available in168 countries
 
@@ -230,7 +230,7 @@ We review hub pages and guides when apps or competitors change, and the review d
 
 URL: https://loveikolabs.com/guides/
 
-Buyer's guides · 20 comparisons
+Buyer's guides · 19 comparisons
 
 # The best iOS apps for each need, ranked honestly.
 
@@ -238,9 +238,8 @@ Every guide compares the leading iPhone apps for one specific need on features, 
 
 How we research and update these pages is described in our editorial policy.
 
-### Health8 guides
+### Health7 guides
 - Best GLP-1 tracker apps
-- Best TRT tracker apps
 - Best supplement tracker apps
 - Best hair loss tracker apps
 - Best eczema tracker apps
@@ -272,7 +271,7 @@ How we research and update these pages is described in our editorial policy.
 
 URL: https://loveikolabs.com/health/
 
-Health · 8 apps
+Health · 7 apps
 
 # Health apps for one condition at a time.
 
@@ -292,16 +291,6 @@ GLP-1 shot tracker with an AI nurse for Ozempic, Wegovy, Mounjaro and Zepbound u
 New on the App Store
 
  About JabWell
- Compare alternatives
- App Store ↗
-
-### Calibrum TRT
-
-TRT tracker that decodes your labs and helps you prepare for doctor visits.
-
-★4.9
-
- About Calibrum
  Compare alternatives
  App Store ↗
 
@@ -373,8 +362,6 @@ Each guide ranks the best iOS apps for one need, explains where competitors are 
 
 ### Best GLP-1 tracker apps 2026 →
 How JabWell compares with the alternatives on features, price and limits.
-### Best TRT tracker apps 2026 →
-How Calibrum compares with the alternatives on features, price and limits.
 ### Best supplement tracker apps 2026 →
 How StackSnap compares with the alternatives on features, price and limits.
 ### Best hair loss tracker apps 2026 →
@@ -403,7 +390,7 @@ Is my health data shared?
 Most of the trackers keep your record on your iPhone and need no account. Where a feature uses a cloud AI model, the app's page explains what is sent and when. Each app's privacy label is also listed on its App Store page.
 Which app should I start with?
 
-Pick the one that matches your situation: JabWell for GLP-1 injections, Calibrum for testosterone therapy, StackSnap for supplements, Folik for hair loss, Salvora for eczema, Cysta AI for PCOS, Hepatica for fatty liver and Refluxora for GERD or silent reflux.
+Pick the one that matches your situation: JabWell for GLP-1 injections, StackSnap for supplements, Folik for hair loss, Salvora for eczema, Cysta AI for PCOS, Hepatica for fatty liver and Refluxora for GERD or silent reflux.
 
 More from the studio
 
@@ -477,7 +464,7 @@ More from the studio
 
 ## Other categories
 
-Health8 apps →Resale & Valuation4 apps →Home & Style3 apps →Mind & Faith3 apps →
+Health7 apps →Resale & Valuation4 apps →Home & Style3 apps →Mind & Faith3 apps →
 
 ---
 
@@ -569,7 +556,7 @@ More from the studio
 
 ## Other categories
 
-Health8 apps →Pregnancy & Baby2 apps →Home & Style3 apps →Mind & Faith3 apps →
+Health7 apps →Pregnancy & Baby2 apps →Home & Style3 apps →Mind & Faith3 apps →
 
 ---
 
@@ -649,7 +636,7 @@ More from the studio
 
 ## Other categories
 
-Health8 apps →Pregnancy & Baby2 apps →Resale & Valuation4 apps →Mind & Faith3 apps →
+Health7 apps →Pregnancy & Baby2 apps →Resale & Valuation4 apps →Mind & Faith3 apps →
 
 ---
 
@@ -736,7 +723,7 @@ More from the studio
 
 ## Other categories
 
-Health8 apps →Pregnancy & Baby2 apps →Resale & Valuation4 apps →Home & Style3 apps →
+Health7 apps →Pregnancy & Baby2 apps →Resale & Valuation4 apps →Home & Style3 apps →
 
 ---
 
@@ -1029,10 +1016,6 @@ More from the studio
 
 ## Related Loveiko Labs apps
 
-### Calibrum →
-
-Sister app for men on TRT. Same coaching philosophy — track, learn, ask better questions of your prescriber.
-
 ### StackSnap →
 
 Supplement stack auditor. Useful for GLP-1 users adding electrolytes, protein, fiber, or vitamins — flags interactions and redundancy.
@@ -1292,551 +1275,6 @@ Not a substitute for your prescriber. No app on this list is a prescribing servi
 Drug trademark notices. Ozempic®, Wegovy®, Rybelsus®, Saxenda®, Victoza® are registered trademarks of Novo Nordisk A/S. Mounjaro®, Zepbound®, Trulicity® are registered trademarks of Eli Lilly and Company. JabWell is not affiliated with, endorsed by, or sponsored by Novo Nordisk A/S, Eli Lilly and Company, the U.S. Food and Drug Administration (FDA), or any pharmaceutical manufacturer. Brand names are used solely in nominative reference to identify medications that users track with these apps.
 
 App Store is a trademark of Apple Inc. All other trademarks belong to their respective owners.
-
----
-
-URL: https://loveikolabs.com/apps/calibrum/
-
-iOS App · AI Health · TRT Companion
-
-# Calibrum — an AI TRT coach that helps you understand your labs and prepare for your doctor
-
-Built for men on prescribed testosterone replacement therapy. AI Hormone Coach grounded in publicly available Endocrine Society, AUA, and AAFP guidelines. Lab Snap decodes your LabCorp or Quest PDF. E2 symptom triage when you do not know if the bloat is from estradiol or something else. Doctor visit prep PDF so you walk into urology with a real summary, not a vague "I don't feel great." Free Vermeulen Free T calculator — no paywall.
-
- ★★★★★ 4.9 on the App Store
-
- Download on the App Store
- See how it works
-
-iPhone · iOS 17.0+ · 7-day free trial · $4.99/wk or $49.99/yr · Free Testosterone Calculator permanently free, no subscription required
-
-Overview
-
-## What is Calibrum?
-
-Calibrum is an educational companion app for adult men with clinically diagnosed low testosterone who are managing prescribed TRT under physician supervision.
-
-It is not a medical device. It does not prescribe medication, recommend dose changes, or replace consultation with your urologist, endocrinologist, or primary care provider. It is a tool that sits between your quarterly appointments — when you are alone with your hormones and your prescriber is not available — and surfaces educational context grounded in clinical guidelines so the conversation with your provider is more informed, not replaced.
-
-What it is not. Calibrum is not built for bodybuilders, enhanced athletes, off-label cycling, or grey-market testosterone sourcing. The AI Hormone Coach is grounded in publicly available content from the Endocrine Society, the American Urological Association (AUA), AAFP TRT monographs, and peer-reviewed clinical research — not bodybuilding forums or enhanced-athlete research. If you are running a non-medical protocol, there are other apps for that.
-
-Every Coach answer cites the underlying guideline: Endocrine Society 2018 clinical practice guidelines, AUA testosterone evaluation and management algorithms, AAFP TRT monographs. Plain English. Plain English, with sources.
-
-Audience
-
-## Who Calibrum is built for
-
-### First year on TRT
-
-The first year often brings lab results that are hard to read, and appointments are short. Calibrum surfaces what typical first-year numbers look like, prepares you for the appointments, and gives you a coach to ask the questions you would otherwise text a friend on Reddit.
-
-### Telehealth TRT patients
-
-Telehealth TRT is often very efficient at prescribing and not so efficient at education between visits. Patients of Hone Health, Hims, Maximus, Marek Health, TRT Nation, Defy Medical, and others use Calibrum as an independent education layer — we are not affiliated with any clinic.
-
-### Questions about E2 you want to raise
-
-"Your E2 is in range" can hide a lot. The E2 Symptom Triage surfaces published symptom patterns against your numeric values so you walk into the next appointment with specific questions instead of vague complaints.
-
-### Curious whether you're even a TRT candidate
-
-Use the free Vermeulen Free T calculator with a recent total testosterone and SHBG lab to see where your Free T actually lands. No subscription needed for the calculator. Take the number to your primary care provider for a real conversation.
-
-### Tired of five-minute appointments
-
-Doctor Visit Prep PDF means you arrive with a structured 90-day summary and specific questions. It gives you and your prescriber a shared starting point.
-
-Capabilities
-
-## Six things Calibrum does
-
-- AI Hormone Coach (24/7 with cited sources). Ask whether your libido drop is from high E2 or low T at the end of the week, whether bloating on week six is typical, or what hematocrit above 54% means clinically. Every answer cites Endocrine Society 2018 guidelines, AUA testosterone deficiency algorithms, AAFP monographs, or peer-reviewed studies. The coach does not diagnose, prescribe, or recommend dose changes.
-
-- Lab Snap and Decode. Photograph your LabCorp or Quest PDF — or import it directly. On-device OCR plus AI vision extracts every marker: Total Testosterone, Free Testosterone, SHBG, Estradiol (E2 sensitive assay recommended), Hematocrit, Hemoglobin, PSA, and more. You review every extracted value before saving. Trends plot automatically across panels with reference range bands. Lab images never stored on servers.
-
-- E2 Symptom Triage. Log symptoms — bloat, nipple sensitivity, mood swings, libido changes, joint pain, water retention, headache. The triage system pattern-matches against published high-E2 vs low-E2 vs unrelated-to-E2 symptom profiles, weighted against your most recent measured E2 value and estimated medication timing curve. Output is a triage summary you take to your prescriber — not a recommendation to adjust anastrozole yourself.
-
-- Doctor Visit Prep PDF. Before each urology or endocrinology appointment, Calibrum auto-generates a one- to two-page PDF covering the last 90 days: dose history, symptom trends, lab summaries with trend charts, and three to five personalized questions based on what your data shows. Walk in with a brief, not a vague "I don't feel great."
-
-- Free Testosterone Calculator (permanently free). Calculates Free T and Bioavailable T using the Vermeulen formula — the gold-standard equation derived from Total T, SHBG, and albumin lab values. No subscription required. No data sent anywhere. Essential information that should not be locked behind a paywall.
-
-- Smart Bloodwork Timing. Changed your testosterone dose six weeks ago? Started anastrozole at 0.25mg every other day? Calibrum calculates when your levels likely stabilize based on the medication's published half-life and recommends when to retest. Stop guessing whether your next blood draw is too early to be meaningful.
-
-Supported medications and protocols. Injectable testosterone cypionate (Depo-Testosterone® and generics), enanthate, propionate, undecanoate (Aveed®). IM weekly, twice-weekly, SubQ daily, alternate-day. Topical gels including AndroGel®, Testim®, Fortesta®. Pellets (Testopel®). Oral testosterone undecanoate (Jatenzo®, Kyzatrex®). Ancillary medications: anastrozole (Arimidex® and generics), exemestane (Aromasin®), hCG, enclomiphene, and others. Calibrum is not affiliated with, endorsed by, or sponsored by AstraZeneca, Pfizer, AbbVie, Endo Pharmaceuticals, Clarus Therapeutics, Marius Pharmaceuticals, or any pharmaceutical manufacturer. Brand names are used solely to identify medications.
-
-Workflow
-
-## How to decode your TRT lab results with Calibrum
-
-You got back your LabCorp or Quest panel. Your Total T is 743 ng/dL. Your SHBG is 18. Your E2 is 41 pg/mL. You feel bloated and your libido is down. Here is the framework — and how Calibrum works through each step.
-
-- Identify the six markers that matter for TRT.Total Testosterone (ng/dL), Free Testosterone (pg/mL), SHBG (nmol/L), Estradiol E2 — ideally sensitive assay (pg/mL), Hematocrit (%), PSA (ng/mL). These are the primary decision drivers per Endocrine Society and AUA TRT monitoring protocols. Lab Snap extracts all of them automatically from your PDF.
-
-- Read Total T in context.Total T is the headline number but not the full story. Endocrine Society defines hypogonadism at Total T below 264 ng/dL on at least two morning measurements. On TRT, most clinical protocols aim for trough Total T in the 500–800 ng/dL band. Timing matters — trough draw (just before next dose) shows your lowest level; most prescribers order trough. Calibrum tracks this automatically across all your panels.
-
-- Calculate Free Testosterone using Vermeulen.Free T is the biologically active fraction. Direct Free T measurement by analog immunoassay is notoriously unreliable. The Endocrine Society guideline recommends the Vermeulen calculation from Total T, SHBG, and albumin. Use Calibrum's permanently free Vermeulen calculator. If your Total T is 743 and SHBG is 18 with normal albumin (4.3 g/dL), the Vermeulen calculation puts Free T at roughly 22 ng/dL (about 220 pg/mL).
-
-- Check SHBG in context.SHBG determines how much testosterone is bound versus free. Low SHBG (below 20 nmol/L) means more Free T relative to Total T — typical for many TRT patients. High SHBG (above 60 nmol/L) means less Free T relative to Total T; high-SHBG patients may benefit from more frequent injection schedules. The meaningful interpretation depends on your symptom picture and Free T calculation together.
-
-- Check E2 with the right assay.Use Estradiol "ultrasensitive" by LC-MS/MS or sensitive ECLIA — not the standard immunoassay designed for women's reproductive ranges. E2 of 41 pg/mL combined with mild bloating and nipple sensitivity is a pattern that warrants a conversation with your prescriber. Aggressively suppressing E2 with anastrozole below 20 pg/mL often causes joint pain, lipid changes, and sexual dysfunction. The Endocrine Society guideline does not endorse routine anastrozole use in standard TRT. Use Calibrum's E2 Symptom Triage for a structured pattern-matching output before your appointment.
-
-- Monitor Hematocrit and PSA on schedule.Hematocrit above 54% is the Endocrine Society thrombotic-risk threshold — Lab Snap flags it with an explicit warning. Above 54%, options are blood donation, dose reduction, or pause — all under prescriber direction. For PSA: the AUA algorithm flags a rise of more than 1.4 ng/mL within 12 months for urology consult. Trend matters more than absolute value. These markers are the primary reason to do follow-up bloodwork on schedule.
-
-Comparison
-
-## Calibrum vs TRT Plus vs MyTRT App vs TRT Tracker vs TRT Monitor
-
-An honest side-by-side. Calibrum is one of several serious TRT apps. Each has a different strength. We make Calibrum and disclose that here.
-
- | Feature | Calibrum | TRT Plus | MyTRT App | TRT Tracker | TRT Monitor
-
- | Injection tracking + site rotation | ✓ | ✓ | ✓ | ✓ | ✓
-
- | Lab PDF OCR extraction | ✓ | ✓ (15 images at once) | ✓ (55+ markers) | — | —
-
- | Free T calculator (Vermeulen) | ✓ free tier | ✓ paid (+ 3 other methods) | — | — | —
-
- | 24/7 AI Hormone Coach with cited sources | ✓ | partial (knowledge base) | partial (wellness summaries) | — | —
-
- | E2 symptom triage | ✓ | — | — | — | —
-
- | Doctor visit prep PDF with questions | ✓ | — | — | partial | ✓
-
- | Pharmacokinetic dose curve (Testimator) | partial | ✓ (Testimator + dynamic ranges) | ✓ | — | —
-
- | Responder-type classification | — | ✓ | — | — | —
-
- | Clinical-TRT focus (not bodybuilding) | ✓ | mixed (also targets athletes) | ✓ | ✓ | ✓
-
- | Local-only data, no account required | ✓ | partial | — | ✓ | partial
-
- | Price | $4.99/wk · $49.99/yr · Free Vermeulen tier | Free + in-app purchases | Subscription | Subscription | Free + IAP
-
-Honest read. TRT Plus is the most feature-packed and the closest competitor in raw functionality — more Free T calculation methods (Vermeulen plus Mazer, Södergård, Zakharov) and the Testimator pharmacokinetic predictor with dynamic reference ranges. MyTRT App has the strongest pure lab-scan feature (55+ biomarkers). TRT Tracker and TRT Monitor are well-built simpler trackers. Calibrum is the only one with a 24/7 AI Hormone Coach that cites clinical guidelines on every reply plus an E2 symptom triage system, and the only one that puts the Vermeulen calculator in a permanently free tier.
-
-In practice
-
-## Situations where Calibrum helps
-
-Illustrative examples of how the features fit into a day, not user reviews.
-
-### First three months on TRT — the "is this normal" phase
-
-Marcus started testosterone cypionate 100mg weekly eight weeks ago. His follow-up panel came back with Total T at 743 ng/dL, SHBG 18, E2 41 pg/mL sensitive assay. His prescriber's portal says "all values reviewed, no concerns." He feels mildly bloated and has slight nipple sensitivity. He opens Calibrum, runs the E2 Symptom Triage, and gets a structured summary: pattern suggests elevated E2 relative to symptoms, not clearly requiring intervention, but worth discussing at next appointment. He uses the Doctor Visit Prep PDF with the three auto-generated questions about E2 management. His next call is more focused because he has specific questions.
-
-### Telehealth TRT patient — education gap between prescriptions
-
-David is a Hone Health patient. The protocol was set quickly and efficiently. Between quarterly reviews he has questions: why is his libido better mid-week than on injection day? Should his E2 be measured with a sensitive assay? What does a Vermeulen Free T of 14 ng/dL mean for his symptoms? He types these into the AI Hormone Coach at 11pm. Every answer cites whether it comes from the Endocrine Society guideline, AUA algorithm, or AAFP monograph. He is not getting medical advice — he is getting the vocabulary and guideline context to have a real conversation with his prescriber at the next check-in.
-
-### Hematocrit watch — catching the 54% threshold before it catches you
-
-James is a 48-year-old on TRT for three years. His baseline hematocrit was 42%. Six months in it climbed to 49%. He started logging bloodwork in Calibrum. When his latest draw comes in at 52%, Lab Snap flags it with the Endocrine Society 54% thrombotic-risk threshold reference and shows the trend chart. He does not wait for the quarterly call — he contacts his prescriber the same day. They schedule a blood donation and retest. He avoids the intervention that happens when patients wait until the number crosses the threshold.
-
-Pricing
-
-## Simple pricing, with a free tier that isn't a trick
-
-### Free tier
-
-$0 / forever
-
-- Vermeulen Free T calculator
-
-- Bioavailable T calculation
-
-- No subscription required
-
-- No data sent anywhere
-
-### Weekly
-
-$4.99 / week
-
-- 7-day free trial
-
-- AI Hormone Coach (24/7)
-
-- Lab Snap PDF decoder
-
-- E2 Symptom Triage
-
-- Smart Bloodwork Timing
-
-### Annual
-
-$49.99 / year
-
-- ~$0.96/week — saves 80%+ vs weekly
-
-- All subscription features
-
-- Doctor Visit Prep PDF
-
-- Apple Health integration
-
-- 7-day free trial included
-
-Trial auto-converts to paid billing unless cancelled at least 24 hours before it ends. All cancellation is handled by Apple in Settings → Apple ID → Subscriptions. The Free Testosterone Calculator works permanently in the free tier regardless of subscription status.
-
-Questions
-
-## Frequently asked questions
-
-Who is Calibrum built for?
-
-Adult men with clinically diagnosed low testosterone managing prescribed TRT under physician supervision. Patients of conventional urology and endocrinology practices, plus telehealth TRT providers (Hone Health, Hims, Maximus, Marek Health, TRT Nation, Defy Medical, and others). Men curious whether they are TRT candidates can use the free Vermeulen Free T calculator without subscribing. Not built for bodybuilders, enhanced athletes, off-label cycling, or grey-market testosterone sourcing.
-
-Is Calibrum a medical device?
-
-No. Calibrum is an educational companion app. It does not diagnose, prescribe, treat, or recommend dose changes. It surfaces publicly available clinical guidelines from the Endocrine Society, AUA, and AAFP and helps you prepare for conversations with your prescriber. All medical decisions belong to you and your physician.
-
-Will Calibrum tell me to raise or lower my testosterone dose?
-
-No. Calibrum does not recommend dose changes under any circumstances. Dose decisions involve labs, symptoms, comorbidities, and physician judgment that no app can responsibly substitute for. What Calibrum does is surface trend patterns, symptom-vs-lab correlations, and guideline-based context so your prescriber appointment is more productive.
-
-Does Calibrum replace my doctor?
-
-No. The AI Hormone Coach is an education and reference layer, not a medical provider. It cites the same clinical guidelines your endocrinologist or urologist references but it is not licensed to diagnose, prescribe, or treat. For any actual medical decision — starting TRT, adjusting dose, adding anastrozole, addressing hematocrit, managing PSA changes — consult your prescriber.
-
-What does the AI Hormone Coach actually do?
-
-The Coach answers TRT-related questions 24/7 using publicly available clinical guidance. Every reply cites the underlying source — Endocrine Society 2018 clinical practice guideline (Bhasin et al.), AUA testosterone deficiency evaluation algorithms, AAFP TRT monographs, FDA prescribing information for testosterone products and ancillaries, or peer-reviewed studies. The Coach does not generate personalized medical advice and does not recommend dose adjustments. It surfaces what the guidelines say so you can have a more informed conversation with your prescriber.
-
-How is Calibrum different from a TRT Reddit thread?
-
-Reddit aggregates patient experiences, which is valuable for community and emotional support but inconsistent in clinical accuracy. The AI Hormone Coach cites peer-reviewed and society-published sources on every reply. Reddit is great for "did anyone else feel this way on week three" — Calibrum is built for "what does the Endocrine Society guideline say about hematocrit thresholds." Both have a place. Many users use both.
-
-How does Lab Snap extract markers from my PDF?
-
-Photograph your LabCorp or Quest report, or import the PDF directly. On-device OCR handles cleanly formatted reports. For complex multi-column or low-resolution scans, only the cropped marker region is routed through a privacy proxy to an AI vision model for text extraction. You review every extracted value before saving — nothing is auto-recorded. Supported markers include Total Testosterone, Free Testosterone, SHBG, Estradiol (E2 ultrasensitive recommended), Hematocrit, Hemoglobin, PSA, and standard CBC/CMP values.
-
-How accurate is the Lab Snap OCR?
-
-On clean LabCorp and Quest PDF reports, very high — these labs use consistent formatting. On photos with poor lighting, glare, or skewed angle, accuracy degrades. The app always shows you the extracted values before saving so you can correct any errors. Treat Lab Snap as a fast first pass, not as a substitute for visually checking your numbers.
-
-Is the Free Testosterone Calculator really free?
-
-Yes, permanently free, no subscription required. The calculator uses the Vermeulen formula — the gold-standard equation for estimating Free T and Bioavailable T from Total T, SHBG, and albumin. Enter the three values from your lab report, the calculator returns Free T and Bioavailable T in your preferred units. No data leaves your device. We put this in the free tier because Free T calculation is essential information that should not be paywalled.
-
-How does the E2 Symptom Triage actually work?
-
-You log symptoms — bloat, nipple sensitivity, mood swings, libido changes, joint pain, water retention, headache. The triage system maps your symptom pattern against published symptom profiles for high-E2 vs low-E2 vs unrelated-to-E2 conditions, weighted against your most recent measured E2 value and estimated medication timing curve. The output is a triage summary: pattern suggests high E2, pattern suggests low E2, pattern not clearly E2-related, or insufficient data. It is a starting point for the conversation with your prescriber, not a verdict.
-
-What does the Doctor Visit Prep PDF look like?
-
-A one- to two-page summary covering the last 90 days. Section 1: dose history with any changes and the protocol you are running. Section 2: symptom trend chart (energy, libido, mood, sleep, sexual function) with notable shifts highlighted. Section 3: lab summary with key markers and trend arrows. Section 4: three to five personalized questions to ask your prescriber, generated from any flagged patterns. You can export, print, or share via your phone's standard share sheet.
-
-Will Calibrum help me adjust my anastrozole dose?
-
-No, and we will not add this in future versions. Aromatase inhibitor dosing is a clinical decision that depends on your specific labs, symptoms, and physician judgment. Over-suppressing E2 with anastrozole causes its own set of problems (joint pain, lipid changes, mood issues, sexual dysfunction) that are arguably worse than mildly elevated E2. Calibrum surfaces the triage and the question set; your prescriber makes the call.
-
-What about cardiovascular and prostate risks on TRT?
-
-These are documented considerations and Calibrum surfaces published guidance on both. Hematocrit above 54% is the thrombotic risk threshold flagged in the Endocrine Society guidelines and Lab Snap triggers an explicit warning when this is exceeded. PSA trend monitoring is included with AUA prostate surveillance protocol context. For any concerning value — severe hematocrit elevation, rapid PSA velocity, chest pain, severe edema — call your prescriber or 911 immediately, regardless of what any app shows.
-
-Does Calibrum store my health data on a server?
-
-No. All your data — doses, lab values, symptom logs, lab report photos — stays locally on your device. Lab Snap occasionally routes a cropped image through a privacy proxy when on-device OCR fails on complex layouts; that image is processed and discarded, never stored or linked to your identity. No account is required. No analytics tied to identity. No data is sold.
-
-Does Calibrum work with my telehealth TRT clinic?
-
-Yes. Calibrum works as a personal tracking and education tool regardless of where your prescription comes from. Common usage patterns include patients of Hone Health, Hims, Maximus, Marek Health, TRT Nation, Defy Medical, conventional urology offices, and primary care providers. Calibrum is not affiliated with, endorsed by, or sponsored by any TRT clinic. We have zero commercial relationship with any provider.
-
-Can I use Calibrum if I'm on testosterone gel or pellets, not injections?
-
-Yes. Calibrum supports the common TRT routes — IM weekly, twice-weekly, SubQ daily, gels (AndroGel®, Testim®, Fortesta®), pellets (Testopel®), and oral options (Jatenzo®, Kyzatrex®). The Smart Bloodwork Timing calculates retest windows based on the medication's published half-life, which varies significantly across routes.
-
-Does Calibrum cover hCG?
-
-Yes, as an ancillary medication. The Smart Injection Tracker supports hCG with separate scheduling. The AI Hormone Coach can answer questions about hCG use alongside TRT based on publicly available guidance — fertility preservation, testicular atrophy considerations, dosing concepts. As with all medications, the actual dose and decision belong to your prescriber.
-
-What if I'm trying to preserve fertility on TRT?
-
-This is a real consideration — exogenous testosterone suppresses endogenous testicular function and can affect fertility. Calibrum surfaces the standard publicly available guidance on hCG, enclomiphene, and related fertility-preservation strategies, and tracks ancillary medications used for this purpose. For active fertility planning, see a reproductive endocrinologist. Calibrum does not replace that consultation.
-
-Does Calibrum integrate with Apple Health?
-
-Yes. Weight, blood pressure, and certain biomarker readings can sync from Apple Health into Calibrum's trend charts. You control what data flows in and what stays in Calibrum only. Lab values you enter manually or via Lab Snap stay in Calibrum unless you explicitly export.
-
-Is Calibrum HIPAA compliant?
-
-HIPAA applies to covered entities (providers, insurers, business associates) — not directly to consumer wellness apps that you use yourself. Practically, Calibrum keeps your data on your device, requires no account, and minimizes server-side data flow. If you choose to share a Doctor Visit Prep PDF with your prescriber, that becomes part of your medical record under their HIPAA obligations.
-
-Does Calibrum work for transgender men or gender-affirming hormone therapy?
-
-Calibrum's clinical guidance content is currently built around male hypogonadism management as defined in the Endocrine Society and AUA guidelines for cis men. The injection tracking, lab tracking, and Free T calculator work in any context, but the E2 symptom triage and clinical-context features are framed for cis male TRT. For gender-affirming care apps with community and milestone tracking, Transcapsule and similar apps may serve those use cases better.
-
-What happens after the 7-day free trial?
-
-If you do not cancel, the trial converts to your selected paid plan — $4.99/week or $49.99/year. You can cancel any time at least 24 hours before the renewal date in iPhone Settings → Apple ID → Subscriptions. After cancellation you keep access until the end of the current billing period, then the subscription features become unavailable. The Free Testosterone Calculator continues working forever in the free tier.
-
-Can I get a refund if Calibrum is not for me?
-
-App Store subscription refunds are handled by Apple, not by Calibrum directly. Request a refund through reportaproblem.apple.com or via your iPhone Settings → Apple ID → Subscriptions. Apple generally honors refund requests for subscriptions cancelled shortly after auto-renewal.
-
-## Stop guessing at your labs. Stop dreading the quarterly call.
-
- Download Calibrum on the App Store
-
-7-day free trial · then $4.99/week or $49.99/year · Free Testosterone Calculator is permanently free
-
-More from the studio
-
-## Related Loveiko Labs apps and resources
-
-### JabWell →
-
-GLP-1 tracker with AI Nurse Chat for Ozempic, Wegovy, Mounjaro, Zepbound, and compounded semaglutide. Same compliance-first approach as Calibrum, different patient population.
-
-### StackSnap →
-
-Supplement stack auditor. Useful for TRT patients who layer DHEA, zinc, magnesium, vitamin D, ashwagandha, or other supplements — flags interactions and redundancies.
-
-### Best TRT tracker apps 2026 →
-
-Full ranking of 7 TRT apps including TRT Plus, MyTRT App, TRT Tracker, TRT Monitor, and OptiPin. How Calibrum ranks and where each app wins.
-
-Calibrum is an educational companion app, not a medical device. It does not prescribe medication, recommend dose changes, diagnose conditions, or replace consultation with your prescribing physician, urologist, or endocrinologist. The AI Hormone Coach provides educational information based on publicly available clinical guidelines (Endocrine Society, AUA, AAFP) — not personalized medical advice. Do not adjust your testosterone dose, anastrozole dose, hCG dose, or any other medication based on app output without consulting your prescriber.
-
-Seek emergency care immediately for: severe chest pain, shortness of breath, or signs of stroke (call 911); severe testicular pain or sudden testicular swelling (emergency department); signs of a blood clot — sudden leg swelling/pain, severe headache, vision changes (call 911); severe allergic reaction to any medication (call 911); hematocrit above 54% on bloodwork (contact your prescriber immediately — do not donate blood or adjust dose without prescriber instruction); significant PSA elevation flagged by your lab (contact your urologist); mental health crisis or suicidal thoughts (call or text 988, Suicide and Crisis Lifeline).
-
-Testosterone is a Schedule III controlled substance in the United States. Calibrum is built exclusively for patients managing legally prescribed TRT under physician supervision. We do not support, normalize, or provide guidance for unprescribed testosterone use, grey-market sourcing, or off-label bodybuilding cycles.
-
-Calibrum is not affiliated with, endorsed by, or sponsored by the Endocrine Society, AUA, AAFP, FDA, or any clinical society — these organizations are cited as sources of publicly available guidance. Calibrum is not affiliated with any telehealth TRT provider (Hone Health, Hims, Maximus, Marek Health, TRT Nation, Defy Medical, or others), nor with any pharmaceutical manufacturer (AstraZeneca, Pfizer, AbbVie, Endo Pharmaceuticals, Clarus Therapeutics, Marius Pharmaceuticals, or others). Brand names are used solely to identify medications. This app is not intended for bodybuilders, enhanced athletes, or individuals using testosterone outside of a physician-supervised prescription.
-
----
-
-URL: https://loveikolabs.com/best-trt-tracker-apps-2026/
-
-Editorial · 2026 Ranking
-
-# Best TRT Tracker Apps 2026
-
-Seven iPhone apps for men on testosterone replacement therapy — ranked honestly, including our own with full disclosure.
-
- See the ranking
-
-At a glance
-
-Apps compared7
-CategoryHealth
- We make CalibrumIt is in this ranking. Where a competitor is the better pick, the guide says so.
-
-Overview
-
-## Seven apps that are actually worth installing
-
-If you have looked at the App Store recently for a TRT tracker, you have seen at least a dozen results that all look similar. This is the ranking of seven that are actually worth installing in 2026, what each one is genuinely best at, and which one fits which use case. We make one of these apps (Calibrum). We rank it where it deserves to be ranked.
-
-### The Short Version
-
-- Best AI Hormone Coach with cited guidelines → Calibrum (our app, disclosed)
-
-- Most feature-packed pure tracker → TRT Plus
-
-- Best pure lab-scan with most biomarkers → MyTRT App
-
-- Best simple injection log → TRT Tracker
-
-- Best free option → TRT Monitor
-
-- Best for peptide users alongside TRT → OptiPin
-
-- Best pharmacokinetic education tool → TRT Pro
-
-Detailed breakdowns below. Each section covers who the app is for, what it does well, and the honest limitations.
-
-How we judged
-
-## What we compared
-
-Across seven apps we evaluated the features that matter to a real TRT patient, not the features that look good on a landing page:
-
-- Medication coverage. Testosterone esters (cypionate, enanthate, propionate, undecanoate), gels (AndroGel®, Testim®, Fortesta®), pellets (Testopel®), oral (Jatenzo®, Kyzatrex®), and ancillaries (anastrozole/Arimidex®, exemestane/Aromasin®, hCG, enclomiphene).
-
-- Injection tracking. Site rotation visualizer, dose history, scheduling for IM weekly / twice-weekly / SubQ daily / alternate-day protocols.
-
-- Lab marker support. Total T, Free T, SHBG, Estradiol (sensitive assay), Hematocrit, Hemoglobin, PSA, and additional CBC/CMP markers.
-
-- Lab PDF OCR. Photograph or import a LabCorp/Quest PDF; does the app extract marker values reliably?
-
-- Free T calculator. Does it use the Vermeulen formula? Are other methods available? Is it free or paywalled?
-
-- AI coaching with citations. Can the app answer questions with cited clinical guidelines, or is it a passive log?
-
-- E2 symptom triage. Does the app surface symptom patterns against E2 lab values?
-
-- Doctor visit prep. Can you generate a PDF summary with specific questions to ask your prescriber?
-
-- Pharmacokinetic prediction. Peak-to-trough curve based on dose and frequency?
-
-- Privacy. Local-only data versus cloud-stored.
-
-- Audience framing. Clinical TRT focus versus mixed (TRT + enhanced athletes).
-
-None of these apps prescribe medication, recommend dose changes, diagnose conditions, or replace a prescribing physician. All of them — including ours — are companion tools.
-
-The ranking
-
-## 7 TRT tracker apps for 2026
-
-01
-
-### Calibrum — AI Hormone Coach with Clinical Citations (Our App, Full Disclosure)
-
-Disclosure. Calibrum is built by Loveiko Labs — the studio publishing this article. We rank it first because that is where the AI coaching lane honestly belongs. TRT Plus has a deeper pure-tracker feature surface and a longer track record. Calibrum adds value above the tracker layer with a 24/7 AI Hormone Coach that cites clinical guidelines, an E2 symptom triage workflow, a Doctor Visit Prep PDF generator, and a permanently free Vermeulen calculator with no subscription wall. If you want maximum pure-tracker depth, install TRT Plus. If you want coaching plus tracking with cited sources, install Calibrum. Both can run on the same phone.
-
-What it is. A TRT companion app built around a conversational AI Hormone Coach grounded in publicly available Endocrine Society 2018 clinical practice guidelines (Bhasin et al.), AUA testosterone management algorithms, AAFP TRT monographs, FDA prescribing information, and 30+ peer-reviewed studies. Every Coach reply cites its source. The tracker layer covers all common TRT medications and routes.
-
-Best for. First-year TRT patients with lots of "is this normal" questions. Patients of telehealth TRT clinics (Hone Health, Hims, Maximus, Marek Health, TRT Nation, Defy Medical) who need an independent education layer. Long-term TRT patients who want to bring clear E2 symptom notes to their prescriber. Men who want to understand their Free T number before seeing a doctor (free Vermeulen calculator, no paywall).
-
-Strengths. 24/7 conversational AI Coach with cited Endocrine Society/AUA/AAFP guidance on every reply. E2 symptom triage as a workflow (pattern-matched against published high-E2/low-E2/unrelated profiles, weighted against your most recent E2 lab). Doctor Visit Prep PDF with 3–5 personalized questions auto-generated from your data. Vermeulen Free T calculator permanently free, no subscription required. Local-only data, no account.
-
-Limitations. Newer than TRT Plus (released May 2026), smaller installed base, fewer App Store reviews. Only one Free T calculation method (Vermeulen) — TRT Plus offers four. Less mature pharmacokinetic prediction than TRT Plus's Testimator. Audience framing is strictly clinical TRT, which is a feature for patients but a limitation if you want enhanced-athlete content. Not a medical device; does not prescribe, recommend dose changes, or diagnose.
-
-Calibrum overview on Loveiko Labs
-
-02
-
-### TRT Plus — Most Feature-Packed Pure Tracker
-
-What it is. TRT Plus is the longest-running and most feature-rich TRT app on iOS. Multi-method Free T calculation (Vermeulen plus Mazer, Södergård, Zakharov), the Testimator pharmacokinetic predictor with dynamic reference ranges, bloodwork OCR for up to 15 images at once via OpenAI vision, E2 modulator profiles for 23 compounds, responder-type classification, and pathology partner integration in the US and Australia.
-
-Best for. Analytical users who want the deepest possible feature surface. Patients comfortable in dense data interfaces who want to cross-check Free T across multiple formulas. Users who care about peak-to-trough modeling and responder classification.
-
-Strengths. Four Free T calculation methods. Testimator PK predictor. E2 modulator knowledge base with 23 research-backed entries citing Bhasin et al. (2018), Sniderman et al. (2021), and other peer-reviewed sources. Bulk lab upload (up to 15 images). Pathology partner integration. Large installed base since 2023.
-
-Limitations. The breadth of features makes it less approachable for new TRT patients who just want a clean injection log and a coach. No 24/7 conversational AI Coach in the same way Calibrum has — TRT Plus has an excellent knowledge base and AI correlations, but it is more reference-oriented than conversational. Audience framing skews toward "TRT + enhanced athletes" rather than strictly clinical TRT.
-
-TRT Plus on the App Store
-
-03
-
-### MyTRT App — Best Pure Lab Scanner (55+ Biomarkers)
-
-What it is. MyTRT App (App Store ID 6745529127) launched in 2025–2026 with the strongest pure lab-scan feature in the category. AI scans extract 55+ biomarkers across testosterone, CBC, metabolic, thyroid, liver, kidney, and electrolyte panels. Glassmorphism "Gentleman" UI theme. Daily wellness check-ins with energy/mood/libido/sleep scoring.
-
-Best for. Users who care about comprehensive bloodwork tracking beyond the standard TRT panel — full metabolic, thyroid, lipid, kidney function. Patients who want home-screen widgets showing next dose and latest lab snapshot. Users who enjoy a polished daily-engagement UX.
-
-Strengths. 55+ biomarker support — the deepest of any TRT app. AI lab scans powered by Gemini with reference range bands and per-marker trend charts. Pharmacokinetic predicted testosterone curve with adjustable half-life. Dose calendar heatmap. Apple Calendar integration for reminders.
-
-Limitations. No deep conversational AI Hormone Coach. No E2 symptom triage workflow. Free tier limited to one vial and one supplement; full feature surface requires subscription. Free scan limit (5 per month on free tier).
-
-MyTRT App on the App Store
-
-04
-
-### TRT Tracker — Best Simple Injection Log
-
-What it is. TRT Tracker (App Store ID 6747364258) is the no-frills injection tracker that does the basics well. All TRT methods supported (injections, gels, patches, pellets, oral). Visual body map for site rotation. Custom reminders. Marker tracking for Total T, Free T, SHBG, E2, PSA, Hematocrit. Correlation analysis between protocol adjustments and bloodwork changes.
-
-Best for. Users who want a clean, focused injection log without AI features, coaching, or analytical depth. Patients who track on paper now and want a simple digital replacement. Privacy-conscious users who do not want to register an account.
-
-Strengths. Clean focused UX. Multi-route support. Visual body map. Reliable reminders. Honest reference-range tracking.
-
-Limitations. No AI Coach. No lab PDF OCR. No E2 triage. No Free T calculator. No doctor-visit PDF prep. Designed as a tracker, not a coach.
-
-TRT Tracker on the App Store
-
-05
-
-### TRT Monitor — Best Free Web-Based Tracker
-
-What it is. TRT Monitor (trtmonitor.com) is a free web app built for TRT. Logs injections, daily symptoms (energy, mood, libido, sleep), and blood test results with reference ranges. The standout feature is the shareable PDF report you can send to your prescriber.
-
-Best for. Users who want a completely free option with no paywall and no subscription. Users who prefer a web app accessible from any device over a native iOS app. Users whose primary goal is the shareable doctor report.
-
-Strengths. Free with no premium tier. Web-based, works on any device. Solid blood-test tracking with reference ranges. Symptom correlation analysis. Shareable PDF reports.
-
-Limitations. No native iOS app, which means no Apple Health integration and no widgets. No AI Coach. No lab PDF OCR. Simpler injection tracking compared to TRT Plus or MyTRT App.
-
-trtmonitor.com
-
-06
-
-### OptiPin — Best for Peptide Users Alongside TRT
-
-What it is. OptiPin is the most peptide-friendly app in the category. Tracks TRT alongside peptides (BPC-157, TB-500, ipamorelin, others) and GLP-1 medications, with a visual injection site map, dosage calculators, and inventory management.
-
-Best for. Users running peptide protocols alongside TRT and wanting one app to handle both. Inventory-conscious users who want to track remaining vials and expiration dates. Users who want dosage calculators across multiple compounds.
-
-Strengths. Multi-compound support (TRT, peptides, GLP-1). Strong dosage calculator suite. Inventory and expiration tracking. Visual injection site map across compound types.
-
-Limitations. Less focused on the clinical TRT use case specifically. No AI Hormone Coach. No E2 symptom triage. Peptide use is largely an off-label/grey area in regulatory terms — OptiPin serves this audience well, but users should understand the legal context of peptides in their jurisdiction.
-
-optipin.app
-
-07
-
-### TRT Pro — Best Pharmacokinetic Education Tool
-
-What it is. TRT Pro (App Store ID 6462788647) is an educational tool with strong pharmacokinetic modeling — what your enanthate or cypionate is doing as levels fall between injections, plus a "try a new dose" simulator that shows what your levels would be if you change protocols. All methodology disclosed and backed by physician- or university-reviewed pharmacokinetic equations.
-
-Best for. Users who want to understand the math of testosterone PK before changing protocols. Patients considering a switch from weekly to twice-weekly injection schedules who want to see the predicted level curve. Educational-focused users.
-
-Strengths. Disclosed pharmacokinetic methodology. Solid level prediction simulator. Educational focus.
-
-Limitations. Less comprehensive than TRT Plus for full tracking. No conversational AI Coach. Smaller feature surface overall.
-
-TRT Pro on the App Store
-
-Decision guide
-
-## Pick by scenario
-
- | Your situation | Best pick
-
- | First three months on TRT, lots of "is this normal" questions | Calibrum — AI Hormone Coach with cited guidelines at 11 p.m.
-
- | Data-minded user who wants peak-to-trough modeling across protocols | TRT Plus — Testimator with dynamic reference ranges
-
- | Just want to log injections and not pay anything | TRT Monitor — free web app
-
- | Want the deepest possible biomarker tracking (55+ markers) | MyTRT App — most comprehensive lab scanner
-
- | Want one app for TRT + peptides + GLP-1 | OptiPin — multi-compound dose calculator
-
- | Just want to check Free T for free with no subscription | Calibrum — Vermeulen permanently free tier
-
- | Struggling with E2 symptoms but lab "looks fine" | Calibrum — E2 symptom triage workflow
-
- | Want a clean simple injection log, no AI, no analytics | TRT Tracker — focused single-purpose
-
- | Switching from cypionate weekly to twice-weekly and want to model it | TRT Pro or TRT Plus — PK simulation
-
- | Need a structured PDF for your urology appointment | Calibrum — Doctor Visit Prep with personalized questions
-
- | Telehealth TRT patient (Hone, Hims, Maximus, Marek, TRT Nation, Defy) | Calibrum — built for this audience specifically
-
- | Want to cross-check Free T across multiple equation methods | TRT Plus — 4 formulas (Vermeulen + Mazer + Södergård + Zakharov)
-
-About this ranking
-
-## Why we ranked our own app first
-
- We rank Calibrum first specifically for the AI coaching lane — 24/7 conversational coaching with cited Endocrine Society and AUA guidelines is the feature we built and the feature that earns this position. TRT Plus has a longer track record, a deeper feature surface, and a larger installed base in the TRT community. If you want maximum pure-tracker depth, TRT Plus is the right answer. If you want coaching plus tracking with cited sources, Calibrum is. Both can run on the same phone, and many users do.
-
-What none of these apps do — worth stating clearly. None of these apps — including ours — prescribe medication, recommend dose changes, diagnose conditions, or replace a prescribing physician. They are companion tools, useful between quarterly appointments. The decisions about starting, continuing, titrating, or stopping testosterone, anastrozole, hCG, or any ancillary belong to you and your prescriber.
-
-Testosterone is a Schedule III controlled substance in the United States. The use cases described above assume legally prescribed TRT under physician supervision. We do not support, normalize, or provide guidance for unprescribed testosterone use, grey-market sourcing, or off-label cycling.
-
-For chest pain, signs of a blood clot, a severe allergic reaction or severe testicular pain, call 911 or go to the emergency room. If your hematocrit is above 54% or your PSA is rising quickly, contact your prescriber promptly. For mental health crisis or suicidal thoughts, call or text 988 (Suicide and Crisis Lifeline).
-
-## Try Calibrum — the AI Hormone Coach built for TRT patients.
-
- Learn about Calibrum
-
-Free Vermeulen calculator · AI Coach with cited guidelines · Doctor Visit Prep PDF · Local-only data
-
-Editorial ranking — disclosure. This article is published by Loveiko Labs. We make Calibrum, which appears at #1 in this ranking with full disclosure. We are not affiliated with TRT Plus, MyTRT App, TRT Tracker, TRT Monitor, OptiPin, TRT Pro, or their developers. Information about other apps is summarized from publicly available marketing materials last checked in May 2026 and may have changed since publication.
-
-Not medical advice. This content is for educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Calibrum and all other apps listed are educational companion tools, not medical devices. None of these apps prescribe medication, recommend dose changes, diagnose conditions, or replace your prescribing physician. Always consult your physician or other qualified healthcare provider with any questions you may have regarding a medical condition or treatment.
-
-Controlled substance notice. Testosterone is a Schedule III controlled substance in the United States. All use cases described assume legally prescribed TRT under physician supervision.
-
-Emergency guidance. For chest pain, signs of a blood clot, a severe allergic reaction or severe testicular pain, call 911 or go to the emergency room. If your hematocrit is above 54% or your PSA is rising quickly, contact your prescriber promptly. For mental health crisis or suicidal thoughts, call or text 988 (Suicide and Crisis Lifeline).
-
-Trademark notice. AndroGel® is a trademark of AbbVie Inc. Testim® and Fortesta® are trademarks of Endo Pharmaceuticals. Testopel® is a trademark of Auxilium Pharmaceuticals. Jatenzo® is a trademark of Clarus Therapeutics. Kyzatrex® is a trademark of Marius Pharmaceuticals. Arimidex® is a trademark of AstraZeneca. Aromasin® is a trademark of Pfizer. All other brand and product names are used nominatively to identify the products being compared and remain the property of their respective owners. Loveiko Labs is not affiliated with, endorsed by, or sponsored by any of the third-party app developers or pharmaceutical companies named in this article.
 
 ---
 
@@ -2206,10 +1644,6 @@ Cancel in two taps via Settings > Apple ID > Subscriptions. No quiz, no email ga
 More from the studio
 
 ## Related apps and reading
-
-### Calibrum →
-
-TRT tracker that decodes your labs and helps you prepare for doctor visits.
 
 ### JabWell →
 
@@ -2696,10 +2130,6 @@ Free Norwood/Ludwig calculator, no account required · Premium unlocks AI Coach 
 More from the studio
 
 ## Related Loveiko Labs apps
-
-### Calibrum →
-
-TRT companion app with AI Hormone Coach. Relevant if you are on finasteride and tracking testosterone-related labs and symptoms alongside hair loss progression.
 
 ### JabWell →
 

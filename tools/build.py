@@ -334,7 +334,7 @@ def build_home():
           <img src="{src}" alt="{e(a["name"])} App Store screenshot" width="460" height="1000" {"fetchpriority=high" if i == 0 else 'loading="lazy"'} decoding="async">
           <figcaption>{icon(a, 24)}{e(a["name"])}<small style="color:var(--accent-ink);background:var(--accent-soft)">{h["name"].split(" ")[0]}</small></figcaption>
         </figure>''')
-    orbit_slugs = ["folik", "pestsnap", "bumpcheck", "snapflip", "hepatica", "calibrum"]
+    orbit_slugs = ["folik", "pestsnap", "bumpcheck", "snapflip", "hepatica", "jabwell"]
     orbit = "".join(f'<img src="/icons/sm/{s}.jpg" alt="" width="64" height="64" decoding="async">' for s in orbit_slugs)
 
     tiles = []
@@ -555,7 +555,7 @@ def build_guides_index():
     schema = [crumbs_ld(trail), {"@context": "https://schema.org", "@type": "CollectionPage", "url": SITE + "/guides/", "name": "Loveiko Labs buyer's guides",
               "hasPart": [{"@type": "Article", "headline": a["guide_title"], "url": f'{SITE}/{a["guide"]}/'} for a in APPS]}]
     page("/guides/", "Best iPhone app guides 2026 — honest comparisons | Loveiko Labs",
-         "Honest side-by-side comparisons of the best iPhone apps for GLP-1, TRT, PCOS, eczema, pregnancy, watches, jewelry, pests, prayer, affirmations and more.",
+         "Honest side-by-side comparisons of the best iPhone apps for GLP-1, PCOS, eczema, pregnancy, watches, jewelry, pests, prayer, affirmations and more.",
          body, schema, active="guides")
 
 
