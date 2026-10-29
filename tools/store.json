@@ -20,8 +20,8 @@
  "6761888709": {
   "trackName": "StackSnap: Supplement Scanner",
   "url": "https://apps.apple.com/us/app/stacksnap-supplement-scanner/id6761888709",
-  "rating": 4.83,
-  "count": 12,
+  "rating": 4.85,
+  "count": 13,
   "version": "1.7",
   "minOS": "17.0",
   "released": "2026-04-13",
@@ -56,8 +56,8 @@
  "6768401099": {
   "trackName": "Salvora: AI Eczema Tracker",
   "url": "https://apps.apple.com/us/app/salvora-ai-eczema-tracker/id6768401099",
-  "rating": 4.5,
-  "count": 4,
+  "rating": 4.6,
+  "count": 5,
   "version": "2.0",
   "minOS": "17.0",
   "released": "2026-05-16",
@@ -77,7 +77,7 @@
   "trackName": "Cysta AI: PCOS Tracker",
   "url": "https://apps.apple.com/us/app/cysta-ai-pcos-tracker/id6769523580",
   "rating": 5,
-  "count": 3,
+  "count": 22,
   "version": "2.0",
   "minOS": "17.0",
   "released": "2026-05-24",
@@ -97,7 +97,7 @@
   "trackName": "Hepatica: Fatty Liver Diet AI",
   "url": "https://apps.apple.com/us/app/hepatica-fatty-liver-diet-ai/id6771344641",
   "rating": 5,
-  "count": 1,
+  "count": 15,
   "version": "2.0",
   "minOS": "17.0",
   "released": "2026-05-24",
@@ -137,7 +137,7 @@
   "trackName": "BumpCheck: Ingredient Scanner",
   "url": "https://apps.apple.com/us/app/bumpcheck-ingredient-scanner/id6762022952",
   "rating": 5,
-  "count": 5,
+  "count": 19,
   "version": "2.0",
   "minOS": "17.0",
   "released": "2026-04-26",
@@ -156,8 +156,8 @@
  "6763694086": {
   "trackName": "CrySnap: Baby Cry Translator",
   "url": "https://apps.apple.com/us/app/crysnap-baby-cry-translator/id6763694086",
-  "rating": 4.9,
-  "count": 29,
+  "rating": 4.93,
+  "count": 46,
   "version": "2.0",
   "minOS": "17.0",
   "released": "2026-04-29",
@@ -196,8 +196,8 @@
  "6761104642": {
   "trackName": "JewelSnap: Jewelry Identifier",
   "url": "https://apps.apple.com/us/app/jewelsnap-jewelry-identifier/id6761104642",
-  "rating": 4.56,
-  "count": 25,
+  "rating": 4.75,
+  "count": 44,
   "version": "2.0",
   "minOS": "17.0",
   "released": "2026-03-26",
@@ -216,8 +216,8 @@
  "6762181054": {
   "trackName": "VeriBag: Handbag Legit Check",
   "url": "https://apps.apple.com/us/app/veribag-handbag-legit-check/id6762181054",
-  "rating": 4.67,
-  "count": 3,
+  "rating": 4.75,
+  "count": 4,
   "version": "1.5",
   "minOS": "17.0",
   "released": "2026-04-20",
@@ -236,8 +236,8 @@
  "6761262922": {
   "trackName": "SnapFlip: Vinted & Depop AI",
   "url": "https://apps.apple.com/us/app/snapflip-vinted-depop-ai/id6761262922",
-  "rating": 4.77,
-  "count": 22,
+  "rating": 4.9,
+  "count": 48,
   "version": "1.8.1",
   "minOS": "17.0",
   "released": "2026-04-01",
@@ -257,7 +257,7 @@
   "trackName": "PestSnap: Pest Control App",
   "url": "https://apps.apple.com/us/app/pestsnap-pest-control-app/id6762886416",
   "rating": 5,
-  "count": 3,
+  "count": 17,
   "version": "2.0",
   "minOS": "17.0",
   "released": "2026-04-24",
@@ -296,8 +296,8 @@
  "6761604617": {
   "trackName": "ColorCheck: Personal Color AI",
   "url": "https://apps.apple.com/us/app/colorcheck-personal-color-ai/id6761604617",
-  "rating": 4.91,
-  "count": 11,
+  "rating": 4.94,
+  "count": 18,
   "version": "1.5",
   "minOS": "17.0",
   "released": "2026-04-14",
@@ -316,8 +316,8 @@
  "6818006263": {
   "trackName": "Sakinah: Quran & Muslim Prayer",
   "url": "https://apps.apple.com/us/app/sakinah-quran-muslim-prayer/id6818006263",
-  "rating": 0,
-  "count": 0,
+  "rating": 4.93,
+  "count": 14,
   "version": "1.0",
   "minOS": "17.0",
   "released": "2026-10-06",
@@ -336,8 +336,8 @@
  "6816159497": {
   "trackName": "Herself: Manifest Affirmations",
   "url": "https://apps.apple.com/us/app/herself-manifest-affirmations/id6816159497",
-  "rating": 0,
-  "count": 0,
+  "rating": 5,
+  "count": 18,
   "version": "1.0",
   "minOS": "17.0",
   "released": "2026-10-08",
@@ -356,8 +356,8 @@
  "6815332799": {
   "trackName": "Two Sparrows: Bible Widget",
   "url": "https://apps.apple.com/us/app/two-sparrows-bible-widget/id6815332799",
-  "rating": 0,
-  "count": 0,
+  "rating": 5,
+  "count": 22,
   "version": "1.0.1",
   "minOS": "17.0",
   "released": "2026-10-08",
@@ -373,5 +373,25 @@
    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/a4/92/25a49298-256f-e51b-a288-a1fbb5cc246a/TS08.png/460x0w.webp"
   ]
  },
- "_fetched": "2026-10-08"
+ "6823489021": {
+  "trackName": "Fillsafe: AI PDF Form Filler",
+  "url": "https://apps.apple.com/us/app/fillsafe-ai-pdf-form-filler/id6823489021",
+  "rating": 0,
+  "count": 0,
+  "version": "1.0",
+  "minOS": "17.0",
+  "released": "2026-10-28",
+  "updated": "2026-10-28",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/07/24/b3/0724b369-5218-b66f-0035-5b1ab34e6fdc/Fillsafe-V15-en-US-01-FS01.png/460x0w.webp",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/63/98/706398a4-6d70-11ea-7024-e5c70099d274/Fillsafe-V15-en-US-02-FS08.png/460x0w.webp",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/a4/92/78a4929d-c11b-ec94-a69d-d54790de7027/Fillsafe-V15-en-US-03-FS03.png/460x0w.webp",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/51/35/db513557-13eb-6795-6ec3-c284931d1f14/Fillsafe-V15-en-US-04-FS05.png/460x0w.webp",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/b1/a3/2bb1a389-580a-1b77-670a-6899b3b1bd42/Fillsafe-V15-en-US-05-FS09.png/460x0w.webp",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/87/c6/8287c654-2d29-5b32-605b-901e6abcae00/Fillsafe-V15-en-US-06-FS02.png/460x0w.webp",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/19/e4/5419e42e-4bce-0207-9491-90a242c622f4/Fillsafe-V15-en-US-07-FS07.png/460x0w.webp",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/d0/8e/dad08e07-7709-0277-a469-a6b9d3135339/Fillsafe-V15-en-US-08-FS10.png/460x0w.webp"
+  ]
+ },
+ "_fetched": "2026-10-28"
 }

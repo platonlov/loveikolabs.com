@@ -128,7 +128,31 @@ HUBS = [
              "No. Herself is a self-practice tool for adults. It is not therapy or medical care. If you are in crisis, call or text 988 in the US or your local emergency number."),
         ],
     },
-
+    {
+        "key": "work",
+        "desc": 'Fillsafe fills PDF and paper forms with the details saved on your iPhone, then lets you check every field, sign and share one PDF. Not legal or tax advice.',
+        "slug": "work-documents",
+        "name": "Work & Documents",
+        "title": "Work and document apps",
+        "h1": "Paperwork finished <em>on your iPhone</em>.",
+        "eyebrow": "Work & Documents · 1 app",
+        "meta": "One iPhone app for paperwork: Fillsafe opens a PDF or photographs a paper form, fills the fields with the details you saved on your iPhone, asks for what is missing, and lets you check every field, sign and share one finished PDF. Not legal, tax or immigration advice.",
+        "short": "Fill, check, sign and send PDF and paper forms without a printer.",
+        "intro": [
+            "Fillsafe is for the form you have to return today: a W-9, a lease application, job paperwork or a school form. Open the PDF or photograph the paper, and the fields are filled with the details you saved on your iPhone. You check every highlighted answer, sign with your finger and share one PDF.",
+            "Your details, documents and signatures stay on your iPhone, encrypted. AI is used to read blank forms and plan where each detail goes; your iPhone writes in the values. Fillsafe is a document tool, not legal, tax or immigration advice, and it does not file forms for you.",
+        ],
+        "faq": [
+            ("Does Fillsafe send my details to the AI?",
+             "No. The AI sees only the blank form: its printed text, field names and layout. Your saved details, identity documents, answers and signatures stay on your iPhone, encrypted, and the phone writes them into the form. Voice answers and photo restore are optional and each asks for its own consent."),
+            ("Can it fill in a paper form or a scanned PDF?",
+             "Yes. Photograph the paper form with the camera, or open a flat or scanned PDF with boxes and lines. Fillsafe finds the fields, fills what it can from your saved details and asks for the rest."),
+            ("Is a signature drawn in Fillsafe accepted everywhere?",
+             "No. Many recipients accept a drawn signature; some require ink, a notary or a specific e-signature service. When ink is required, print the form, sign it and scan it. Fillsafe does not guarantee that any agency will accept a form."),
+            ("Does Fillsafe give tax or legal advice?",
+             "No. It does not tell you which form to use, whether you qualify for anything or what to answer. It copies the details you saved and confirmed into the form you chose. For advice, talk to a qualified professional."),
+        ],
+    },
 ]
 
 # Order inside each hub = display order.
@@ -176,11 +200,14 @@ APPS = [
      "tagline": "One-minute affirmation scenes of your moment going well, read in an AI copy of your own voice.", "tag": "Affirmations"},
     {"slug": "two-sparrows", "name": "Two Sparrows", "hub": "mind", "store_id": 6815332799, "guide": "best-bible-verse-widget-apps-2026", "guide_title": "Best Bible verse widget apps 2026", "seo_title": 'Two Sparrows: Bible Verse Widget for Your Lock Screen', "guide_seo_title": 'Best Bible Verse Widget Apps 2026: 7 iPhone Apps Compared',
      "tagline": "A Bible verse of the day on your Lock Screen, Home Screen and StandBy, every verse quoted from Scripture.", "tag": "Bible"},
+    # ── Work & Documents
+    {"slug": "fillsafe", "name": "Fillsafe", "hub": "work", "store_id": 6823489021, "guide": "best-pdf-form-filler-apps-2026", "guide_title": "Best PDF form filler apps 2026", "seo_title": 'Fillsafe: AI PDF Form Filler, Scan, Autofill & Sign', "guide_seo_title": 'Best PDF Form Filler Apps 2026: 7 iPhone Apps Compared', "seo_desc": 'Open a PDF or photograph a paper form and Fillsafe fills it with the details saved on your iPhone. Check every field, sign and share one PDF. iPhone app.', "guide_seo_desc": 'We compare 7 PDF form filler apps for iPhone on flat and scanned forms, autofill, signatures, privacy and price, and say where a competitor is the better pick.',
+     "tagline": "Open a PDF or photograph a paper form, fill it with the details saved on your iPhone, check, sign and share.", "tag": "PDF forms"},
 ]
 
 # Hero carousel: (app slug, index into the App Store screenshot list)
 HERO_POSTERS = [
-    ("watchsnap", 1), ("cysta", 0), ("crysnap", 0), ("stacksnap", 0),
+    ("watchsnap", 1), ("fillsafe", 0), ("cysta", 0), ("crysnap", 0), ("stacksnap", 0),
     ("colorcheck", 0), ("two-sparrows", 0), ("sakinah", 0), ("jewelsnap", 0), ("herself", 0), ("veribag", 0),
 ]
 

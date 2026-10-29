@@ -9,5 +9,6 @@ cd "$(dirname "$0")/.."
 python3 tools/build.py
 rm -rf .dist && mkdir .dist
 rsync -a --exclude .git --exclude .github --exclude .claude --exclude .dist --exclude tools --exclude 'GEO PACKS' \
-  --exclude '*.md' --exclude .DS_Store --exclude CNAME --exclude wrangler.jsonc --exclude worker --exclude .gitignore ./ .dist/
+  --exclude '*.md' --exclude .DS_Store --exclude CNAME --exclude wrangler.jsonc --exclude worker --exclude .gitignore \
+  --exclude .hallmark --exclude hallmark-demo ./ .dist/
 $WRANGLER deploy

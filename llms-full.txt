@@ -1,26 +1,26 @@
 # Loveiko Labs — full site text
 
-Generated 2026-10-15 from https://loveikolabs.com. Short index: https://loveikolabs.com/llms.txt
+Generated 2026-10-28 from https://loveikolabs.com. Short index: https://loveikolabs.com/llms.txt
 
 
 ---
 
 URL: https://loveikolabs.com/
 
-# 19 iOS apps, each built to solve one problem.
+# 20 iOS apps, each built to solve one problem.
 
-Track a health condition, check an ingredient in pregnancy, value a watch, keep a Bible verse on your Lock Screen. Each Loveiko Labs app does one job well and says plainly what it can't do.
+Track a health condition, check an ingredient in pregnancy, value a watch, fill in a PDF form, keep a Bible verse on your Lock Screen. Each Loveiko Labs app does one job well and says plainly what it can't do.
 
  Explore the apps 
  How we build
 
-4.8★avg. App Store rating
+4.9★avg. App Store rating
 
-19apps live
+20apps live
 
 168countries
 
-5 categories
+6 categories
 ## Find the app for your problem.
 
 Every category has its own page with the apps, honest comparisons with alternatives and answers to the questions people ask most.
@@ -55,28 +55,40 @@ Pest identification, a free roofing calculator and personal color analysis.
 
 A Bible verse on your Lock Screen, the words of your salah explained, and a calm affirmation practice.
 
+1 app
+
+### Work & Documents
+
+Fill, check, sign and send PDF and paper forms without a printer.
+
 Just shipped
 ## New on the App Store.
 
 New apps ship every month. These are the latest; the full catalog, grouped by category, is on the apps page.
 
+ Fillsafe PDF forms
+
+Open a PDF or photograph a paper form, fill it with the details saved on your iPhone, check, sign and share.
+
+New on the App Store
+
  Herself Affirmations
 
 One-minute affirmation scenes of your moment going well, read in an AI copy of your own voice.
 
-New on the App Store
+★5.0
 
  Two Sparrows Bible
 
 A Bible verse of the day on your Lock Screen, Home Screen and StandBy, every verse quoted from Scripture.
 
-New on the App Store
+★5.0
 
  Sakinah Prayer
 
 Understand the words of your salah phrase by phrase, with recitation, prayer times and qibla.
 
-New on the App Store
+★4.9
 
  Refluxora GERD / LPR
 
@@ -90,13 +102,7 @@ PCOS tracker for cycles, symptoms, meals and labs, with an AI coach and a doctor
 
 ★5.0
 
- Hepatica Fatty liver
-
-Fatty-liver companion that explains ALT, AST, GGT and FIB-4 against your own report.
-
-★5.0
-
- All 19 apps 
+ All 20 apps 
 
 Buyer's guides
 ## Compare before you download.
@@ -104,8 +110,8 @@ Buyer's guides
 Side-by-side rankings of the best iOS apps for one need, competitors included. We make one app in every list, and each guide says so up front.
 
  Health
- Best supplement tracker apps
- Includes StackSnap
+ Best PCOS tracker apps
+ Includes Cysta AI
 
  Pregnancy & Baby
  Best baby cry translator apps
@@ -120,14 +126,14 @@ Side-by-side rankings of the best iOS apps for one need, competitors included. W
  Includes ColorCheck
 
  Mind & Faith
- Best Quran & prayer apps
- Includes Sakinah
+ Best Bible verse widget apps
+ Includes Two Sparrows
 
- Resale & Valuation
- Best jewelry identifier apps
- Includes JewelSnap
+ Work & Documents
+ Best PDF form filler apps
+ Includes Fillsafe
 
- All 19 guides 
+ All 20 guides 
 
 How we build
 ## Four rules every app follows.
@@ -148,7 +154,7 @@ Most apps need no account. Records stay on your iPhone wherever a feature allows
 
 Every app is free to download on iPhone and available in 168 countries.
 
- Browse all 19 apps
+ Browse all 20 apps
  See us on the App Store ↗
 
 ---
@@ -159,7 +165,7 @@ iOS studio · since 2024
 
 # One problem, one app, one honest answer.
 
-Loveiko Labs builds focused, single-purpose iPhone apps. Each one answers one specific, real-world question clearly and points to the next step you can actually take. 19 apps are live on the App Store in 168 countries, and the catalog grows every month.
+Loveiko Labs builds focused, single-purpose iPhone apps. Each one answers one specific, real-world question clearly and points to the next step you can actually take. 20 apps are live on the App Store in 168 countries, and the catalog grows every month.
 
 The studio
 
@@ -167,11 +173,11 @@ The studio
 
 Loveiko Labs started in 2024. It is self-funded: no agency work, no investor roadmap, no feature padding.
 
-Most apps try to do everything. We do the opposite. Every app starts with a single question (is this gold real, is this ingredient okay in pregnancy, why is the baby crying, what do these liver numbers mean) and a feature ships only if it helps answer it. That is what lets us ship a lot of apps without any of them turning into a dashboard.
+Most apps try to do everything. We do the opposite. Every app starts with a single question (is this gold real, is this ingredient okay in pregnancy, why is the baby crying, what do these liver numbers mean, how do I return this form without a printer) and a feature ships only if it helps answer it. That is what lets us ship a lot of apps without any of them turning into a dashboard.
 
 Founded2024
 
-Apps live19 on iOS
+Apps live20 on iOS
 
 Available in168 countries
 
@@ -230,7 +236,7 @@ We review hub pages and guides when apps or competitors change, and the review d
 
 URL: https://loveikolabs.com/guides/
 
-Buyer's guides · 19 comparisons
+Buyer's guides · 20 comparisons
 
 # The best iOS apps for each need, ranked honestly.
 
@@ -266,6 +272,9 @@ How we research and update these pages is described in our editorial policy.
 - Best Quran & prayer apps
 - Best affirmation apps
 - Best Bible verse widget apps
+
+### Work & Documents1 guide
+- Best PDF form filler apps
 
 ---
 
@@ -318,7 +327,7 @@ Hair-loss coach with a free Norwood/Ludwig stage estimate and month-by-month pro
 
 Private eczema record for flares, itch, sleep and triggers, with a photo timeline for your dermatologist.
 
-★4.5
+★4.6
 
  About Salvora
  Compare alternatives
@@ -396,7 +405,7 @@ More from the studio
 
 ## Other categories
 
-Pregnancy & Baby2 apps →Resale & Valuation4 apps →Home & Style3 apps →Mind & Faith3 apps →
+Pregnancy & Baby2 apps →Resale & Valuation4 apps →Home & Style3 apps →Mind & Faith3 apps →Work & Documents1 apps →
 
 ---
 
@@ -464,7 +473,7 @@ More from the studio
 
 ## Other categories
 
-Health7 apps →Resale & Valuation4 apps →Home & Style3 apps →Mind & Faith3 apps →
+Health7 apps →Resale & Valuation4 apps →Home & Style3 apps →Mind & Faith3 apps →Work & Documents1 apps →
 
 ---
 
@@ -497,7 +506,7 @@ Identify a watch's brand, reference and value, with a Likely Genuine or Potentia
 
 Identify metal, stones, era and hallmarks, estimate value and run a stolen-property check.
 
-★4.6
+★4.8
 
  About JewelSnap
  Compare alternatives
@@ -507,7 +516,7 @@ Identify metal, stones, era and hallmarks, estimate value and run a stolen-prope
 
 22-point photo reference check for secondhand luxury handbags, with a shareable report.
 
-★4.7
+★4.8
 
  About VeriBag
  Compare alternatives
@@ -517,7 +526,7 @@ Identify metal, stones, era and hallmarks, estimate value and run a stolen-prope
 
 Thrift scanner with real eBay sold prices and a flip score before you buy.
 
-★4.8
+★4.9
 
  About SnapFlip
  Compare alternatives
@@ -556,7 +565,7 @@ More from the studio
 
 ## Other categories
 
-Health7 apps →Pregnancy & Baby2 apps →Home & Style3 apps →Mind & Faith3 apps →
+Health7 apps →Pregnancy & Baby2 apps →Home & Style3 apps →Mind & Faith3 apps →Work & Documents1 apps →
 
 ---
 
@@ -636,7 +645,7 @@ More from the studio
 
 ## Other categories
 
-Health7 apps →Pregnancy & Baby2 apps →Resale & Valuation4 apps →Mind & Faith3 apps →
+Health7 apps →Pregnancy & Baby2 apps →Resale & Valuation4 apps →Mind & Faith3 apps →Work & Documents1 apps →
 
 ---
 
@@ -660,7 +669,7 @@ The apps
 
 Understand the words of your salah phrase by phrase, with recitation, prayer times and qibla.
 
-New on the App Store
+★4.9
 
  About Sakinah
  Compare alternatives
@@ -670,7 +679,7 @@ New on the App Store
 
 One-minute affirmation scenes of your moment going well, read in an AI copy of your own voice.
 
-New on the App Store
+★5.0
 
  About Herself
  Compare alternatives
@@ -680,7 +689,7 @@ New on the App Store
 
 A Bible verse of the day on your Lock Screen, Home Screen and StandBy, every verse quoted from Scripture.
 
-New on the App Store
+★5.0
 
  About Two Sparrows
  Compare alternatives
@@ -723,7 +732,66 @@ More from the studio
 
 ## Other categories
 
-Health7 apps →Pregnancy & Baby2 apps →Resale & Valuation4 apps →Home & Style3 apps →
+Health7 apps →Pregnancy & Baby2 apps →Resale & Valuation4 apps →Home & Style3 apps →Work & Documents1 apps →
+
+---
+
+URL: https://loveikolabs.com/work-documents/
+
+Work & Documents · 1 app
+
+# Paperwork finished on your iPhone.
+
+Fillsafe is for the form you have to return today: a W-9, a lease application, job paperwork or a school form. Open the PDF or photograph the paper, and the fields are filled with the details you saved on your iPhone. You check every highlighted answer, sign with your finger and share one PDF.
+Your details, documents and signatures stay on your iPhone, encrypted. AI is used to read blank forms and plan where each detail goes; your iPhone writes in the values. Fillsafe is a document tool, not legal, tax or immigration advice, and it does not file forms for you.
+
+Last reviewed October 2026 · Editorial policy
+
+The apps
+
+## Work and document apps by Loveiko Labs
+
+### Fillsafe PDF forms
+
+Open a PDF or photograph a paper form, fill it with the details saved on your iPhone, check, sign and share.
+
+New on the App Store
+
+ About Fillsafe
+ Compare alternatives
+ App Store ↗
+
+Compare
+
+## Honest comparisons, competitors included
+
+Each guide ranks the best iOS apps for one need, explains where competitors are the better pick, and discloses that we make one of the apps on the list.
+
+### Best PDF form filler apps 2026 →
+How Fillsafe compares with the alternatives on features, price and limits.
+
+Questions
+
+## Frequently asked questions
+
+Does Fillsafe send my details to the AI?
+
+No. The AI sees only the blank form: its printed text, field names and layout. Your saved details, identity documents, answers and signatures stay on your iPhone, encrypted, and the phone writes them into the form. Voice answers and photo restore are optional and each asks for its own consent.
+Can it fill in a paper form or a scanned PDF?
+
+Yes. Photograph the paper form with the camera, or open a flat or scanned PDF with boxes and lines. Fillsafe finds the fields, fills what it can from your saved details and asks for the rest.
+Is a signature drawn in Fillsafe accepted everywhere?
+
+No. Many recipients accept a drawn signature; some require ink, a notary or a specific e-signature service. When ink is required, print the form, sign it and scan it. Fillsafe does not guarantee that any agency will accept a form.
+Does Fillsafe give tax or legal advice?
+
+No. It does not tell you which form to use, whether you qualify for anything or what to answer. It copies the details you saved and confirmed into the form you chose. For advice, talk to a qualified professional.
+
+More from the studio
+
+## Other categories
+
+Health7 apps →Pregnancy & Baby2 apps →Resale & Valuation4 apps →Home & Style3 apps →Mind & Faith3 apps →
 
 ---
 
@@ -1387,7 +1455,7 @@ An honest side-by-side. Full disclosure: StackSnap is our app. We've tried to be
 
  | Annual price | $39.99 | ~$69–79 | ~$99–200
 
- | App Store rating | 4.8★ (12 ratings) | 4.8★ (30K+ ratings) | 4.4★ (15K+ ratings)
+ | App Store rating | 4.8★ (13 ratings) | 4.8★ (30K+ ratings) | 4.4★ (15K+ ratings)
 
 The fundamental difference: SuppCo uses proprietary "TrustScores" — composite ratings whose formula is opaque; users have no way to verify why one supplement got 7.2 and another got 6.4. StackSnap shows actual dollars instead of scores, with ingredient data sourced directly to verifiable NIH DSLD entries. Prove It (4.4★, 15K+ ratings) centers on its own product scores and testing data. StackSnap focuses on duplicates, upper limits and what your stack costs.
 
@@ -5682,7 +5750,7 @@ iOS App · AI Vision · Jewelry Reference
 
 Point your iPhone camera at any ring, necklace, brooch, or earring. In under 30 seconds, JewelSnap tells you what it is, what era it's from, whether the gold and stones are likely genuine, what hallmarks mean, and what it's worth on today's market. Plus a check against public stolen-property records, including Interpol's Stolen Works of Art database.
 
- ★★★★★ 4.6 on the App Store
+ ★★★★★ 4.8 on the App Store
 
  Download on the App Store
  See how it works
@@ -5777,9 +5845,9 @@ An honest side-by-side across the leading iOS jewelry identifier apps. JewelSnap
 
  | Annual price | $29.99/yr | ~$39.99/yr | Varies
 
- | App Store rating | 4.6★ (25 ratings) | 4.69★ · 231 ratings | 4.00★ · 251 ratings
+ | App Store rating | 4.8★ (44 ratings) | 4.69★ · 231 ratings | 4.00★ · 251 ratings
 
-Where Jewelry Identifier — Appraisal beats JewelSnap: larger review base (231 vs 25 ratings), lower minimum iOS version (14.0+ vs 17.0+), and more interface languages today. If you use an older iPhone or need a non-English UI, that app may suit you better. For era dating, wide hallmark coverage, stolen-property checks, and PDF export, JewelSnap is the stronger tool.
+Where Jewelry Identifier — Appraisal beats JewelSnap: larger review base (231 vs 44 ratings), lower minimum iOS version (14.0+ vs 17.0+), and more interface languages today. If you use an older iPhone or need a non-English UI, that app may suit you better. For era dating, wide hallmark coverage, stolen-property checks, and PDF export, JewelSnap is the stronger tool.
 
 In practice
 
@@ -6205,7 +6273,7 @@ iOS App · AI Vision · Luxury Reference
 
 Scan any Louis Vuitton, Chanel, Hermès, Gucci or Prada bag with your iPhone camera. Get a structured consistency report in 30 seconds and share a QR link to the report with any buyer. An independent reference tool — $7.99 per week unlimited, not $99 per scan.
 
- ★★★★★ 4.7 on the App Store
+ ★★★★★ 4.8 on the App Store
 
  Download on the App Store
  See how it works
@@ -6650,7 +6718,7 @@ iOS App · Thrift Scanner · Real Sold Data
 
 Point your iPhone at any item in Goodwill, at a garage sale, or an estate sale. In three seconds SnapFlip returns the Flip Score (1-100), a BUY or SKIP verdict, and real eBay sold prices from the last 30 days, with a badge on any number that is an AI estimate. Every price has a source badge so you always know exactly what you're looking at.
 
- ★★★★★ 4.8 on the App Store
+ ★★★★★ 4.9 on the App Store
 
  Download on the App Store
  See how it works
@@ -6785,7 +6853,7 @@ An honest side-by-side. The fundamental difference: SnapFlip connects to the eBa
 
  | iOS minimum | 17.0+ | 17.0+ | 17.0+
 
- | App Store rating | 4.8★ (22 ratings) | ~4.8★ (20K+ ratings) | ~4.7★ (2K+ ratings)
+ | App Store rating | 4.9★ (48 ratings) | ~4.8★ (20K+ ratings) | ~4.7★ (2K+ ratings)
 
 Full disclosure: SnapFlip is our app. ThriftAI has a far larger review base (20K+ ratings), a genuine strength if you weight track record heavily. Choose SnapFlip if you need real sold data, multi-platform pricing, and a listing generator. Choose ThriftAI if you prefer the most established app. Both offer free trials — try both, scan the same five items, compare prices against live eBay sold listings. Whichever matches reality better is your app.
 
@@ -8219,7 +8287,7 @@ Style DNA launched in 2018 and is the category leader by review count (7,099 rat
 
  | Annual price | $39.99 | ~$69–99 | ~$415 (weekly only)
 
- | App Store rating | 4.9★ (11 ratings) | ~4.5★ (7,099 ratings) | —
+ | App Store rating | 4.9★ (18 ratings) | ~4.5★ (7,099 ratings) | —
 
 The fundamental difference: Style DNA determines your color season and returns a palette plus styling content — the output is the palette. ColorCheck uses the same color season determination as the entry point but is built around the in-store BUY/SKIP scanner for individual clothing items. Choose ColorCheck if you want decision support on specific items when you're in Zara or scanning thrift store finds. Choose Style DNA if you want extensive outfit recommendations and lookbooks. Both apps offer free access — try each before subscribing.
 
@@ -10006,3 +10074,486 @@ Two Sparrows lets you tap a feeling such as anxious, afraid or can't sleep and r
 Editorial guide and disclosure. This article is an editorial guide published by Loveiko Labs. We make Two Sparrows, which is listed first with full disclosure. We are not affiliated with Life.Church (YouVersion), Monkey Taps (Bible Widgets), Book Vitals Inc. (Bible Chat), Everblessed Technology Inc. (Blessed), Godward LLC (#Bible) or Deep Flow Software Services (Bible Path). Information about other apps is summarized from their public App Store listings at time of writing, October 2026; features, prices and ratings change.
 
 Not pastoral advice. Nothing in this article is pastoral, counseling or medical advice. For guidance, talk to your church or a pastor you trust.
+
+---
+
+URL: https://loveikolabs.com/apps/fillsafe/
+
+iOS App · Work & Documents · PDF form filler
+
+# Fillsafe — any form, filled, signed and sent from your iPhone
+
+Open the PDF or photograph the paper form. Fillsafe fills the fields with the details you saved on your iPhone, asks for what is missing, and lets you check every answer, sign with your finger and share one finished PDF. No account, no printer.
+
+ Download on the App Store
+ See how it works
+
+iPhone · iOS 17.0+ · 7-day free trial · no account · no ads
+
+Overview
+
+## What is Fillsafe?
+
+Fillsafe is a PDF form filler for iPhone. You open a PDF from Files or Mail, pick a common official form from its catalogue, or photograph a paper form. The app finds the fields, fills them with the details you have saved, asks for anything missing, and gives you one finished PDF to sign and send.
+
+It is built for the paperwork that arrives at the worst time: a W-9 a client needs before paying you, a lease application due tonight, onboarding forms for a new job, a school form for your child. Each of them asks for the same name, address, dates and numbers you have typed a hundred times. Fillsafe keeps those details on your iPhone, for you, your family members and your company, and writes them into the right boxes.
+
+It works with fillable PDFs and with flat or scanned forms that only have boxes and lines. Every answer is highlighted on the page so you can check and correct it before you sign. Drafts are saved, so you can stop and resume, and undo is always there.
+
+What Fillsafe does not do. It does not give legal, tax or immigration advice, does not tell you which form you need or what to answer, and does not file or send forms to any agency. It only copies details you saved and confirmed. A signature drawn on the phone is not accepted everywhere, and Fillsafe is not affiliated with any government agency. Filling forms requires a Fillsafe Plus subscription.
+
+Audience
+
+## Who Fillsafe is for
+
+### You are self-employed
+
+Clients send a W-9 before they pay. Open it from Mail, check your name, address and tax ID in the highlighted boxes, sign and send it back from the same screen.
+
+### You are moving
+
+Lease applications ask for the same employment, income and reference details page after page. Fill them from your saved profile and type or say only what is new.
+
+### You are starting a new job
+
+Onboarding packets are long. Keep your personal details, ID and bank information on your iPhone and fill each form in minutes instead of retyping it.
+
+### You fill in forms for your family
+
+Save details for your children, partner or parents alongside your own, when you are allowed to fill in forms for them, and reuse them on school, camp and clinic forms. Each person signs with their own signature.
+
+### You run a small business
+
+Company name, address, tax ID and officer details are saved once and go into vendor forms, applications and agreements.
+
+### You were handed paper
+
+Photograph the form. Fillsafe straightens and crops it, finds the boxes and lines, and fills them like any PDF. Share the result or print it.
+
+Capabilities
+
+## What Fillsafe includes
+
+- Form filler for any PDF. Fillable PDFs and flat or scanned forms with boxes and lines. Open a file from Files or Mail, paste a link, or pick a common official form that the app downloads from the agency's own website.
+
+- Document scanner. Photograph a paper form and auto crop turns it into a clean PDF, ready to fill.
+
+- Autofill memory. The details you confirm about yourself, your family members, children and companies fill the next form faster. Sensitive fields such as a passport or Social Security number are optional.
+
+- My Documents. Save your ID, passport or driver's license by photo. The text is read on your iPhone with Apple's Vision framework and reused in later forms.
+
+- Asks for what is missing. Type the answer, or say it: voice answers are optional, ask for their own consent and send only the short recording for transcription.
+
+- Field-by-field review. Every filled answer is highlighted on the page. Fix anything before you sign. Drafts, resume later and undo.
+
+- Electronic signature. Draw it once, keep it on your iPhone and place it where you tap. Each person signs with their own signature.
+
+- One finished PDF. Export and send by email or the share sheet, save or print. Optional iCloud backup, off by default. Face ID lock. No ads, no account. Follows your iPhone's language, with 18 languages listed on the App Store.
+
+Workflow
+
+## How Fillsafe works — your first form
+
+Most forms take a few minutes the first time, and less once your details are saved.
+
+- 1. Open a form.From Files or Mail, a pasted link, the catalogue of common official forms, or the camera for a paper form.
+
+- 2. Let it fill.AI reads the blank form and plans which kind of detail goes where. Your iPhone writes in the details you saved; the AI never sees them.
+
+- 3. Answer what is missing.Fillsafe asks for anything it could not fill. Type the answer or say it. Details you confirm are remembered for next time.
+
+- 4. Check and sign.Every answer is highlighted on the page. Fix anything, then sign with your finger where you tap.
+
+- 5. Share one PDF.Send it by email or the share sheet, save it or print it. The saved form stays ready to reuse.
+
+Comparison
+
+## Fillsafe vs Acrobat Reader vs PDF Expert vs Forma vs Docusign
+
+An honest side-by-side based on each app's public App Store listing at time of writing, October 2026. Acrobat Reader, PDF Expert and Forma are full PDF editors; Docusign is built around sending documents for signature. Fillsafe is narrower: it fills, checks and signs a form from the details on your iPhone. "Not listed" means we did not find the feature in the app's App Store description.
+
+ |   | Fillsafe | Acrobat Reader | PDF Expert | Forma | Docusign
+
+ | Flat or scanned forms (no form fields) | ✓ boxes and lines detected and filled | ✓ add text anywhere with Fill & Sign | fillable forms listed; text can be added to any PDF | ✓ "complete any form" | fields placed by hand
+
+ | Autofill from saved details | ✓ profiles for you, family and company, plus ID documents by photo | not listed | not listed | ✓ autofill for repetitive fields | not listed
+
+ | Asks for missing details | ✓ by typing or voice | not listed | not listed | not listed | not listed
+
+ | Scan a paper form | ✓ camera with auto crop | OCR of scanned PDFs (paid); scanning in the separate Adobe Scan app | not listed | ✓ built-in scanner with OCR | ✓ photo scanning for upload
+
+ | Electronic signature | ✓ drawn, kept on your iPhone | ✓ | ✓ draw or from an image | ✓ draw or type | ✓ with audit trail
+
+ | Send to others for signature | — | not listed | not listed | not listed | ✓ paid plans
+
+ | Where your details are stored | on your iPhone, encrypted; the AI sees only the blank form | on the device, with optional Adobe cloud storage | not listed | its cloud storage, synced across devices | Docusign's cloud
+
+ | Price model | $7.99/week or $39.99/year after a 7-day trial | Fill & Sign free; Premium with a 7-day trial | Free + Premium | Free download + subscription | Free signing; paid plans to send
+
+ | App Store rating | No ratings yet (released Oct 2026) | 4.6★ · ~663K ratings | 4.7★ · ~216K ratings | 4.7★ · ~26K ratings | 4.9★ · ~832K ratings
+
+Honest read: Pick Acrobat Reader if you want a free way to add text and a signature to a PDF from the biggest name in PDFs. Pick PDF Expert if you want one PDF app across iPhone, iPad and Mac. Pick Forma if you need to edit the text of a PDF and scan paper in one app. Pick Docusign if you need other people to sign. Pick Fillsafe if you keep typing the same details into forms and want them filled from your iPhone, with your details staying there. See the full PDF form filler apps guide.
+
+In practice
+
+## Situations where Fillsafe helps
+
+Illustrative examples of how the features fit into a day, not user reviews.
+
+### A W-9 before an invoice gets paid
+
+A new client emails a W-9 and will not pay until it comes back. You open the PDF from Mail, Fillsafe fills your name, address and tax ID, you check the highlighted boxes, sign and reply with the finished PDF.
+
+### The lease application due tonight
+
+Four pages of employment, income and reference details. Your saved profile covers most of it; Fillsafe asks for the landlord's name and the move-in date, and you say them out loud.
+
+### A paper form from the pediatrician's office
+
+You photograph the intake form at the reception desk. Fillsafe crops it, fills your child's details from their saved profile, and you add the one thing it did not know before signing.
+
+### The vendor form for your company
+
+A customer's procurement team sends a vendor setup form. Your company profile fills the name, address and tax ID; you check every field, sign as an officer and share one PDF.
+
+Pricing
+
+## Free to download, 7-day free trial, then Weekly or Yearly
+
+### Fillsafe Plus Weekly
+
+$7.99 / week
+
+- 7-day free trial for eligible new subscribers
+
+- Form filling unlocked
+
+- Cancel anytime in Apple settings
+
+### Fillsafe Plus Yearly
+
+$39.99 / year
+
+- ≈ $0.77 / week, the lowest price per week
+
+- 7-day free trial for eligible new subscribers
+
+- Billed once per year
+
+US prices shown; local prices are displayed in the app before you subscribe. The trial end date and price are shown before you start. Payment is charged to your Apple ID at confirmation of purchase, or when the free trial ends. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. Manage them in iPhone Settings → Apple ID → Subscriptions. Your forms, details and saved PDFs stay on your iPhone after a subscription ends; filling new forms needs an active plan.
+
+Questions
+
+## Frequently asked questions
+
+What is Fillsafe?
+
+Fillsafe is a PDF form filler for iPhone. You open a PDF, pick a common official form, or photograph a paper form. The app finds the fields, fills them with the details you saved on your iPhone, asks for anything missing, highlights every answer so you can check it, and gives you one finished PDF to sign and send.
+
+Does the AI see my personal details?
+
+No. The AI sees only the blank form: its printed text, field names and layout, with none of your answers. It returns a plan of which kind of detail goes where, and your iPhone writes in the values. Your saved details, identity documents, answers and signatures are stored encrypted on your iPhone. Voice answers and photo restore are optional, each asks for its own consent, and each sends only the short recording or the one page you choose.
+
+Can Fillsafe fill a paper form or a flat PDF without form fields?
+
+Yes. Photograph the paper form and the scanner crops it into a clean PDF, or open a flat or scanned PDF. Fillsafe finds the boxes and lines, fills what it can from your saved details and asks for the rest. Fillable PDFs with real form fields work too.
+
+Which forms does Fillsafe work with?
+
+Any PDF you open from Files, Mail or a link, any paper form you photograph, and a catalogue of common official forms that the app downloads from the agency's own website and checks against the file it expects. Typical uses are a W-9, a lease application, job paperwork and school forms. Agencies change their forms, so check that you have the edition you were asked for.
+
+Can I fill in forms for my children or my company?
+
+Yes. You can save details for family members, children and companies alongside your own and use them when you are allowed to fill in forms for them, for example as a parent, guardian or officer. Each person signs with their own signature; Fillsafe never adds a signature for someone else on its own.
+
+Is a signature drawn in Fillsafe accepted everywhere?
+
+No. Many recipients accept a drawn signature, but some require an ink signature, a notary or a specific e-signature service. When a recipient asks for ink, print the form, sign it and scan it. Fillsafe does not promise that any recipient or agency will accept a form signed in the app.
+
+Does Fillsafe file or send the form to the agency?
+
+No. Fillsafe produces one finished PDF that you send yourself by email, the share sheet, print or save. It does not contact any agency, does not file forms and does not check whether your answers are correct or complete.
+
+Does Fillsafe give tax, legal or immigration advice?
+
+No. It does not tell you which form you need, whether you qualify for anything or what to answer, and it never invents tax, insurance or legal facts. It only copies details you saved and confirmed into the form you chose. For advice, talk to a qualified professional.
+
+How much does Fillsafe cost?
+
+Fillsafe is free to download. Filling forms requires Fillsafe Plus: in the US, $7.99 per week or $39.99 per year, each with a 7-day free trial for eligible new subscribers. The trial end date and price are shown before you start. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period.
+
+Which languages and devices does Fillsafe support?
+
+Fillsafe runs on iPhone with iOS 17.0 or later and follows your iPhone's language. The App Store lists 18 languages, including English, Spanish, French, German, Portuguese, Italian, Dutch, Polish, Russian, Turkish, Arabic, Chinese, Japanese and Korean. The app is for adults 18 and older.
+
+Not legal, tax or immigration advice. Fillsafe is a document tool. It does not tell you which form to use, whether you qualify for anything or what to answer, and it does not file forms with any agency. You are responsible for choosing the right form and edition and for every answer on it. Fillsafe is not affiliated with any government agency.
+
+About signatures. A signature drawn on the phone is a mark you place. Some recipients require an ink signature, a notary or a specific e-signature service, and acceptance by any agency is not guaranteed.
+
+About AI and privacy. AI is used to understand the layout of a blank form and, if you turn them on, to transcribe voice answers and to draw an empty copy of a photographed page. Your saved details, documents, answers and signatures stay on your iPhone, encrypted, and are never sent to AI. AI can make mistakes, so every suggestion is shown for you to check before it goes into your form. Fillsafe is for adults 18 and older.
+
+More from the studio
+
+## Related on Loveiko Labs
+
+### Best PDF form filler apps 2026 →
+
+How Fillsafe compares with Acrobat Reader, PDF Expert, Forma, Docusign, pdfFiller and PDFgear, and when another app is the better pick.
+
+### Work & Documents apps →
+
+Our apps for paperwork, starting with Fillsafe.
+
+### All Loveiko Labs apps →
+
+Focused iPhone apps for health, family, resale, the home, mind and faith, and work.
+
+## Fill the form. Skip the printer.
+
+ Download Fillsafe on the App Store
+
+7-day free trial · iOS 17.0+ · your details stay on your iPhone
+
+---
+
+URL: https://loveikolabs.com/best-pdf-form-filler-apps-2026/
+
+Editorial · 2026 Guide · Last updated October 2026
+
+# Best PDF Form Filler Apps 2026 — fill, sign and send from your iPhone
+
+Seven iPhone apps that fill and sign PDF forms, compared honestly, including our own with full disclosure.
+
+ See the list
+
+Last updated October 2026 · ratings checked on the US App Store at time of writing
+
+At a glance
+
+Apps compared7
+CategoryWork & Documents
+ We make FillsafeIt is in this ranking. Where a competitor is the better pick, the guide says so.
+
+Overview
+
+## How we chose these apps
+
+A form filler answers a simple wish: to return the form today without a printer, a scanner or typing your address for the hundredth time. Some apps do only that; others are full PDF editors or signing services with a form tool inside. This guide covers seven iPhone apps worth considering in 2026 and who each one is really for.
+
+We looked at what matters when a form is due, not what looks good on a store page:
+
+- Flat and scanned forms. Whether the app fills a form that has only printed boxes and lines, or only PDFs with real form fields.
+
+- Autofill from saved details. Whether your name, address and numbers go in by themselves, or you type them each time.
+
+- Paper. Whether you can photograph a form and fill it.
+
+- Signing and sending. Your own signature, and whether you can send a document to someone else to sign.
+
+- Where your details go. On the phone, in the app's cloud, or to an AI service.
+
+- Price and track record. What is free, what is paid, and how many ratings the app has.
+
+None of these apps gives legal, tax or immigration advice or guarantees that an agency will accept a form. App descriptions below are summarized from each app's public App Store listing at time of writing, October 2026.
+
+The List
+
+## 7 PDF form filler apps for iPhone in 2026
+
+01
+
+### Fillsafe — Best for Filling Forms from Details Saved on Your iPhone (Our App, Full Disclosure)
+
+Disclosure. Fillsafe is built by Loveiko Labs, the studio publishing this article. We list it first for one specific need: filling a form, including a flat or photographed one, from the details on your iPhone, without those details leaving the phone. If you need to edit PDF text, convert files or collect signatures from other people, see #2 to #5.
+
+What it is. A PDF form filler for iPhone. Open a PDF from Files or Mail, pick a common official form from its catalogue, or photograph a paper form. AI reads the blank form and plans which kind of detail goes where; your iPhone writes in the details you saved for yourself, your family members or your company. The app asks for what is missing, by typing or voice, highlights every answer for review, adds your drawn signature and exports one finished PDF.
+
+Best for. People who fill in the same personal or company details again and again: a W-9, a lease application, job paperwork, school and clinic forms.
+
+Strengths. Fills flat and scanned forms, not only fillable PDFs. Document scanner with auto crop. Saved profiles for family members, children and companies, and identity documents read on the phone. Drafts, resume later and undo. Saved details, documents, answers and signatures stay on the iPhone, encrypted; the AI sees only the blank form. No account, no ads, optional iCloud backup, Face ID lock, 18 languages.
+
+Limitations. Released October 2026, with no App Store ratings yet. Filling forms requires Fillsafe Plus: $7.99/week or $39.99/year after a 7-day free trial. It fills, checks and signs forms; it does not edit PDF text, convert files or send documents to others for signature. iPhone only; no iPad, Mac or web version is listed. A drawn signature is not accepted everywhere.
+
+Fillsafe overview on Loveiko Labs
+
+02
+
+### Acrobat Reader (Adobe) — Best Free Fill & Sign from the Biggest Name in PDFs
+
+What it is. Adobe's PDF reader, editor and signer, with more than 635 million installs according to its listing. Fill & Sign is free: a form filler and PDF signer that lets you fill, sign and send. Paid features include the AI Assistant for questions and summaries, editing text and images, OCR for scanned PDFs, merging and organizing pages, converting to and from Word, Excel and PowerPoint, compression and password protection, with a 7-day free trial.
+
+Best for. Anyone who wants a free, well-known way to add text and a signature to a PDF, and may later want the full Acrobat toolset.
+
+Strengths. 4.6★ from about 663K ratings at time of writing, October 2026. Free Fill & Sign. Works across mobile and web with Adobe cloud storage. The broadest feature set here once you pay.
+
+Limitations. Autofill from a saved profile is not listed; you type into each field. Scanning paper lives in the separate Adobe Scan app, and OCR of scanned PDFs is a paid feature. Requires iOS 18.3 or later. A large app with many paid upsells around the free tools.
+
+Acrobat Reader: PDF Editor on the App Store
+
+03
+
+### PDF Expert (Readdle) — Best All-Round PDF App for iPhone, iPad and Mac
+
+What it is. A fast PDF reader and editor for iPhone, iPad, Mac and Vision Pro. Fills PDF forms with text fields, checkboxes and radio buttons, supports AcroForms and static XFA forms, and signs documents with a drawn signature or one from an image, saved for reuse. Premium adds editing text and images, creating and converting PDFs, merging, splitting, compressing and AI summaries.
+
+Best for. People who want one polished PDF app across their Apple devices and mostly deal with fillable PDFs.
+
+Strengths. 4.7★ from about 216K ratings at time of writing, October 2026. Saved signature. Form support for AcroForms and static XFA, which trips up many apps. Reading, markup and audio notes in the free tier.
+
+Limitations. Form filling is aimed at fillable PDFs; on a flat form you add text by hand. Autofill from a saved profile and a document scanner are not listed in its description. Premium pricing is not listed in the description. Requires iOS 16.0 or later.
+
+PDF Expert: Editor & Reader on the App Store
+
+04
+
+### Forma (BP Mobile) — Best AI PDF Editor with a Built-in Scanner
+
+What it is. An AI-powered PDF editor from the makers of iScanner. Fill out any form, with autofill to speed through repetitive fields, and draw or type a signature once to reuse. A built-in scanner with OCR turns paper into searchable PDFs. Edit text with matching fonts, change a document by a typed or voice prompt, convert between PDF, Word, Excel, PowerPoint, JPG and TXT, and ask the AI assistant for summaries and rewrites. Documents sync through its cloud storage across iPhone, iPad and web.
+
+Best for. People who need to edit the words of a PDF, scan paper and fill forms in one app, and are comfortable with cloud sync.
+
+Strengths. 4.7★ from about 26K ratings at time of writing, October 2026. The closest feature set to Fillsafe for forms, plus a real editor and converter. Scanner with OCR built in.
+
+Limitations. Documents live in its cloud storage. Its AI assistant works on the content of your documents, so read its privacy policy before adding sensitive details. Subscription pricing is not listed in the description. Requires iOS 18.0 or later.
+
+Forma: PDF Document Editor on the App Store
+
+05
+
+### Docusign — Best for Sending Documents to Other People to Sign
+
+What it is. The e-signature service. Signing is free and unlimited: upload a document from email, Google Drive, Dropbox, Box or a photo scan, create your signature and sign. Paid Standard and Business Pro plans let you send documents out for signature with "Sign Here" tags, signing order, reminders and push notifications when someone signs. Its listing states compliance with the ESIGN Act, a full audit trail and encryption.
+
+Best for. Anyone who needs a contract, lease or permission slip signed by someone else, with a record of who signed when.
+
+Strengths. 4.9★ from about 832K ratings at time of writing, October 2026, the highest here. Free signing. The strongest story on legal validity and audit trail.
+
+Limitations. A signing workflow, not a form filler: fields for your own forms are placed by hand, and autofill from a saved profile is not listed. Sending requires a paid plan, with prices not listed in the description. Documents live in Docusign's cloud. Requires iOS 17.0 or later.
+
+Docusign - Upload & Sign Docs on the App Store
+
+06
+
+### pdfFiller (airSlate) — Best for a Template Library and Cloud Editing
+
+What it is. A cloud PDF editor: edit any PDF contract, invoice or tax form, highlight, erase or black out text, add text, dates and check marks, eSign, send an unlimited number of documents for signing, share with view, edit or sign permissions, and print, fax or export to Word, Excel and PowerPoint. A library of millions of fillable templates, unlimited cloud storage synced across devices, an offline mode, and a 7-day free trial of the paid features.
+
+Best for. Small businesses that want ready-made business, legal and tax templates and collaboration from one account.
+
+Strengths. 4.5★ from about 9.2K ratings at time of writing, October 2026. Template library. Sending for signature and faxing included. Offline mode that syncs later.
+
+Limitations. Account-based cloud storage. Subscription after the 7-day trial, with prices not listed in the description. The lowest rating in this list. Built around templates and collaboration rather than filling your own forms from a saved profile. Requires iOS 15.0 or later.
+
+pdfFiller: edit PDF documents on the App Store
+
+07
+
+### PDFgear — Best Free PDF Toolkit Without Limits
+
+What it is. A PDF viewer and editor whose listing promises free use of all functions with no trial watermark or page limits. View and print, highlight and annotate, add, delete, rotate and extract pages, fill out forms by inserting text, check marks and stamps, sign with a signature made from an image, the keyboard or a drawing, and manage files on the device and in iCloud.
+
+Best for. People who want to fill in and sign the occasional form for free, with no account and no upsell.
+
+Strengths. 4.7★ from about 8.9K ratings at time of writing, October 2026. Free. Files stay on the device or in your iCloud. Page organizing and stamps included.
+
+Limitations. Manual: you place text in each field yourself. Autofill, scanning and AI are not listed in this app; the company's scanner is a separate app. Requires iOS 15.0 or later.
+
+PDF Gear - PDF Editor & Reader on the App Store
+
+Side by side
+
+## Feature comparison
+
+"Not listed" means we did not find the feature in the app's App Store description at time of writing, October 2026.
+
+ |   | Fillsafe | Acrobat Reader | PDF Expert | Forma | Docusign | pdfFiller | PDFgear
+
+ | Flat or scanned forms | ✓ boxes and lines detected | ✓ add text anywhere | fillable forms; text can be added | ✓ any form | fields placed by hand | ✓ add text anywhere | ✓ insert text
+
+ | Autofill from saved details | ✓ profiles, family, company, ID documents | not listed | not listed | ✓ repetitive fields | not listed | not listed | not listed
+
+ | Scan a paper form | ✓ auto crop | separate Adobe Scan app | not listed | ✓ with OCR | ✓ photo scan for upload | not listed | not listed
+
+ | Your signature | ✓ drawn, kept on the phone | ✓ | ✓ drawn or image | ✓ drawn or typed | ✓ with audit trail | ✓ signature or initials | ✓ image, keyboard or drawing
+
+ | Send to others to sign | — | not listed | not listed | not listed | ✓ paid plans | ✓ unlimited | not listed
+
+ | AI | reads the blank form only; optional voice and photo restore | AI Assistant (paid) | summaries (Premium) | assistant and prompt editing | not listed | not listed | not listed
+
+ | Where your details are stored | on your iPhone, encrypted | device, optional Adobe cloud | not listed | its cloud, synced | Docusign cloud | pdfFiller cloud | device and iCloud
+
+ | Price model | $7.99/wk or $39.99/yr after 7-day trial | Fill & Sign free; Premium, 7-day trial | Free + Premium | Free + subscription | Free signing; paid to send | Subscription after 7-day trial | Free
+
+ | Minimum iOS | 17.0 | 18.3 | 16.0 | 18.0 | 17.0 | 15.0 | 15.0
+
+ | App Store rating (Oct 2026) | No ratings yet | 4.6★ · ~663K | 4.7★ · ~216K | 4.7★ · ~26K | 4.9★ · ~832K | 4.5★ · ~9.2K | 4.7★ · ~8.9K
+
+How we judged
+
+## Which app fits your situation
+
+An honest guide does not put the publisher's app first without saying why. Here is where each app genuinely wins, including the cases where ours is not the right pick. Ratings and review counts were checked on the US App Store in October 2026.
+
+ | Your situation | Best pick
+
+ | You type the same personal or company details into forms again and again | Fillsafe
+
+ | You were handed a paper form | Fillsafe or Forma
+
+ | You want a free way to add text and a signature to a fillable PDF | Acrobat Reader or PDFgear
+
+ | You need someone else to sign, with a record of who signed when | Docusign
+
+ | You want one PDF app across iPhone, iPad and Mac | PDF Expert
+
+ | You need to edit the text of a PDF, not just fill it | Forma, PDF Expert or Acrobat Reader
+
+ | You want ready-made business, legal and tax templates | pdfFiller
+
+ | Your details must not leave your phone | Fillsafe or PDFgear
+
+ | Track record matters most | Docusign or Acrobat Reader
+
+### What none of these apps do
+
+None of these apps, including ours, tells you which form you need, whether you qualify for anything or what to answer. None files the form with an agency for you, and none can promise that a recipient will accept a signature made on a phone. Check that you have the edition of the form you were asked for, and keep your own copy of anything important.
+
+For a simple fillable PDF, your iPhone may already be enough: in iOS 17 and later, Files, Mail and Notes can fill in form fields with AutoFill suggestions from your contact card, and Markup adds text and a signature. The apps above earn their place on flat and paper forms, on forms you fill often, and when other people have to sign.
+
+Questions
+
+## Frequently asked questions
+
+Why is your own app listed first?
+
+Fillsafe is the only app in this list built around one job: filling a form, including a flat or photographed one, from details saved on your iPhone, with the AI seeing only the blank form. It is also the newest app here, released in October 2026 with no ratings yet, it requires a subscription to fill forms, and it does not edit PDF text, convert files or send documents to others for signature. For those jobs, Acrobat Reader, PDF Expert, Forma or Docusign is the stronger pick.
+
+Can I fill in a PDF form on iPhone without an app?
+
+For a fillable PDF, often yes. In iOS 17 and later, Files, Mail and Notes can fill in form fields and suggest details from your contact card with AutoFill, and Markup can add text and a signature to any PDF. It works field by field and does not keep profiles for family members or a company. For flat or paper forms with many fields, a dedicated app saves time.
+
+Which app fills in a scanned or paper form?
+
+Fillsafe photographs the paper form, crops it and fills the boxes and lines from your saved details. Forma has a built-in scanner with OCR and lets you fill any form in the app. Acrobat Reader, pdfFiller and PDFgear let you place text anywhere on a PDF by hand; Adobe's scanning lives in the separate Adobe Scan app. Docusign accepts photo scans for upload and signing.
+
+Which app is best for a W-9?
+
+The IRS W-9 is a fillable PDF, so any app here can add text to it. Fillsafe fills the name, address and tax ID from the profile saved on your iPhone, asks for anything missing and lets you sign and reply from the same screen. Acrobat Reader's free Fill & Sign and PDF Expert work well if you prefer to type the details yourself.
+
+Is a signature made in these apps legally binding?
+
+It depends on the recipient and the document. Docusign states that its e-signatures comply with the ESIGN Act and keeps an audit trail of who signed when. A signature drawn in a form filler is a mark you place; many recipients accept it, while some require ink, a notary or a specific e-signature service. Fillsafe says so plainly and does not guarantee acceptance.
+
+Which apps keep my details on the phone?
+
+Fillsafe stores your saved details, documents, answers and signatures encrypted on your iPhone and sends the AI only the blank form. PDFgear lists files on the device and in iCloud. Acrobat Reader offers optional Adobe cloud storage. Forma, pdfFiller and Docusign are built around their own cloud storage and accounts, so read their privacy policies before adding sensitive details.
+
+## Fill the form. Skip the printer.
+
+ Learn about Fillsafe
+
+7-day free trial · iOS 17.0+ · more apps in Work & Documents
+
+Editorial guide and disclosure. This article is an editorial guide published by Loveiko Labs. We make Fillsafe, which is listed first with full disclosure. We are not affiliated with Adobe Inc. (Acrobat Reader), Readdle Technologies Limited (PDF Expert), BP Mobile LLC (Forma), Docusign, airSlate, Inc. (pdfFiller) or PDF GEAR TECH PTE. LTD. (PDFgear). Information about other apps is summarized from their public App Store listings at time of writing, October 2026; features, prices and ratings change.
+
+Not legal or tax advice. Nothing in this article is legal, tax, immigration or financial advice. Which form to use and what to put on it is your decision; for advice, talk to a qualified professional.
