@@ -153,6 +153,31 @@ HUBS = [
              "No. It does not tell you which form to use, whether you qualify for anything or what to answer. It copies the details you saved and confirmed into the form you chose. For advice, talk to a qualified professional."),
         ],
     },
+    {
+        "key": "morning",
+        "desc": 'Morno is an alarm clock for heavy sleepers: it rings even in Silent mode and Focus, keeps backup alarms ringing until you finish a short mission out of bed, and checks again 10 minutes later. Not a medical device.',
+        "slug": "mornings-routine",
+        "name": "Mornings & Routine",
+        "title": "Morning and routine apps",
+        "h1": "Out of bed <em>on the first alarm</em>.",
+        "eyebrow": "Mornings & Routine · 1 app",
+        "meta": "One iPhone app for mornings: Morno rings even in Silent mode and Focus, keeps backup alarms ringing every 2 minutes until you get up and finish a short mission, and checks again 10 minutes later with 30 steps. Missions are a photo of your spot, push-ups, squats or steps, all checked on your iPhone. An alarm clock, not a sleep tracker or a medical device.",
+        "short": "An alarm clock for heavy sleepers that checks you are really up.",
+        "intro": [
+            "Morno is for people who sleep through alarms or switch them off half-asleep. It rings even in Silent mode and Focus, and stopping the alarm does not end the morning: backup alarms ring every 2 minutes, up to 10 times, until you get out of bed and finish a short mission. Ten minutes later it checks again. Walk 30 steps, or the backup alarms come back.",
+            "Missions are a photo of your spot (coffee machine, kettle, bathroom), push-ups or squats counted by the camera, or 30 steps. Photos and step counts stay on your iPhone; there is no account, no ads, no tracking and no AI. Morno is an alarm clock, not a sleep tracker or a medical device, and it cannot remove the iPhone's Stop button.",
+        ],
+        "faq": [
+            ("Does Morno ring in Silent mode and Focus?",
+             "Yes. Morno schedules alarms through Apple's AlarmKit, which rings even in Silent mode and Focus. It needs iOS 26 or later, permission to schedule alarms, and an iPhone that is on and charged. A test alarm rings a minute after you set a mission, so you know it works before the morning that matters."),
+            ("Can I just tap Stop and go back to sleep?",
+             "iPhone keeps a Stop button on every alarm, and no app can remove it. If you stop the alarm before your mission, backup alarms ring every 2 minutes, up to 10 times, until you finish it. Ten minutes after that, Morno asks for 30 steps; miss the check and the backup alarms come back."),
+            ("Where do my mission photos go?",
+             "Nowhere. The photo of your spot and its fingerprint are kept on your iPhone and compared there each morning; morning photos are not saved. Push-ups and squats are counted by the front camera on the phone, and nothing is recorded or sent. Step counts come from the motion sensor and stay on the phone."),
+            ("Is Morno a sleep tracker or a medical app?",
+             "No. Morno is an alarm clock. It does not track sleep, diagnose or treat any sleep condition, and it cannot promise you will get up. Choose push-ups or squats only if exercise is safe for you, and for a morning you truly cannot miss, also set an alarm in the Clock app."),
+        ],
+    },
 ]
 
 # Order inside each hub = display order.
@@ -203,11 +228,14 @@ APPS = [
     # ── Work & Documents
     {"slug": "fillsafe", "name": "Fillsafe", "hub": "work", "store_id": 6823489021, "guide": "best-pdf-form-filler-apps-2026", "guide_title": "Best PDF form filler apps 2026", "seo_title": 'Fillsafe: AI PDF Form Filler, Scan, Autofill & Sign', "guide_seo_title": 'Best PDF Form Filler Apps 2026: 7 iPhone Apps Compared', "seo_desc": 'Open a PDF or photograph a paper form and Fillsafe fills it with the details saved on your iPhone. Check every field, sign and share one PDF. iPhone app.', "guide_seo_desc": 'We compare 7 PDF form filler apps for iPhone on flat and scanned forms, autofill, signatures, privacy and price, and say where a competitor is the better pick.',
      "tagline": "Open a PDF or photograph a paper form, fill it with the details saved on your iPhone, check, sign and share.", "tag": "PDF forms"},
+    # ── Mornings & Routine
+    {"slug": "morno", "name": "Morno", "hub": "morning", "store_id": 6819173872, "guide": "best-heavy-sleeper-alarm-apps-2026", "guide_title": "Best alarm clock apps for heavy sleepers 2026", "seo_title": 'Morno: Alarm Clock for Heavy Sleepers with Wake-Up Missions', "guide_seo_title": 'Best Alarm Clock Apps for Heavy Sleepers 2026 (7 Compared)', "seo_desc": 'Morno rings even in Silent mode and Focus, keeps backup alarms ringing until you finish a short mission out of bed, then checks again 10 minutes later. iPhone app.', "guide_seo_desc": 'We compare 7 alarm clock apps for heavy sleepers on iPhone: missions, backup alarms, wake-up checks, Silent mode, privacy and price, and say where a competitor is the better pick.',
+     "tagline": "An alarm clock for heavy sleepers: get up, finish a short mission to stop the backup alarms, and prove you are still up 10 minutes later.", "tag": "Alarm clock"},
 ]
 
 # Hero carousel: (app slug, index into the App Store screenshot list)
 HERO_POSTERS = [
-    ("watchsnap", 1), ("fillsafe", 0), ("cysta", 0), ("crysnap", 0), ("stacksnap", 0),
+    ("watchsnap", 1), ("morno", 0), ("fillsafe", 0), ("cysta", 0), ("crysnap", 0), ("stacksnap", 0),
     ("colorcheck", 0), ("two-sparrows", 0), ("sakinah", 0), ("jewelsnap", 0), ("herself", 0), ("veribag", 0),
 ]
 

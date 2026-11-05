@@ -4,7 +4,7 @@
   python3 tools/build.py            # regenerate pages + patch app pages / guides
   python3 tools/build.py --refresh  # also pull ratings + screenshots from the iTunes lookup API
 
-Generated:  /, /health/, /pregnancy-baby/, /resale/, /home-style/, /mind-faith/, /work-documents/, /apps/, /guides/,
+Generated:  /, /health/, /pregnancy-baby/, /resale/, /home-style/, /mind-faith/, /work-documents/, /mornings-routine/, /apps/, /guides/,
             /about/, /editorial-policy/, sitemap.xml, llms.txt (app list section)
 Patched in place (content untouched): /apps/<slug>/ and /best-*/ — nav, footer,
             breadcrumb + BreadcrumbList, hub accent, scripts, App Store ratings.
@@ -21,7 +21,7 @@ TODAY = datetime.date.today()
 TODAY_ISO = TODAY.isoformat()
 TODAY_H = TODAY.strftime("%B %Y")
 DEV_URL = "https://apps.apple.com/us/developer/id1478618306"
-ASSET_V = "8"  # bump when styles.css / site.js change (browsers cache them for a day)
+ASSET_V = "9"  # bump when styles.css / site.js change (browsers cache them for a day)
 
 HUB = {h["key"]: h for h in HUBS}
 APP = {a["slug"]: a for a in APPS}
@@ -82,7 +82,7 @@ def logo_svg(uid=None):
 
 
 
-NAV_LABEL = {"health": "Health", "baby": "Pregnancy &amp; Baby", "resale": "Resale", "home": "Home &amp; Style", "mind": "Mind &amp; Faith", "work": "Work &amp; Documents"}
+NAV_LABEL = {"health": "Health", "baby": "Pregnancy &amp; Baby", "resale": "Resale", "home": "Home &amp; Style", "mind": "Mind &amp; Faith", "work": "Work &amp; Documents", "morning": "Mornings &amp; Routine"}
 
 
 def nav(active=None):
@@ -153,7 +153,7 @@ def ld(obj):
 
 def page(path, title, desc, body, schema=(), theme="", active=None, og_title=None):
     url = SITE + path
-    og = SITE + "/icons/og-image.jpg?v=3"
+    og = SITE + "/icons/og-image.jpg?v=4"
     head = f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -318,7 +318,7 @@ def app_ld(app):
 
 ORG = {"@context": "https://schema.org", "@type": "Organization", "@id": SITE + "/#organization", "name": "Loveiko Labs",
        "url": SITE + "/", "logo": {"@type": "ImageObject", "url": SITE + "/icons/logo-512.png", "width": 512, "height": 512},
-       "description": "iOS app studio making focused iPhone apps for health tracking, pregnancy and baby, resale valuation, the home, prayer and Scripture, and paperwork.",
+       "description": "iOS app studio making focused iPhone apps for health tracking, pregnancy and baby, resale valuation, the home, prayer and Scripture, paperwork, and getting up in the morning.",
        "foundingDate": "2024", "sameAs": [DEV_URL]}
 
 
@@ -358,7 +358,7 @@ def build_home():
   <div class="ll-wrap ll-home-hero__grid">
     <div class="ll-enter">
       <h1>{len(APPS)} iOS apps, each built to solve <em>one problem.</em></h1>
-      <p class="ll-home-hero__sub">Track a health condition, check an ingredient in pregnancy, value a watch, fill in a PDF form, keep a Bible verse on your Lock Screen. Each Loveiko Labs app does one job well and says plainly what it can't do.</p>
+      <p class="ll-home-hero__sub">Track a health condition, check an ingredient in pregnancy, value a watch, fill in a PDF form, keep a Bible verse on your Lock Screen, get up on the first alarm. Each Loveiko Labs app does one job well and says plainly what it can't do.</p>
       <div class="ll-home-hero__cta">
         <a class="ll-btn" href="#hubs">Explore the apps <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
         <a class="ll-btn ll-btn--ghost" href="/about/">How we build</a>
@@ -439,7 +439,7 @@ def build_home():
          "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": app_ld(a)} for i, a in enumerate(APPS)]},
     ]
     page("/", "Loveiko Labs — iPhone apps that each solve one problem",
-         f"iOS studio with {len(APPS)} focused iPhone apps: health trackers, pregnancy and baby tools, watch and jewelry valuation, home helpers, prayer and Bible apps, and a PDF form filler.",
+         f"iOS studio with {len(APPS)} focused iPhone apps: health trackers, pregnancy and baby tools, watch and jewelry valuation, home helpers, prayer and Bible apps, a PDF form filler and an alarm clock for heavy sleepers.",
          body, schema, og_title="Loveiko Labs — focused iPhone apps")
 
 
@@ -527,14 +527,14 @@ def build_apps_index():
   <section class="ll-hub-hero">
     <p class="ll-eyebrow">The catalog · {len(APPS)} apps</p>
     <h1>Every Loveiko Labs app, <em>by category</em>.</h1>
-    <div class="ll-prose"><p>{len(APPS)} focused iPhone apps across health, pregnancy and baby, resale and valuation, home and style, mind and faith, and work and documents. All are free to download and each page lists what the app does not do.</p></div>
+    <div class="ll-prose"><p>{len(APPS)} focused iPhone apps across health, pregnancy and baby, resale and valuation, home and style, mind and faith, work and documents, and mornings and routine. All are free to download and each page lists what the app does not do.</p></div>
   </section>
   {sections}
 </div>'''
     schema = [crumbs_ld(trail), {"@context": "https://schema.org", "@type": "ItemList", "name": "All Loveiko Labs apps", "numberOfItems": len(APPS),
               "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f'{SITE}/apps/{a["slug"]}/', "name": a["name"]} for i, a in enumerate(APPS)]}]
     page("/apps/", f"All {len(APPS)} Loveiko Labs iPhone apps by category | Loveiko Labs",
-         f"The full Loveiko Labs catalog: {len(APPS)} focused iPhone apps for health tracking, pregnancy and baby, resale and valuation, home and style, mind and faith, and work and documents.", body, schema, active="apps")
+         f"The full Loveiko Labs catalog: {len(APPS)} focused iPhone apps for health tracking, pregnancy and baby, resale and valuation, home and style, mind and faith, work and documents, and mornings and routine.", body, schema, active="apps")
 
 
 def build_guides_index():
@@ -555,7 +555,7 @@ def build_guides_index():
     schema = [crumbs_ld(trail), {"@context": "https://schema.org", "@type": "CollectionPage", "url": SITE + "/guides/", "name": "Loveiko Labs buyer's guides",
               "hasPart": [{"@type": "Article", "headline": a["guide_title"], "url": f'{SITE}/{a["guide"]}/'} for a in APPS]}]
     page("/guides/", "Best iPhone app guides 2026 — honest comparisons | Loveiko Labs",
-         "Honest side-by-side comparisons of the best iPhone apps for GLP-1, PCOS, eczema, pregnancy, watches, jewelry, pests, PDF forms, prayer, affirmations and more.",
+         "Honest side-by-side comparisons of the best iPhone apps for GLP-1, PCOS, eczema, pregnancy, watches, jewelry, pests, PDF forms, alarm clocks, prayer, affirmations and more.",
          body, schema, active="guides")
 
 
@@ -577,7 +577,7 @@ def build_about():
       <h2 class="ll-h2">Many apps, one <em>narrow</em> definition of done.</h2>
       <div class="ll-prose">
         <p>Loveiko Labs started in 2024. It is self-funded: no agency work, no investor roadmap, no feature padding.</p>
-        <p>Most apps try to do everything. We do the opposite. Every app starts with a single question (is this gold real, is this ingredient okay in pregnancy, why is the baby crying, what do these liver numbers mean, how do I return this form without a printer) and a feature ships only if it helps answer it. That is what lets us ship a lot of apps without any of them turning into a dashboard.</p>
+        <p>Most apps try to do everything. We do the opposite. Every app starts with a single question (is this gold real, is this ingredient okay in pregnancy, why is the baby crying, what do these liver numbers mean, how do I return this form without a printer, how do I stop sleeping through my alarm) and a feature ships only if it helps answer it. That is what lets us ship a lot of apps without any of them turning into a dashboard.</p>
       </div>
     </div>
     <dl class="ll-facts ll-reveal">
@@ -599,7 +599,7 @@ def build_about():
     schema = [ORG, crumbs_ld(trail), {"@context": "https://schema.org", "@type": "AboutPage", "url": SITE + "/about/", "name": "About Loveiko Labs",
               "mainEntity": {"@id": SITE + "/#organization"}}]
     page("/about/", "About Loveiko Labs — iOS app studio | Loveiko Labs",
-         f"Loveiko Labs is an iOS studio founded in 2024, building {len(APPS)} focused iPhone apps for health, family, resale, the home, prayer and Scripture, and paperwork, one problem per app.",
+         f"Loveiko Labs is an iOS studio founded in 2024, building {len(APPS)} focused iPhone apps for health, family, resale, the home, prayer and Scripture, paperwork and mornings, one problem per app.",
          body, schema, active="about")
 
 

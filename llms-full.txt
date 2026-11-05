@@ -1,26 +1,26 @@
 # Loveiko Labs — full site text
 
-Generated 2026-10-29 from https://loveikolabs.com. Short index: https://loveikolabs.com/llms.txt
+Generated 2026-11-05 from https://loveikolabs.com. Short index: https://loveikolabs.com/llms.txt
 
 
 ---
 
 URL: https://loveikolabs.com/
 
-# 20 iOS apps, each built to solve one problem.
+# 21 iOS apps, each built to solve one problem.
 
-Track a health condition, check an ingredient in pregnancy, value a watch, fill in a PDF form, keep a Bible verse on your Lock Screen. Each Loveiko Labs app does one job well and says plainly what it can't do.
+Track a health condition, check an ingredient in pregnancy, value a watch, fill in a PDF form, keep a Bible verse on your Lock Screen, get up on the first alarm. Each Loveiko Labs app does one job well and says plainly what it can't do.
 
  Explore the apps 
  How we build
 
 4.9★avg. App Store rating
 
-20apps live
+21apps live
 
 168countries
 
-6 categories
+7 categories
 ## Find the app for your problem.
 
 Every category has its own page with the apps, honest comparisons with alternatives and answers to the questions people ask most.
@@ -61,10 +61,22 @@ A Bible verse on your Lock Screen, the words of your salah explained, and a calm
 
 Fill, check, sign and send PDF and paper forms without a printer.
 
+1 app
+
+### Mornings & Routine
+
+An alarm clock for heavy sleepers that checks you are really up.
+
 Just shipped
 ## New on the App Store.
 
 New apps ship every month. These are the latest; the full catalog, grouped by category, is on the apps page.
+
+ Morno Alarm clock
+
+An alarm clock for heavy sleepers: get up, finish a short mission to stop the backup alarms, and prove you are still up 10 minutes later.
+
+New on the App Store
 
  Fillsafe PDF forms
 
@@ -88,7 +100,7 @@ A Bible verse of the day on your Lock Screen, Home Screen and StandBy, every ver
 
 Understand the words of your salah phrase by phrase, with recitation, prayer times and qibla.
 
-★4.9
+★5.0
 
  Refluxora GERD / LPR
 
@@ -96,13 +108,7 @@ GERD and silent-reflux tracker for meals, heartburn and throat symptoms, with an
 
 ★5.0
 
- Cysta AI PCOS
-
-PCOS tracker for cycles, symptoms, meals and labs, with an AI coach and a doctor-ready PDF.
-
-★5.0
-
- All 20 apps 
+ All 21 apps 
 
 Buyer's guides
 ## Compare before you download.
@@ -118,12 +124,12 @@ Side-by-side rankings of the best iOS apps for one need, competitors included. W
  Includes CrySnap
 
  Resale & Valuation
- Best watch identifier apps
- Includes WatchSnap
+ Best thrift flipping apps
+ Includes SnapFlip
 
  Home & Style
- Best color analysis apps
- Includes ColorCheck
+ Best pest identifier apps
+ Includes PestSnap
 
  Mind & Faith
  Best Bible verse widget apps
@@ -133,7 +139,7 @@ Side-by-side rankings of the best iOS apps for one need, competitors included. W
  Best PDF form filler apps
  Includes Fillsafe
 
- All 20 guides 
+ All 21 guides 
 
 How we build
 ## Four rules every app follows.
@@ -154,7 +160,7 @@ Most apps need no account. Records stay on your iPhone wherever a feature allows
 
 Every app is free to download on iPhone and available in 168 countries.
 
- Browse all 20 apps
+ Browse all 21 apps
  See us on the App Store ↗
 
 ---
@@ -165,7 +171,7 @@ iOS studio · since 2024
 
 # One problem, one app, one honest answer.
 
-Loveiko Labs builds focused, single-purpose iPhone apps. Each one answers one specific, real-world question clearly and points to the next step you can actually take. 20 apps are live on the App Store in 168 countries, and the catalog grows every month.
+Loveiko Labs builds focused, single-purpose iPhone apps. Each one answers one specific, real-world question clearly and points to the next step you can actually take. 21 apps are live on the App Store in 168 countries, and the catalog grows every month.
 
 The studio
 
@@ -173,11 +179,11 @@ The studio
 
 Loveiko Labs started in 2024. It is self-funded: no agency work, no investor roadmap, no feature padding.
 
-Most apps try to do everything. We do the opposite. Every app starts with a single question (is this gold real, is this ingredient okay in pregnancy, why is the baby crying, what do these liver numbers mean, how do I return this form without a printer) and a feature ships only if it helps answer it. That is what lets us ship a lot of apps without any of them turning into a dashboard.
+Most apps try to do everything. We do the opposite. Every app starts with a single question (is this gold real, is this ingredient okay in pregnancy, why is the baby crying, what do these liver numbers mean, how do I return this form without a printer, how do I stop sleeping through my alarm) and a feature ships only if it helps answer it. That is what lets us ship a lot of apps without any of them turning into a dashboard.
 
 Founded2024
 
-Apps live20 on iOS
+Apps live21 on iOS
 
 Available in168 countries
 
@@ -209,7 +215,7 @@ Editorial policy
 
 This page explains who writes the content on loveikolabs.com, where the information comes from, and how we handle disclosure, health topics and corrections.
 
-Last updated October 2026
+Last updated November 2026
 
 ## Who writes these pages
 App pages, hub pages and buyer's guides are written and maintained by the Loveiko Labs team. We are app developers, not clinicians, appraisers or authenticators, and we write from that position.
@@ -236,7 +242,7 @@ We review hub pages and guides when apps or competitors change, and the review d
 
 URL: https://loveikolabs.com/guides/
 
-Buyer's guides · 20 comparisons
+Buyer's guides · 21 comparisons
 
 # The best iOS apps for each need, ranked honestly.
 
@@ -276,6 +282,9 @@ How we research and update these pages is described in our editorial policy.
 ### Work & Documents1 guide
 - Best PDF form filler apps
 
+### Mornings & Routine1 guide
+- Best alarm clock apps for heavy sleepers
+
 ---
 
 URL: https://loveikolabs.com/health/
@@ -287,7 +296,7 @@ Health · 7 apps
 Each app here is built around one condition or routine. They keep your symptoms, doses, meals and lab results in one private record, explain the numbers on your own reports in plain language, and turn months of notes into a short summary you can bring to an appointment.
 They do not diagnose, prescribe or replace your clinician. AI answers are grounded in published guidance from bodies such as the FDA, NIH and Mayo Clinic, and every app page lists what the app does not do.
 
-Last reviewed October 2026 · Editorial policy
+Last reviewed November 2026 · Editorial policy
 
 The apps
 
@@ -307,7 +316,7 @@ New on the App Store
 
 Scan supplement labels, spot duplicate nutrients and see what your stack really costs.
 
-★4.8
+★4.9
 
  About StackSnap
  Compare alternatives
@@ -327,7 +336,7 @@ Hair-loss coach with a free Norwood/Ludwig stage estimate and month-by-month pro
 
 Private eczema record for flares, itch, sleep and triggers, with a photo timeline for your dermatologist.
 
-★4.6
+★4.7
 
  About Salvora
  Compare alternatives
@@ -405,7 +414,7 @@ More from the studio
 
 ## Other categories
 
-Pregnancy & Baby2 apps →Resale & Valuation4 apps →Home & Style3 apps →Mind & Faith3 apps →Work & Documents1 apps →
+Pregnancy & Baby2 apps →Resale & Valuation4 apps →Home & Style3 apps →Mind & Faith3 apps →Work & Documents1 apps →Mornings & Routine1 apps →
 
 ---
 
@@ -418,7 +427,7 @@ Pregnancy & Baby · 2 apps
 BumpCheck answers the question every pregnant person asks in a store aisle: is this ingredient okay right now? Scan a barcode, photograph a label or paste a list, and it is checked against public CDC, ACOG and NIH guidance.
 CrySnap listens to a short recording of your baby's cry and suggests the most likely reason, such as hunger, tiredness or gas, with a confidence score and next steps. Neither app replaces your midwife, OB or paediatrician.
 
-Last reviewed October 2026 · Editorial policy
+Last reviewed November 2026 · Editorial policy
 
 The apps
 
@@ -473,7 +482,7 @@ More from the studio
 
 ## Other categories
 
-Health7 apps →Resale & Valuation4 apps →Home & Style3 apps →Mind & Faith3 apps →Work & Documents1 apps →
+Health7 apps →Resale & Valuation4 apps →Home & Style3 apps →Mind & Faith3 apps →Work & Documents1 apps →Mornings & Routine1 apps →
 
 ---
 
@@ -486,7 +495,7 @@ Resale & Valuation · 4 apps
 These apps are for the moment before money changes hands: an estate sale, a marketplace listing, a drawer of inherited pieces. Point your camera, and you get an identification, a market value range and the details worth checking.
 WatchSnap and VeriBag give a photo-based authenticity screening with the reasons behind it. They are a fast first filter, not certified authentication; for high-value purchases we always recommend a professional inspection as well.
 
-Last reviewed October 2026 · Editorial policy
+Last reviewed November 2026 · Editorial policy
 
 The apps
 
@@ -565,7 +574,7 @@ More from the studio
 
 ## Other categories
 
-Health7 apps →Pregnancy & Baby2 apps →Home & Style3 apps →Mind & Faith3 apps →Work & Documents1 apps →
+Health7 apps →Pregnancy & Baby2 apps →Home & Style3 apps →Mind & Faith3 apps →Work & Documents1 apps →Mornings & Routine1 apps →
 
 ---
 
@@ -578,7 +587,7 @@ Home & Style · 3 apps
 PestSnap identifies the bug, bite or droppings in a photo and tells you what to do next, from a simple fix to calling a professional. RoofingCalc Pro works offline on a roof or in a truck and turns measurements into squares, pitch, rafters and materials.
 ColorCheck finds your 12-season color palette from a selfie, then gives a BUY or SKIP verdict when you point the camera at a piece of clothing.
 
-Last reviewed October 2026 · Editorial policy
+Last reviewed November 2026 · Editorial policy
 
 The apps
 
@@ -608,7 +617,7 @@ New on the App Store
 
 Find your 12-season color palette, then get BUY or SKIP on any piece of clothing.
 
-★4.9
+★5.0
 
  About ColorCheck
  Compare alternatives
@@ -645,7 +654,7 @@ More from the studio
 
 ## Other categories
 
-Health7 apps →Pregnancy & Baby2 apps →Resale & Valuation4 apps →Mind & Faith3 apps →Work & Documents1 apps →
+Health7 apps →Pregnancy & Baby2 apps →Resale & Valuation4 apps →Mind & Faith3 apps →Work & Documents1 apps →Mornings & Routine1 apps →
 
 ---
 
@@ -659,7 +668,7 @@ Two Sparrows is a Bible verse widget for your Lock Screen, Home Screen and Stand
 Sakinah explains the salah you already know by heart: Al-Fatiha, the words of the prayer and short surahs, one phrase at a time, with the Arabic text, its meaning and recitation. Prayer times and the qibla are included and stay free.
 Herself is a self-practice tool for calm and confidence. You describe what you want, read aloud for 15 seconds, and hear a one-minute scene of your moment going well in an AI voice made from yours. It is not therapy and does not promise results.
 
-Last reviewed October 2026 · Editorial policy
+Last reviewed November 2026 · Editorial policy
 
 The apps
 
@@ -669,7 +678,7 @@ The apps
 
 Understand the words of your salah phrase by phrase, with recitation, prayer times and qibla.
 
-★4.9
+★5.0
 
  About Sakinah
  Compare alternatives
@@ -732,7 +741,7 @@ More from the studio
 
 ## Other categories
 
-Health7 apps →Pregnancy & Baby2 apps →Resale & Valuation4 apps →Home & Style3 apps →Work & Documents1 apps →
+Health7 apps →Pregnancy & Baby2 apps →Resale & Valuation4 apps →Home & Style3 apps →Work & Documents1 apps →Mornings & Routine1 apps →
 
 ---
 
@@ -745,7 +754,7 @@ Work & Documents · 1 app
 Fillsafe is for the form you have to return today: a W-9, a lease application, job paperwork or a school form. Open the PDF or photograph the paper, and the fields are filled with the details you saved on your iPhone. You check every highlighted answer, sign with your finger and share one PDF.
 Your details, documents and signatures stay on your iPhone, encrypted. AI is used to read blank forms and plan where each detail goes; your iPhone writes in the values. Fillsafe is a document tool, not legal, tax or immigration advice, and it does not file forms for you.
 
-Last reviewed October 2026 · Editorial policy
+Last reviewed November 2026 · Editorial policy
 
 The apps
 
@@ -791,7 +800,66 @@ More from the studio
 
 ## Other categories
 
-Health7 apps →Pregnancy & Baby2 apps →Resale & Valuation4 apps →Home & Style3 apps →Mind & Faith3 apps →
+Health7 apps →Pregnancy & Baby2 apps →Resale & Valuation4 apps →Home & Style3 apps →Mind & Faith3 apps →Mornings & Routine1 apps →
+
+---
+
+URL: https://loveikolabs.com/mornings-routine/
+
+Mornings & Routine · 1 app
+
+# Out of bed on the first alarm.
+
+Morno is for people who sleep through alarms or switch them off half-asleep. It rings even in Silent mode and Focus, and stopping the alarm does not end the morning: backup alarms ring every 2 minutes, up to 10 times, until you get out of bed and finish a short mission. Ten minutes later it checks again. Walk 30 steps, or the backup alarms come back.
+Missions are a photo of your spot (coffee machine, kettle, bathroom), push-ups or squats counted by the camera, or 30 steps. Photos and step counts stay on your iPhone; there is no account, no ads, no tracking and no AI. Morno is an alarm clock, not a sleep tracker or a medical device, and it cannot remove the iPhone's Stop button.
+
+Last reviewed November 2026 · Editorial policy
+
+The apps
+
+## Morning and routine apps by Loveiko Labs
+
+### Morno Alarm clock
+
+An alarm clock for heavy sleepers: get up, finish a short mission to stop the backup alarms, and prove you are still up 10 minutes later.
+
+New on the App Store
+
+ About Morno
+ Compare alternatives
+ App Store ↗
+
+Compare
+
+## Honest comparisons, competitors included
+
+Each guide ranks the best iOS apps for one need, explains where competitors are the better pick, and discloses that we make one of the apps on the list.
+
+### Best alarm clock apps for heavy sleepers 2026 →
+How Morno compares with the alternatives on features, price and limits.
+
+Questions
+
+## Frequently asked questions
+
+Does Morno ring in Silent mode and Focus?
+
+Yes. Morno schedules alarms through Apple's AlarmKit, which rings even in Silent mode and Focus. It needs iOS 26 or later, permission to schedule alarms, and an iPhone that is on and charged. A test alarm rings a minute after you set a mission, so you know it works before the morning that matters.
+Can I just tap Stop and go back to sleep?
+
+iPhone keeps a Stop button on every alarm, and no app can remove it. If you stop the alarm before your mission, backup alarms ring every 2 minutes, up to 10 times, until you finish it. Ten minutes after that, Morno asks for 30 steps; miss the check and the backup alarms come back.
+Where do my mission photos go?
+
+Nowhere. The photo of your spot and its fingerprint are kept on your iPhone and compared there each morning; morning photos are not saved. Push-ups and squats are counted by the front camera on the phone, and nothing is recorded or sent. Step counts come from the motion sensor and stay on the phone.
+Is Morno a sleep tracker or a medical app?
+
+No. Morno is an alarm clock. It does not track sleep, diagnose or treat any sleep condition, and it cannot promise you will get up. Choose push-ups or squats only if exercise is safe for you, and for a morning you truly cannot miss, also set an alarm in the Clock app.
+
+More from the studio
+
+## Other categories
+
+Health7 apps →Pregnancy & Baby2 apps →Resale & Valuation4 apps →Home & Style3 apps →Mind & Faith3 apps →Work & Documents1 apps →
 
 ---
 
@@ -1354,7 +1422,7 @@ iOS App · Supplement Tracker · Drug Interaction Checker
 
 If you take several supplements, it is easy to double up on an ingredient or lose track of what the stack costs. StackSnap scans any bottle, breaks down every ingredient using the NIH DSLD database (130,000+ products), and shows you exactly what you're spending versus what you're saving. Plus a drug interaction check to review with your pharmacist.
 
- ★★★★★ 4.8 on the App Store
+ ★★★★★ 4.9 on the App Store
 
  Download on the App Store
  See how it works
@@ -1455,7 +1523,7 @@ An honest side-by-side. Full disclosure: StackSnap is our app. We've tried to be
 
  | Annual price | $39.99 | ~$69–79 | ~$99–200
 
- | App Store rating | 4.8★ (13 ratings) | 4.8★ (30K+ ratings) | 4.4★ (15K+ ratings)
+ | App Store rating | 4.9★ (18 ratings) | 4.8★ (30K+ ratings) | 4.4★ (15K+ ratings)
 
 The fundamental difference: SuppCo uses proprietary "TrustScores" — composite ratings whose formula is opaque; users have no way to verify why one supplement got 7.2 and another got 6.4. StackSnap shows actual dollars instead of scores, with ingredient data sourced directly to verifiable NIH DSLD entries. Prove It (4.4★, 15K+ ratings) centers on its own product scores and testing data. StackSnap focuses on duplicates, upper limits and what your stack costs.
 
@@ -5374,7 +5442,7 @@ The App Store has a small number of watch identifier apps. Most focus on identif
 
  | Vintage watch coverage | Era-specific signatures | Limited | Limited
 
- | App Store rating | 4.8★ (55 ratings) | ~4.8★ (75) | ~4.9★ (3,000+)
+ | App Store rating | 4.8★ (57 ratings) | ~4.8★ (75) | ~4.9★ (3,000+)
 
  | Price | $6.99/wk · $39.99/yr | ~$5.99/wk · ~$29.99/yr | Free + paid tiers
 
@@ -5845,9 +5913,9 @@ An honest side-by-side across the leading iOS jewelry identifier apps. JewelSnap
 
  | Annual price | $29.99/yr | ~$39.99/yr | Varies
 
- | App Store rating | 4.8★ (44 ratings) | 4.69★ · 231 ratings | 4.00★ · 251 ratings
+ | App Store rating | 4.8★ (50 ratings) | 4.69★ · 231 ratings | 4.00★ · 251 ratings
 
-Where Jewelry Identifier — Appraisal beats JewelSnap: larger review base (231 vs 44 ratings), lower minimum iOS version (14.0+ vs 17.0+), and more interface languages today. If you use an older iPhone or need a non-English UI, that app may suit you better. For era dating, wide hallmark coverage, stolen-property checks, and PDF export, JewelSnap is the stronger tool.
+Where Jewelry Identifier — Appraisal beats JewelSnap: larger review base (231 vs 50 ratings), lower minimum iOS version (14.0+ vs 17.0+), and more interface languages today. If you use an older iPhone or need a non-English UI, that app may suit you better. For era dating, wide hallmark coverage, stolen-property checks, and PDF export, JewelSnap is the stronger tool.
 
 In practice
 
@@ -6853,7 +6921,7 @@ An honest side-by-side. The fundamental difference: SnapFlip connects to the eBa
 
  | iOS minimum | 17.0+ | 17.0+ | 17.0+
 
- | App Store rating | 4.9★ (48 ratings) | ~4.8★ (20K+ ratings) | ~4.7★ (2K+ ratings)
+ | App Store rating | 4.9★ (60 ratings) | ~4.8★ (20K+ ratings) | ~4.7★ (2K+ ratings)
 
 Full disclosure: SnapFlip is our app. ThriftAI has a far larger review base (20K+ ratings), a genuine strength if you weight track record heavily. Choose SnapFlip if you need real sold data, multi-platform pricing, and a listing generator. Choose ThriftAI if you prefer the most established app. Both offer free trials — try both, scan the same five items, compare prices against live eBay sold listings. Whichever matches reality better is your app.
 
@@ -8188,7 +8256,7 @@ iOS App · AI Color Analysis · Shopping Guard
 
 Store lighting makes it hard to tell whether a color suits you, and the wrong shade often ends up unworn. ColorCheck scans any clothing item in 3 seconds and tells you BUY (87% match) or SKIP (23% match) based on your specific 12-season color palette. Plus a savings counter, closet audit, and a 14-page PDF color report.
 
- ★★★★★ 4.9 on the App Store
+ ★★★★★ 5.0 on the App Store
 
  Download on the App Store
  See how it works
@@ -8287,7 +8355,7 @@ Style DNA launched in 2018 and is the category leader by review count (7,099 rat
 
  | Annual price | $39.99 | ~$69–99 | ~$415 (weekly only)
 
- | App Store rating | 4.9★ (18 ratings) | ~4.5★ (7,099 ratings) | —
+ | App Store rating | 5.0★ (19 ratings) | ~4.5★ (7,099 ratings) | —
 
 The fundamental difference: Style DNA determines your color season and returns a palette plus styling content — the output is the palette. ColorCheck uses the same color season determination as the entry point but is built around the in-store BUY/SKIP scanner for individual clothing items. Choose ColorCheck if you want decision support on specific items when you're in Zara or scanning thrift store finds. Choose Style DNA if you want extensive outfit recommendations and lookbooks. Both apps offer free access — try each before subscribing.
 
@@ -10557,3 +10625,492 @@ Fillsafe stores your saved details, documents, answers and signatures encrypted 
 Editorial guide and disclosure. This article is an editorial guide published by Loveiko Labs. We make Fillsafe, which is listed first with full disclosure. We are not affiliated with Adobe Inc. (Acrobat Reader), Readdle Technologies Limited (PDF Expert), BP Mobile LLC (Forma), Docusign, airSlate, Inc. (pdfFiller) or PDF GEAR TECH PTE. LTD. (PDFgear). Information about other apps is summarized from their public App Store listings at time of writing, October 2026; features, prices and ratings change.
 
 Not legal or tax advice. Nothing in this article is legal, tax, immigration or financial advice. Which form to use and what to put on it is your decision; for advice, talk to a qualified professional.
+
+---
+
+URL: https://loveikolabs.com/apps/morno/
+
+iOS App · Mornings & Routine · Alarm clock for heavy sleepers
+
+# Morno — the alarm that checks you're up ten minutes later
+
+Morno rings even in Silent mode and Focus. Stopping it does not end your morning: backup alarms ring every 2 minutes until you get out of bed and finish a short mission, and 10 minutes later Morno asks for 30 steps. Photos and step counts stay on your iPhone.
+
+ Download on the App Store
+ See how it works
+
+iPhone · iOS 26.0+ · 7-day free trial on the weekly plan · no account · no ads
+
+Overview
+
+## What is Morno?
+
+Morno is an alarm clock for heavy sleepers. Most alarms go quiet the moment you tap them. With Morno, stopping the alarm does not end the morning: backup alarms ring every 2 minutes, up to 10 times, until you get out of bed and finish a short mission. Ten minutes later, Morno checks again. Walk 30 steps, or the backup alarms come back.
+
+It is built for the mornings that go wrong the same way every time: the alarm rings, a half-asleep hand switches it off, and the next thing you know it is an hour later. Morno rings even in Silent mode and Focus, through Apple's AlarmKit, and it asks for proof that you are up rather than a tap. The proof is a mission you pick the night before: a photo of your coffee machine, kettle or bathroom, push-ups or squats counted by the camera, or 30 steps with no camera at all.
+
+You test the mission tonight. A real alarm rings a minute later, so you know the sound, the mission and the permissions work before the morning that matters. The Mornings tab then keeps a record of how long it took you to get up, morning by morning.
+
+What Morno does not do. It does not track your sleep, play sleep sounds or diagnose anything; it is an alarm clock, not a medical device or a treatment for any sleep condition. It cannot remove the Stop button that iPhone keeps on every alarm, and it cannot promise you will get up. Creating or changing alarms requires a Morno Plus subscription, and the app needs iOS 26 or later.
+
+Audience
+
+## Who Morno is for
+
+### You turn alarms off in your sleep
+
+Stopping the alarm is not the end. Backup alarms ring every 2 minutes, up to 10 times, until you have finished your mission out of bed.
+
+### You get up, then go back to bed
+
+Ten minutes after the mission, Morno asks for 30 steps. Miss the check, and the backup alarms follow you back under the covers.
+
+### You have a flight or an exam
+
+Add a Big morning with the time and how long it takes to get there. Morno shows when to wake and when to leave, adds an extra backup alarm and a second check, and reminds you the night before.
+
+### You start a first shift
+
+New job, early start, no routine yet. Set the alarm, test it tonight, and let the mission get you to the kettle before you have a chance to negotiate.
+
+### You share a room
+
+The Roommate-friendly sound pack builds up quietly, and the mission, not the volume, is what gets you out of bed.
+
+### You do not want another app watching you
+
+No account, no ads, no tracking, no AI. Your mission photo and your step counts stay on your iPhone.
+
+Capabilities
+
+## What Morno includes
+
+- Rings in Silent mode and Focus. Alarms are scheduled through Apple's AlarmKit, so they ring even with the switch on silent or a Focus on, with loud sounds that build. Requires iOS 26 and permission to schedule alarms.
+
+- Backup alarms after Stop. Stop the alarm before your mission and backup alarms ring every 2 minutes, up to 10 times, until you finish it.
+
+- Missions you pick tonight. A photo of your spot, compared with the photo you saved, right on your iPhone. Push-ups or squats, with the camera counting your reps out loud. Or 30 steps, no camera needed. Chain up to three tasks in order, like coffee jar, then 15 squats. Photo not working today? Walk 30 steps instead and carry on.
+
+- Check again. Ten minutes after the mission, Morno asks for 30 steps to show you are still up. Went back to bed? The backup alarms come back. A live countdown between checks shows on the Lock Screen and in the Dynamic Island.
+
+- Test alarm. When you set a mission, a real alarm rings a minute later, so you know it works before the morning that matters.
+
+- Big mornings. Flight, exam, interview or first shift: add the time and how long it takes to get there. Morno shows when to wake and when to leave, adds one extra backup alarm and a full second check, and asks you at 9:30 PM the night before to make sure everything is ready.
+
+- Everyday alarms. Up to 8 alarms on any days of the week. Skip tomorrow, skip the next alarm or turn alarms off until Monday, from the app or from Control Center. 12 alarm sounds in 4 packs: Heavy sleeper, Big morning, Gentle but persistent, Roommate-friendly. Lock Screen and StandBy widgets. A Mornings tab with how long it took you to get up. Light and dark themes.
+
+- Private by design. No account, no ads, no tracking, no AI. The photo of your spot, your rep counts and your step counts stay on your iPhone. Subscriptions run through Apple and RevenueCat under a random ID. Follows your iPhone's language, with 19 languages listed on the App Store.
+
+Workflow
+
+## How Morno works — tonight and tomorrow morning
+
+Setup takes a few minutes the first evening. After that, the alarm repeats on the days you chose.
+
+- 1. Tonight: pick a mission and test it.Photograph your spot, choose push-ups, squats or 30 steps, or chain up to three. A real test alarm rings in a minute, so you know it works.
+
+- 2. Morning: it rings.Even in Silent mode and Focus, with sounds that build. Stopping the alarm does not end your morning.
+
+- 3. Get up and do your mission.Match the photo, finish the reps or walk the steps. Until you do, backup alarms ring every 2 minutes, up to 10 times.
+
+- 4. Ten minutes later: check again.Walk 30 steps to show you are still up. Went back to bed? The backup alarms come back.
+
+- 5. See your mornings.The Mornings tab shows how long each morning took. Add a Big morning when a flight, exam or first shift is coming.
+
+Comparison
+
+## Morno vs Alarmy vs Wayk vs PushClock vs SuperAlarm
+
+An honest side-by-side based on each app's public App Store listing at time of writing, November 2026. All five are mission alarms: the alarm stops when you do something, not when you tap. "Not listed" means we did not find the feature in the app's App Store description.
+
+ |   | Morno | Alarmy | Wayk | PushClock | SuperAlarm
+
+ | Rings in Silent mode and Focus | ✓ Apple AlarmKit, iOS 26 | not listed | not listed | not listed | not listed
+
+ | After you tap Stop | backup alarms every 2 minutes, up to 10 times, until the mission is done | Anti-Snooze; mission to dismiss | alarm stops only when the mission is done | rings again seconds later until the mission is done | "prevent falling back asleep"; infinite snooze until you wake
+
+ | Check again later | ✓ 30 steps after 10 minutes; miss it and the backup alarms return | not listed | not listed | ✓ type a code a few minutes after | ✓ "Wake up check"
+
+ | Missions | photo of your spot, push-ups, squats, 30 steps; chain up to 3 | math, memory games, shaking, squats, photo | push-ups, photo of the sky, make your bed, find an object, read a verse or affirmation aloud | 25+: camera-counted exercise, AI-checked photos, math, memory, quizzes, drawing; stack several | math, memory, barcode, object scan, Face ID, walking
+
+ | Where a photo mission is checked | on your iPhone, against the photo you saved; morning photos not saved | not listed | not listed | "AI checks the photo"; where is not listed | not listed
+
+ | Wake and leave times for a big day | ✓ Big mornings | not listed | not listed | not listed | not listed
+
+ | Sleep tracking and sleep sounds | none, by design | ✓ snore and sleep tracker, sleep sounds | not listed | not listed | not listed
+
+ | Price model | $7.99/week after a 7-day trial, or $39.99/year | free features; premium with a 7-day trial | Wayk Pro required after setup; price not listed | subscription required; price not listed | free download; paid features not described
+
+ | Minimum iOS | 26.0 | 17.0 | 17.0 | 26.0 | 17.0
+
+ | App Store rating | No ratings yet (released Nov 2026) | 4.8★ · ~251K ratings | 4.7★ · ~21K ratings | 4.7★ · ~6.9K ratings | 4.5★ · ~5.4K ratings
+
+Honest read: Pick Alarmy if you want the most established mission alarm with sleep tracking and sounds in one app, and the most ratings by far. Pick PushClock for the widest choice of missions and app blocking until you are up. Pick Wayk for a simple mission alarm with a streak. Pick SuperAlarm if scanning a barcode or showing your face is the proof you want. Pick Morno if you tap Stop half-asleep and need an alarm that rings in Silent mode and Focus, keeps coming back, and checks again ten minutes later, with photos and steps staying on your iPhone. See the full alarm clock apps for heavy sleepers guide.
+
+In practice
+
+## Situations where Morno helps
+
+Illustrative examples of how the features fit into a morning, not user reviews.
+
+### The 6 a.m. flight
+
+You add a Big morning with the departure time and the hour it takes to reach the airport. At 9:30 PM Morno asks whether everything is ready. In the morning it shows when to wake and when to leave, with an extra backup alarm and a second check in case you sit back down.
+
+### The Stop you don't remember
+
+The alarm rang, you stopped it, you have no memory of it. Two minutes later the backup alarm rings, and again, until you are standing at the coffee machine with the camera matching the photo you saved.
+
+### Back under the covers
+
+Mission done, kettle on, and you lie down "for a second". Ten minutes after the mission Morno asks for 30 steps. You do not take them, so the backup alarms come back.
+
+### The hotel room
+
+Away from home, your coffee machine is not there. You switch tonight's mission to squats or 30 steps, or save a new spot where you are staying, and test it before you sleep.
+
+Pricing
+
+## Free to download, then Morno Plus Weekly or Yearly
+
+### Morno Plus Weekly
+
+$7.99 / week
+
+- 7-day free trial for new subscribers
+
+- Create and change alarms, missions and Big mornings
+
+- Cancel anytime in Apple settings
+
+### Morno Plus Yearly
+
+$39.99 / year
+
+- ≈ $0.77 / week, the lowest price per week
+
+- Charged when you subscribe, no free trial
+
+- Billed once per year; switch from weekly in Settings
+
+US prices shown; local prices are displayed in the app and on Apple's purchase sheet before you confirm. The weekly trial is offered once per Apple Account; payment is charged when the trial ends unless you cancel at least 24 hours before. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. Manage them in iPhone Settings → Apple Account → Subscriptions. After access ends, plans already enabled on this iPhone keep working with their missions, backup alarms and checks; creating or changing plans and turning an explicitly disabled alarm back on need an active subscription.
+
+Questions
+
+## Frequently asked questions
+
+What is Morno?
+
+Morno is an alarm clock for heavy sleepers on iPhone. It rings even in Silent mode and Focus, and stopping the alarm does not end your morning: backup alarms ring every 2 minutes, up to 10 times, until you get out of bed and finish a short mission. Ten minutes later it checks again with 30 steps. It is an alarm clock, not a sleep tracker or a medical device.
+
+Does Morno ring in Silent mode and Focus?
+
+Yes. Morno schedules alarms through Apple's AlarmKit, which rings even in Silent mode and Focus. It needs iOS 26 or later, permission to schedule alarms, and an iPhone that is on and charged. When you set a mission, a real test alarm rings a minute later so you know it works before the morning that matters.
+
+What happens if I tap Stop?
+
+iPhone keeps a Stop button on every alarm, and no app can remove it. If you tap Stop before your mission, Morno's backup alarms ring every 2 minutes, up to 10 times, until you finish the mission. For a morning you truly cannot miss, Morno itself suggests also setting an alarm in the Clock app.
+
+What is the check again?
+
+Ten minutes after you finish your mission, Morno asks you to walk 30 steps to show you are still up. If you went back to bed and miss the check, the backup alarms come back. A live countdown between the mission and the check shows on the Lock Screen and in the Dynamic Island.
+
+Which missions can I choose?
+
+A photo of your spot, such as the coffee machine, kettle, coffee jar or bathroom, which Morno compares with the photo you saved, on your iPhone. Push-ups or squats, counted out loud by the front camera. Or 30 steps, with no camera needed. You can chain up to three tasks in order, and if the photo does not match one day, you can walk 30 steps instead and carry on.
+
+What is a Big morning?
+
+A Big morning is for a flight, exam, interview or first shift. You add the time and how long it takes to get there; Morno shows when to wake and when to leave, adds one extra backup alarm and a full second check, and asks you at 9:30 PM the night before to make sure everything is ready. A Big morning rings even while everyday alarms are turned off until Monday.
+
+Where do my photos, reps and steps go?
+
+They stay on your iPhone. The photo of your spot is kept as a small copy and a numeric fingerprint on the phone and compared there each morning; morning photos are not saved. Push-ups and squats are counted by the camera on the phone, and nothing is recorded, saved or sent. Step counts come from the motion sensor and are not sent anywhere. There is no account, no ads, no tracking and no AI. Apple and RevenueCat receive only your purchase under a random ID.
+
+How much does Morno cost?
+
+Morno is free to download. Creating or changing alarms and missions requires Morno Plus: in the US, $7.99 per week with a 7-day free trial for new subscribers, or $39.99 per year, charged when you subscribe with no trial. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period, in iPhone Settings.
+
+What still works after my subscription ends?
+
+Plans already enabled on your iPhone keep working with their missions, backup alarms and repeat checks. You can view your saved plans and Mornings history, turn alarms off, skip a ring or pause a plan, and finish an ongoing mission. Creating or changing plans, preparing new mission photos and turning an explicitly disabled alarm back on require an active subscription.
+
+Which iPhones and languages does Morno support?
+
+Morno runs on iPhone with iOS 26.0 or later, because it uses Apple's AlarmKit to ring in Silent mode and Focus. It follows your iPhone's language; the App Store lists 19 languages, including English, Spanish, French, German, Portuguese, Italian, Dutch, Polish, Russian, Turkish, Arabic, Hebrew, Chinese, Japanese and Korean. Rated 4+ on the App Store.
+
+Not a medical device. Morno is an alarm clock. It does not diagnose, treat or prevent any sleep disorder or other condition. If you often cannot wake up, feel very sleepy during the day, or think you may have a sleep or attention condition, talk to a doctor.
+
+About the Stop button. iPhone keeps a Stop button on every alarm, and no app can remove it. Morno's missions, backup alarms and check again make it harder to go back to sleep, but they cannot make it impossible, and whether an alarm rings also depends on your iPhone being on, charged and allowed to schedule alarms. For anything you cannot afford to miss, also set an alarm in the Clock app or on another device.
+
+Exercise and safety. Choose push-ups or squats only if exercise is safe for you, and stop if you feel pain, dizziness or shortness of breath. Right after waking you may be unsteady: get up slowly, turn on a light and keep the path to your spot clear. Photo recognition, rep counting and step counting can make mistakes, for example in a dark room; every mission has another way to finish it.
+
+More from the studio
+
+## Related on Loveiko Labs
+
+### Best alarm clock apps for heavy sleepers 2026 →
+
+How Morno compares with Alarmy, PushClock, Wayk, SuperAlarm, Awake and Sleep Cycle, and when another app is the better pick.
+
+### Mornings & Routine apps →
+
+Our apps for getting the day started, beginning with Morno.
+
+### All Loveiko Labs apps →
+
+Focused iPhone apps for health, family, resale, the home, mind and faith, work and mornings.
+
+## Get up. Stay up.
+
+ Download Morno on the App Store
+
+7-day free trial on the weekly plan · iOS 26.0+ · photos and steps stay on your iPhone
+
+---
+
+URL: https://loveikolabs.com/best-heavy-sleeper-alarm-apps-2026/
+
+Editorial · 2026 Guide · Last updated November 2026
+
+# Best Alarm Clock Apps for Heavy Sleepers 2026 — the ones that come back after Stop
+
+Seven iPhone apps for people who sleep through alarms or switch them off half-asleep, compared honestly, including our own with full disclosure.
+
+ See the list
+
+Last updated November 2026 · ratings checked on the US App Store at time of writing
+
+At a glance
+
+Apps compared7
+CategoryMornings & Routine
+ We make MornoIt is in this ranking. Where a competitor is the better pick, the guide says so.
+
+Overview
+
+## How we chose these apps
+
+A heavy sleeper does not need a louder alarm. The alarm already rings; the problem is the hand that switches it off and the body that lies back down. The apps worth considering make stopping the alarm cost something, keep coming back, or check again a few minutes later. This guide covers seven iPhone apps in 2026 and who each one is really for.
+
+We looked at what matters at 6 a.m., not what looks good on a store page:
+
+- Silent mode and Focus. Whether the listing says the alarm rings with the switch on silent or a Focus on.
+
+- After you tap Stop. Whether the alarm stays stopped, demands a mission first, or keeps coming back.
+
+- A later check. Whether the app tests you again some minutes later, to catch you going back to bed.
+
+- Missions. What you have to do, and whether a photo mission is checked on the phone or by a cloud service.
+
+- Everything else. Sleep tracking, sounds, integrations, and which iOS version the app needs.
+
+- Price and track record. What is free, what is paid, and how many ratings the app has.
+
+None of these apps is a medical device or a treatment for a sleep condition, and none can remove the Stop button that iPhone keeps on every alarm. App descriptions below are summarized from each app's public App Store listing at time of writing, November 2026.
+
+The List
+
+## 7 alarm clock apps for heavy sleepers on iPhone in 2026
+
+01
+
+### Morno — Best for People Who Tap Stop and Go Back to Sleep (Our App, Full Disclosure)
+
+Disclosure. Morno is built by Loveiko Labs, the studio publishing this article. We list it first for one specific need: an alarm that rings in Silent mode and Focus, keeps backup alarms ringing after Stop until a short mission is done, and checks again ten minutes later, with photos and step counts staying on the phone. If you want sleep tracking, dozens of mission types, music alarms, or an app that runs on iOS 17, see #2 to #7.
+
+What it is. An alarm clock for heavy sleepers built on Apple's AlarmKit. Stopping the alarm does not end the morning: backup alarms ring every 2 minutes, up to 10 times, until you finish your mission out of bed. The missions are a photo of your spot (coffee machine, kettle, bathroom), compared with the photo you saved on your iPhone; push-ups or squats counted out loud by the camera; or 30 steps with no camera. Chain up to three. Ten minutes later Morno asks for 30 steps; miss the check and the backup alarms come back. A test alarm rings a minute after you set a mission. Big mornings add wake and leave times for a flight, exam, interview or first shift, with an extra backup alarm and a second check.
+
+Best for. People who switch alarms off in their sleep or get up and lie back down, and want proof-of-getting-up without an account or a cloud service looking at their photos.
+
+Strengths. States that it rings in Silent mode and Focus. Backup alarms and a later check in one flow. Photos, rep counts and steps stay on the iPhone; no account, no ads, no tracking, no AI. Big mornings with a 9:30 PM reminder the night before. Lock Screen and StandBy widgets, a live countdown in the Dynamic Island, 12 sounds in 4 packs including Roommate-friendly, 19 languages. Honest about the Stop button.
+
+Limitations. Released November 2026, with no App Store ratings yet. Requires iOS 26. Morno Plus is required to create or change alarms: $7.99/week after a 7-day trial, or $39.99/year with no trial. Three mission types, not dozens. No sleep tracking, no sleep sounds, no music alarms. Photo recognition and rep counting can fail in a dark room, so every mission has a 30-step fallback.
+
+Morno overview on Loveiko Labs
+
+02
+
+### Alarmy (Delight Room) — Best All-Round Mission Alarm with Sleep Tracking
+
+What it is. The alarm and sleep app whose listing claims 75 million users and a No. 1 ranking in over 90 countries. Wake-up missions include math, memory games, shaking, squats and a photo mission; an Anti-Snooze feature is aimed at heavy sleepers. Around the alarm sit a snore and sleep tracker, calm sleep sounds and bedtime reminders. The listing describes the alarm clock, sleep tracker and sleep sounds as free, with premium features behind a 7-day free trial.
+
+Best for. People who want the most established mission alarm and would like sleep tracking and sounds in the same app.
+
+Strengths. 4.8★ from about 251K ratings at time of writing, November 2026, by far the most here. 31 languages. A generous free tier. Runs on iOS 17.
+
+Limitations. Ringing in Silent mode or Focus is not listed. A later wake-up check after dismissal is not listed. A large app with a sleep tracker, sounds, routines and premium upsells around the alarm. Premium prices are not listed in the description.
+
+Alarmy - Loud alarm clock on the App Store
+
+03
+
+### PushClock (Kaizen Technologies) — Best for the Widest Choice of Missions and App Blocking
+
+What it is. A mission alarm with more than 25 ways to wake up: push-ups, squats, sit-ups, jumping jacks, high knees and planks counted by the camera; steps and shake with no camera; photo missions checked by AI, such as making your bed, finding an object, touching grass, a sky photo or a custom target; math, memory, flag and language quizzes, a Bible verse or a drawing; and a few for fun. Missions stack on one alarm. Silence or swipe the alarm and it rings again seconds later until the mission is done. A Wake-up Check asks you to type a code a few minutes after. App blocking keeps distracting apps shut from bedtime until you finish. Streaks and achievements. Wake up to almost any song, 100+ built-in sounds or your own voice.
+
+Best for. People who want variety in their missions and a phone that stays locked until they are up.
+
+Strengths. 4.7★ from about 6.9K ratings at time of writing, November 2026. The longest mission list here. Wake-up check and app blocking in one app. Built for iOS 26.
+
+Limitations. A subscription is required for everything, with the price not listed in the description. Photo missions are checked by AI and the listing does not say where photos go, so read its privacy policy. Ringing in Silent mode or Focus is not stated in the listing. Requires iOS 26.
+
+PushClock - Loud Alarm Clock on the App Store
+
+04
+
+### Wayk (Dialed Labs) — Best Simple Mission Alarm with a Streak
+
+What it is. Choose a mission before bed; when the alarm rings, the alarm turns off only when the mission is done. Missions include push-ups, a photo of the sky, making your bed, finding a random object, reading a Bible verse, or reading an affirmation aloud. Streaks and morning insights, unlimited alarms. After the setup questions, an active Wayk Pro subscription is required to set alarms and use missions.
+
+Best for. People who want a straightforward mission alarm with a streak to protect, without a sleep tracker attached.
+
+Strengths. 4.7★ from about 21K ratings at time of writing, November 2026. A clear, simple flow. Runs on iOS 17. 15 languages.
+
+Limitations. Ringing in Silent mode, backup alarms after Stop and a later wake-up check are not listed. A subscription is required after setup, with the price not listed in the description. Where photo missions are checked is not listed.
+
+Wayk: Alarm Clock to Wake Up on the App Store
+
+05
+
+### SuperAlarm — Best for Barcode and Face ID Missions
+
+What it is. A mission alarm with six ways to dismiss: math problems, memory games, barcode scanning, object scanning, Face ID and walking. A Wake up check is meant to stop you drifting off again, snooze repeats until you wake, and the app cannot be deleted while an alarm is ringing. Quick alarms for naps, widgets and weekday/weekend schedules. The listing asks for location permission to show weather.
+
+Best for. People who want to scan the shampoo bottle or show their face to prove they are up.
+
+Strengths. 4.5★ from about 5.4K ratings at time of writing, November 2026. Wake up check. Barcode and Face ID missions, which few apps offer. Runs on iOS 17. 15 languages.
+
+Limitations. Ringing in Silent mode or Focus is not listed. The listing does not describe its pricing. The lowest rating in this list. Asks for location to show weather, which an alarm does not need.
+
+SuperAlarm - Loud Alarm Clock on the App Store
+
+06
+
+### Awake (unorderly) — Best for a Morning Briefing After the Alarm
+
+What it is. An alarm with missions (walk a set number of steps, push-ups, math challenges, puzzles) and a Wake-Up Check that can ring again if needed, followed by a Morning Briefing: weather, calendar events, upcoming tasks from Structured, sleep timing from Apple Health, and a one sec integration for blocking social media. Loud or gentle tones, custom alarm sounds, recurring alarms and sleep schedules, adjustable snooze, bedtime reminders, widgets, Control Center, Shortcuts and Siri. Some features require Awake Pro.
+
+Best for. People who want to see their day the moment they are up, and already use Structured or Apple Health.
+
+Strengths. 4.7★ from about 1.5K ratings at time of writing, November 2026. Wake-up check. Integrations with Structured, Apple Health and one sec. Built for iOS 26.
+
+Limitations. Fewer ratings than the others. 8 languages. Pro pricing is not listed. Snooze is adjustable rather than removed, so it is easier to go back to sleep than with the stricter apps here. Ringing in Silent mode or Focus is not stated in the listing. Requires iOS 26.
+
+Awake: Math Puzzle Alarm Clock on the App Store
+
+07
+
+### Sleep Cycle — Best Gentle Alternative: Wake in Light Sleep Instead
+
+What it is. A sleep tracker with a Smart Alarm that wakes you during your lightest sleep phase, using sound analysis or the accelerometer with no wearable. Snore and cough tracking, sleep sounds and stories, an AI sleep coach, long-term trends and comparisons, and premium tools including Apple Health sync and a Philips Hue sunrise. The listing claims more than 40 million downloads.
+
+Best for. People who wake up groggy rather than sleep through alarms, and want to improve the sleep itself.
+
+Strengths. 4.7★ from about 32K ratings at time of writing, November 2026. A long track record. Sleep insights the mission alarms do not attempt. Runs on iOS 16.2.
+
+Limitations. The opposite approach: no missions, no backup alarms, no wake-up check, so a heavy sleeper can dismiss it like any other alarm. The phone listens or senses movement all night, so read its privacy policy. Premium prices are not listed in the description.
+
+Sleep Cycle - Tracker & Sounds on the App Store
+
+Side by side
+
+## Feature comparison
+
+"Not listed" means we did not find the feature in the app's App Store description at time of writing, November 2026.
+
+ |   | Morno | Alarmy | PushClock | Wayk | SuperAlarm | Awake | Sleep Cycle
+
+ | Rings in Silent mode and Focus | ✓ AlarmKit | not listed | not listed | not listed | not listed | not listed | not listed
+
+ | After you tap Stop | backup alarms every 2 min, up to 10× | Anti-Snooze; mission to dismiss | rings again seconds later | stops only when the mission is done | snooze repeats until you wake | adjustable snooze | smart alarm; snooze not listed
+
+ | Check again later | ✓ 30 steps after 10 min | not listed | ✓ type a code | not listed | ✓ | ✓ | —
+
+ | Missions | photo of your spot, push-ups, squats, 30 steps; chain 3 | math, memory, shake, squats, photo | 25+, stackable | push-ups, sky photo, bed, object, verse, affirmation | math, memory, barcode, object, Face ID, walking | steps, push-ups, math, puzzles | —
+
+ | Photo mission checked | on your iPhone | not listed where | by AI; where not listed | not listed where | not listed where | — | —
+
+ | Sleep tracking | — | ✓ with snore tracking | — | — | — | via Apple Health in the briefing | ✓ the core feature
+
+ | Price model | $7.99/wk after 7-day trial, or $39.99/yr | free; premium with 7-day trial | subscription required | subscription required after setup | not described | free + Awake Pro | free + premium
+
+ | Minimum iOS | 26.0 | 17.0 | 26.0 | 17.0 | 17.0 | 26.0 | 16.2
+
+ | Languages | 19 | 31 | 16 | 15 | 15 | 8 | 13
+
+ | App Store rating (Nov 2026) | No ratings yet | 4.8★ · ~251K | 4.7★ · ~6.9K | 4.7★ · ~21K | 4.5★ · ~5.4K | 4.7★ · ~1.5K | 4.7★ · ~32K
+
+How we judged
+
+## Which app fits your situation
+
+An honest guide does not put the publisher's app first without saying why. Here is where each app genuinely wins, including the cases where ours is not the right pick. Ratings and review counts were checked on the US App Store in November 2026.
+
+ | Your situation | Best pick
+
+ | You tap Stop half-asleep and need the alarm to come back and check again | Morno or PushClock
+
+ | You want sleep tracking and sleep sounds with your alarm | Alarmy or Sleep Cycle
+
+ | You want the most mission types, or your phone locked until you are up | PushClock
+
+ | You want to prove you are up with a barcode or your face | SuperAlarm
+
+ | You want a simple mission and a streak | Wayk
+
+ | You want weather, calendar and tasks right after the alarm | Awake
+
+ | You wake up groggy and want gentler timing, not a harder alarm | Sleep Cycle
+
+ | Your mission photos must stay on your phone | Morno
+
+ | You are on iOS 17 or 18 | Alarmy, Wayk, SuperAlarm or Sleep Cycle
+
+ | Track record matters most | Alarmy or Sleep Cycle
+
+ | A flight, exam or first shift is coming | Morno (Big morning), plus a second alarm in the Clock app
+
+### What none of these apps do
+
+None of these apps, including ours, can remove the Stop button that iPhone keeps on every alarm, and none can guarantee you will get up. None is a medical device: if you regularly cannot wake up or feel very sleepy during the day, that is a question for a doctor, not an app. Choose exercise missions only if exercise is safe for you.
+
+The iPhone's own Clock app rings reliably in Silent mode and Focus but stops when you tap Stop and offers only a snooze. In iOS 26, Apple's AlarmKit lets third-party apps schedule alarms that ring through Silent mode and Focus too; before that, third-party alarms relied on notifications and sound, which iOS settings could affect, so check each app's help pages. Whichever app you choose, keep a Clock alarm as a second alarm on a morning you cannot miss.
+
+Questions
+
+## Frequently asked questions
+
+Why is your own app listed first?
+
+Morno is the only app in this list whose listing describes all three of these together: ringing in Silent mode and Focus through Apple's AlarmKit, backup alarms that keep ringing after you tap Stop until a short mission is done, and a check ten minutes later that brings the alarms back if you went back to bed, with mission photos and step counts staying on the phone. It is also the newest app here, released in November 2026 with no ratings yet, it needs iOS 26, it has three mission types rather than dozens, and it does not track sleep or play music. For those needs, Alarmy, PushClock, Wayk, SuperAlarm, Awake or Sleep Cycle is the stronger pick.
+
+Can the iPhone's Clock app do this?
+
+The Clock app rings reliably in Silent mode and Focus, but it stops when you tap Stop and offers only a snooze. It has no missions, no backup alarms and no later check. In iOS 26, Apple's AlarmKit lets third-party apps schedule alarms that also ring through Silent mode and Focus, which is what the newest apps here build on. For a morning you cannot miss, keep a Clock alarm as a second alarm whichever app you choose; Morno's own terms say the same.
+
+Which alarm apps ring in Silent mode and Focus?
+
+Morno states in its listing that it rings even in Silent mode and Focus through AlarmKit. PushClock and Awake require iOS 26, the version that introduced AlarmKit, but their App Store descriptions do not state it, so check their help pages. Alarmy, Wayk, SuperAlarm and Sleep Cycle run on iOS 16 or 17 and their listings do not mention Silent mode; before AlarmKit, third-party alarms relied on notifications and sound, which iOS settings could affect.
+
+What is a wake-up check, and which apps have one?
+
+A wake-up check is a second test some minutes after you dismiss the alarm, to catch you if you went back to bed. Morno asks for 30 steps ten minutes after the mission and brings the backup alarms back if you miss it. PushClock asks you to type a code a few minutes after your mission. SuperAlarm and Awake list a wake-up check too. Alarmy, Wayk and Sleep Cycle do not list one.
+
+Do I have to pay for a mission alarm?
+
+Usually, for the parts that get you out of bed. Morno needs Morno Plus to create or change alarms: $7.99 a week after a 7-day trial, or $39.99 a year. Wayk and PushClock state that a subscription is required, without listing prices. Alarmy's listing calls the alarm, sleep tracker and sounds free, with premium features behind a 7-day trial. Awake and Sleep Cycle put some features behind a paid tier. SuperAlarm's listing does not describe its pricing.
+
+Can an alarm app treat a sleep problem?
+
+No. None of these apps is a medical device, and none diagnoses or treats a sleep disorder. If you regularly cannot wake up, feel very sleepy during the day, or suspect a sleep or attention condition, talk to a doctor. Choose exercise missions only if exercise is safe for you.
+
+## Get up. Stay up.
+
+ Learn about Morno
+
+7-day free trial on the weekly plan · iOS 26.0+ · more apps in Mornings & Routine
+
+Editorial guide and disclosure. This article is an editorial guide published by Loveiko Labs. We make Morno, which is listed first with full disclosure. We are not affiliated with Delight Room Co., Ltd. (Alarmy), Kaizen Technologies LLC (PushClock), Dialed Labs Inc. (Wayk), the developer of SuperAlarm, unorderly GmbH (Awake) or Sleep Cycle AB. Information about other apps is summarized from their public App Store listings at time of writing, November 2026; features, prices and ratings change.
+
+Not medical advice. Nothing in this article is medical advice. An alarm app does not diagnose or treat any sleep condition; if you often cannot wake up or feel very sleepy during the day, talk to a doctor. Choose exercise missions only if exercise is safe for you.

@@ -2,7 +2,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <body style="margin:0;background:#ddd"><div id="log"></div>
 <script>
-const APPS=['jabwell','stacksnap','folik','salvora','cysta','hepatica','refluxora','bumpcheck','crysnap','watchsnap','jewelsnap','veribag','snapflip','pestsnap','roofingcalc','colorcheck','sakinah','herself','two-sparrows','fillsafe'];
+const APPS=['jabwell','stacksnap','folik','salvora','cysta','hepatica','refluxora','bumpcheck','crysnap','watchsnap','jewelsnap','veribag','snapflip','pestsnap','roofingcalc','colorcheck','sakinah','herself','two-sparrows','fillsafe','morno'];
 const load=src=>new Promise((r,j)=>{const i=new Image();i.onload=()=>r(i);i.onerror=j;i.src=src;});
 function rr(c,x,y,w,h,r){c.beginPath();c.roundRect(x,y,w,h,r);}
 async function mark(size){
@@ -19,20 +19,20 @@ async function og(){
   c.fillStyle='#0e1116';c.font='600 30px Inter';c.fillText('Loveiko',140,101);const lw=c.measureText('Loveiko ').width;
   c.fillStyle='#565c6a';c.font='500 30px Inter';c.fillText('Labs',140+lw,101);
   c.fillStyle='#0e1116';c.font='680 74px Inter';c.letterSpacing='-3px';
-  c.fillText('20 focused iPhone apps for',72,236);c.fillText('health, family, resale,',72,318);
+  c.fillText('21 focused iPhone apps for',72,236);c.fillText('health, family, resale, work,',72,318);
   c.font='italic 400 84px "Instrument Serif"';c.letterSpacing='-1px';
-  const t='home, faith and work.';const tw=c.measureText(t).width;const gr=c.createLinearGradient(72,0,72+tw,0);
+  const t='home, faith and mornings.';const tw=c.measureText(t).width;const gr=c.createLinearGradient(72,0,72+tw,0);
   [['#2b7d34',0],['#3f9a47',.5],['#0f766e',1]].forEach(([s,o])=>gr.addColorStop(o,s));
   c.fillStyle=gr;c.fillText(t,72,404);
-  c.letterSpacing='0px';c.fillStyle='#565c6a';c.font='500 22px Inter';c.fillText('Health · Pregnancy & Baby · Resale · Home & Style · Mind & Faith · Work & Documents',72,462);
+  c.letterSpacing='0px';c.fillStyle='#565c6a';c.font='500 20px Inter';c.fillText('Health · Pregnancy & Baby · Resale · Home & Style · Mind & Faith · Work & Documents · Mornings & Routine',72,462);
   const icons=await Promise.all(APPS.map(s=>load('/icons/sm/'+s+'.jpg')));
-  let x=72;const y=518,sz=48,gap=5;
+  let x=72;const y=518,sz=44,gap=5;
   icons.forEach(im=>{c.save();rr(c,x,y,sz,sz,14);c.clip();c.drawImage(im,x,y,sz,sz);c.restore();x+=sz+gap;});
   return cv;
 }
 async function save(name,cv){const r=await fetch('http://localhost:8412/?name='+name,{method:'POST',body:cv.toDataURL('image/png')});return name+': '+await r.text();}
 (async()=>{
-  await document.fonts.load('680 74px Inter');await document.fonts.load('italic 84px "Instrument Serif"');await document.fonts.load('500 22px Inter');
+  await document.fonts.load('680 74px Inter');await document.fonts.load('italic 84px "Instrument Serif"');await document.fonts.load('500 20px Inter');
   const out=[];
   const o=await og();document.body.appendChild(o);out.push(await save('og-image.png',o));
   document.getElementById('log').textContent=out.join(' | ');window.DONE=out;

@@ -1,7 +1,7 @@
 /* ════════════════════════════════════════════════════════════════════════
    LOVEIKO LABS — DESIGN SYSTEM v3  ·  ll-* namespace
    Light by default, automatic dark mode. Each hub carries its own accent:
-   .t-health (teal) · .t-baby (rose) · .t-resale (amber) · .t-home (violet) · .t-mind (blue) · .t-work (slate)
+   .t-health (teal) · .t-baby (rose) · .t-resale (amber) · .t-home (violet) · .t-mind (blue) · .t-work (slate) · .t-morning (orange)
    Fonts: Inter (UI/body) · Fraunces (bold italic accents)
    ════════════════════════════════════════════════════════════════════════ */
 
@@ -35,6 +35,7 @@
   --home: #8b5cf6;   --home-ink: #6d28d9;   --home-soft: #efe9fd;
   --mind: #3b82f6;   --mind-ink: #1d4ed8;   --mind-soft: #e6eefc;
   --work: #64748b;   --work-ink: #475569;   --work-soft: #eceff4;
+  --morning: #ea580c; --morning-ink: #c2410c; --morning-soft: #fdeadf;
   /* brand: Loveiko Labs green (logo) */
   --studio: #6ac570; --studio-ink: #2b7d34; --studio-soft: #e7f5e8;
 
@@ -80,6 +81,7 @@
     --home-ink: #a78bfa;   --home-soft: rgba(139,92,246,0.14);
     --mind-ink: #7aa7ff;   --mind-soft: rgba(59,130,246,0.14);
     --work-ink: #a9b6c9;   --work-soft: rgba(100,116,139,0.16);
+    --morning-ink: #fb923c; --morning-soft: rgba(234,88,12,0.14);
     --studio-ink: #6ac570; --studio-soft: rgba(106,197,112,0.12);
     --brand-grad: linear-gradient(100deg, #6ac570 0%, #9be3a0 55%, #6ac570 100%);
   }
@@ -91,6 +93,7 @@
 .t-home   { --accent: var(--home);   --accent-ink: var(--home-ink);   --accent-soft: var(--home-soft); }
 .t-mind   { --accent: var(--mind);   --accent-ink: var(--mind-ink);   --accent-soft: var(--mind-soft); }
 .t-work   { --accent: var(--work);   --accent-ink: var(--work-ink);   --accent-soft: var(--work-soft); }
+.t-morning { --accent: var(--morning); --accent-ink: var(--morning-ink); --accent-soft: var(--morning-soft); }
 
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; overflow-x: clip; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
@@ -796,6 +799,12 @@ a { color: inherit; }
 .ll-hubs:has(> :nth-child(6)) .ll-hub-tile h3 { font-size: clamp(24px, 2.3vw, 30px); }
 @media (max-width: 1000px) { .ll-hubs:has(> :nth-child(6)) .ll-hub-tile:nth-child(n) { grid-column: span 6; } }
 @media (max-width: 680px) { .ll-hubs:has(> :nth-child(6)) .ll-hub-tile:nth-child(n) { grid-column: 1 / -1; } }
+/* seven categories: three wide tiles, then four narrower ones; tablet keeps the first tile full width so the rest pair up */
+.ll-hubs:has(> :nth-child(7)) .ll-hub-tile:nth-child(n) { grid-column: span 3; }
+.ll-hubs:has(> :nth-child(7)) .ll-hub-tile:nth-child(-n+3) { grid-column: span 4; }
+.ll-hubs:has(> :nth-child(7)) .ll-hub-tile:nth-child(n+4) h3 { font-size: clamp(22px, 1.9vw, 26px); }
+@media (max-width: 1000px) { .ll-hubs:has(> :nth-child(7)) .ll-hub-tile:nth-child(n) { grid-column: span 6; } .ll-hubs:has(> :nth-child(7)) .ll-hub-tile:nth-child(1) { grid-column: 1 / -1; } }
+@media (max-width: 680px) { .ll-hubs:has(> :nth-child(7)) .ll-hub-tile:nth-child(n) { grid-column: 1 / -1; } }
 
 /* components that follow a section heading get the same rhythm */
 .ll-section > h2 ~ .ll-apps, .ll-section > h2 ~ .ll-hub-links, .ll-section > h2 ~ .ll-principles, .ll-section > h2 ~ .ll-guides { margin-top: 28px; }
