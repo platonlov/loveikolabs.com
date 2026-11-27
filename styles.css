@@ -571,6 +571,8 @@ a { color: inherit; }
 .ll-cta-band p { color: rgba(244,245,247,.72); }
 .ll-cta-band__sub { margin: -10px auto 26px; max-width: 52ch; }
 .ll-cta-band .ll-cta-band__actions { justify-content: center; margin: 0; }
+.ll-cta-band .ll-hero__cta { justify-content: center; }
+.ll-cta-band .ll-hero__meta { margin-inline: auto; }
 .ll-cta-band .ll-btn { background: #fff; color: #0e1116; border-color: #fff; }
 .ll-cta-band .ll-btn--ghost { background: transparent; color: #fff; border-color: rgba(255,255,255,.3); }
 
