@@ -153,7 +153,7 @@ def ld(obj):
     return '<script type="application/ld+json">\n' + json.dumps(obj, indent=1, ensure_ascii=False) + "\n</script>"
 
 
-def page(path, title, desc, body, schema=(), theme="", active=None, og_title=None, stylesheet=None):
+def page(path, title, desc, body, schema=(), theme="", active=None, og_title=None, stylesheet=None, footer_links=""):
     url = SITE + path
     og = SITE + "/icons/og-image.jpg?v=4"
     head = f'''<!DOCTYPE html>
@@ -187,7 +187,7 @@ def page(path, title, desc, body, schema=(), theme="", active=None, og_title=Non
 <main id="main">
 {body}
 </main>
-{footer()}
+{footer(footer_links)}
 <script src="/site.js?v={ASSET_V}" defer></script>
 </body>
 </html>
@@ -605,6 +605,15 @@ def build_about():
          body, schema, active="about")
 
 
+INSTAGRAM_DATA_LINKS = """<div>
+      <strong>Instagram data</strong>
+      <ul>
+        <li><a href="/services/instagram/privacy/">Instagram privacy policy</a></li>
+        <li><a href="/services/instagram/data-deletion/">Instagram data deletion instructions</a></li>
+      </ul>
+    </div>"""
+
+
 def build_instagram():
     path = "/services/instagram/"
     trail = [("Loveiko Labs", "/"), ("Creator services", path)]
@@ -644,7 +653,64 @@ def build_instagram():
     service = {"@context": "https://schema.org", "@type": "Service", "name": "Instagram management for creators",
                "url": SITE + path, "description": desc, "provider": {"@id": SITE + "/#organization"}}
     page(path, "Instagram Management for Creators | Loveiko Labs", desc, body, [ORG, crumbs_ld(trail), service],
-         active="services", stylesheet="/services/instagram/service.css?v=2")
+         active="services", stylesheet="/services/instagram/service.css?v=2", footer_links=INSTAGRAM_DATA_LINKS)
+
+
+def build_instagram_privacy_pages():
+    service = "/services/instagram/"
+    privacy = service + "privacy/"
+    deletion = service + "data-deletion/"
+    contact = '<a href="mailto:platon@loveikolabs.com">platon@loveikolabs.com</a>'
+    pages = [
+        (
+            privacy,
+            "Instagram privacy policy",
+            "How Loveiko Labs handles Instagram data for reporting and planned Reels publishing through loveiko-metrics.",
+            "This policy covers how Loveiko Labs uses data from authorized Instagram professional accounts through our Meta app, loveiko-metrics.",
+            [
+                ("Reporting",
+                 """<p>Our existing reporting integration reads profile and media information and insights for an authorized account. We use account identifiers and usernames to identify the account, and media identifiers and metrics to prepare reports about its Instagram performance.</p>"""),
+                ("Planned Reels publishing",
+                 """<p>For planned client publishing, an account owner or authorized representative would grant access through Meta. An authorized Loveiko Labs operator would request each post on the client’s behalf.</p>
+    <p>To identify the destination account, check permissions and submit the requested Reel, we would use the account ID and username, relevant business and permission data, and API access credentials issued by Meta. When provided, we would send the video and caption to Meta. We would use the publishing result, such as a status, error or media ID, to confirm the outcome or troubleshoot a failed post.</p>"""),
+                ("Who handles the data",
+                 """<p>Loveiko Labs staff who manage or support the relevant account use this data to provide the authorized service. Meta manages Instagram and the authorization process. Its APIs supply account data and insights for reporting and would receive the content and publishing requests for Reels.</p>
+    <p>Infrastructure providers supporting the integration may process data as part of running or hosting the service. We use the data to operate and support the authorized integration.</p>"""),
+                ("How long we keep data",
+                 """<p>We retain connection details and Meta access credentials as needed to maintain authorized access. We keep reporting data as needed to prepare and refer to reports. For planned publishing, we would keep supplied content and publishing results as needed to complete the requested work, confirm outcomes and troubleshoot.</p>"""),
+                ("Privacy questions and deletion",
+                 f"""<p>Email {contact} with privacy questions or follow our <a href="{deletion}">Instagram data deletion instructions</a> to request removal.</p>"""),
+            ],
+        ),
+        (
+            deletion,
+            "Instagram data deletion instructions",
+            "How to disconnect loveiko-metrics and ask Loveiko Labs to delete stored data associated with your Instagram account.",
+            "You can ask Loveiko Labs to remove access and delete stored data associated with your Instagram account in our Meta app, loveiko-metrics.",
+            [
+                ("Send a deletion request",
+                 f"""<p>Email {contact} with the subject “Instagram data deletion request.” Include your Instagram @handle, the affected service (reporting, Reels publishing or both), and whether you want to disconnect the whole account. Leave out passwords, access tokens and login codes.</p>"""),
+                ("How we handle your request",
+                 """<p>We may ask you to confirm that you own or are authorized to act for the Instagram account. Once verified, we’ll remove the affected integration’s access and delete associated data we hold for that service, such as stored reporting data or any supplied publishing content and results. For a full disconnection, we’ll also remove stored connection details and access credentials for the account. We’ll follow up by email about the request.</p>"""),
+                ("Revoke access in Meta",
+                 """<p>You can also remove loveiko-metrics in the app or business integration settings for the Meta account that granted access. Revoking access stops future use of that authorization. Email us as well if you want us to delete data already stored by Loveiko Labs.</p>"""),
+                ("Posts already on Instagram",
+                 f"""<p>Posts already published remain on Instagram until you remove them there. Use the Instagram account’s controls to delete a post. For details about data the integration handles, see the <a href="{privacy}">Instagram privacy policy</a>.</p>"""),
+            ],
+        ),
+    ]
+    for path, title, desc, intro, sections in pages:
+        trail = [("Loveiko Labs", "/"), ("Creator services", service), (title, path)]
+        body = f'''<div class="ll-wrap">
+  {crumbs_html(trail)}
+  <section class="ll-hub-hero">
+    <h1>{title}</h1>
+    <div class="ll-prose"><p>{intro}</p></div>
+    <p class="ll-updated">Last updated December 12, 2026</p>
+  </section>
+  {"".join(f'<section class="ll-section"><h2>{heading}</h2>{content}</section>' for heading, content in sections)}
+</div>'''
+        page(path, f"{title} | Loveiko Labs", desc, body, [crumbs_ld(trail)], footer_links=INSTAGRAM_DATA_LINKS)
 
 
 def build_editorial():
@@ -999,6 +1065,7 @@ if __name__ == "__main__":
     build_guides_index()
     build_about()
     build_instagram()
+    build_instagram_privacy_pages()
     build_editorial()
     build_404()
     patch_pages()
