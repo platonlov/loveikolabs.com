@@ -612,17 +612,18 @@ def build_instagram():
     body = f'''<div class="ll-wrap creator">
   {crumbs_html(trail)}
   <section class="creator-hero" aria-labelledby="creator-title">
+    <img class="creator-landscape" src="/services/instagram/tre-cime.jpg" alt="" width="960" height="640" fetchpriority="high">
     <div class="creator-intro">
-      <h1 id="creator-title">Instagram management for creators</h1>
-      <p>Send us your videos. We set up your profile, prepare your Reels and keep them going out on schedule.</p>
+      <h1 id="creator-title">Instagram management <em>for creators</em></h1>
+      <p>You make the videos. We design your profile and publish your Reels on schedule.</p>
       <a class="ll-btn" href="#services">Explore the services</a>
     </div>
     <figure class="creator-sample">
       <div class="creator-cover">
-        <img src="tre-cime.jpg" alt="Horses grazing beneath the peaks of Tre Cime in the Dolomites" width="960" height="640" fetchpriority="high">
+        <img src="/services/instagram/tre-cime.jpg" alt="Horses grazing beneath the peaks of Tre Cime in the Dolomites" width="960" height="640" fetchpriority="high">
         <div class="creator-cover-type" aria-hidden="true"><span>Field notes</span><b>In the<br>Dolomites</b></div>
       </div>
-      <figcaption>Example Reel cover <span>Travel creator</span></figcaption>
+      <figcaption>Example Reel cover <span>9:16</span></figcaption>
     </figure>
   </section>
   <section class="creator-services" id="services">
@@ -643,7 +644,7 @@ def build_instagram():
     service = {"@context": "https://schema.org", "@type": "Service", "name": "Instagram management for creators",
                "url": SITE + path, "description": desc, "provider": {"@id": SITE + "/#organization"}}
     page(path, "Instagram Management for Creators | Loveiko Labs", desc, body, [ORG, crumbs_ld(trail), service],
-         active="services", stylesheet="/services/instagram/service.css")
+         active="services", stylesheet="/services/instagram/service.css?v=2")
 
 
 def build_editorial():
