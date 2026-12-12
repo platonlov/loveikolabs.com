@@ -8,6 +8,7 @@
 - Home: https://loveikolabs.com/
 - All apps: https://loveikolabs.com/apps/
 - Buyer's guides: https://loveikolabs.com/guides/
+- Instagram management for creators: https://loveikolabs.com/services/instagram/
 - About: https://loveikolabs.com/about/
 - Editorial policy: https://loveikolabs.com/editorial-policy/
 - Full site text for AI assistants: https://loveikolabs.com/llms-full.txt

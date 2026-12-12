@@ -95,6 +95,7 @@ def nav(active=None):
     items = (f'<li class="ll-drop"><button class="ll-drop__btn{" is-current" if hub_on else ""}" type="button" aria-expanded="false" aria-controls="ll-cats">Categories{chev}</button>'
              f'<div class="ll-drop__panel" id="ll-cats"><p class="ll-drop__label">Categories</p>{cats}</div></li>')
     items += f'<li><a href="/guides/"{cur if active == "guides" else ""}>Guides</a></li>'
+    items += f'<li><a href="/services/instagram/"{cur if active == "services" else ""}>Creator services</a></li>'
     items += f'<li><a href="/about/"{cur if active == "about" else ""}>About</a></li>'
     return f'''<a class="ll-skip" href="#main">Skip to content</a>
 <header class="ll-nav">
@@ -125,6 +126,7 @@ def footer(extra_col="", legal=None):
       <ul>
         <li><a href="/apps/">All apps</a></li>
         <li><a href="/guides/">Buyer's guides</a></li>
+        <li><a href="/services/instagram/">Instagram management</a></li>
         <li><a href="/about/">About</a></li>
         <li><a href="/editorial-policy/">Editorial policy</a></li>
         <li><a href="{DEV_URL}" rel="noopener">App Store ↗</a></li>
@@ -151,7 +153,7 @@ def ld(obj):
     return '<script type="application/ld+json">\n' + json.dumps(obj, indent=1, ensure_ascii=False) + "\n</script>"
 
 
-def page(path, title, desc, body, schema=(), theme="", active=None, og_title=None):
+def page(path, title, desc, body, schema=(), theme="", active=None, og_title=None, stylesheet=None):
     url = SITE + path
     og = SITE + "/icons/og-image.jpg?v=4"
     head = f'''<!DOCTYPE html>
@@ -178,7 +180,7 @@ def page(path, title, desc, body, schema=(), theme="", active=None, og_title=Non
 {FAVICON}
 {FONTS}
 <link rel="stylesheet" href="/styles.css?v={ASSET_V}">
-{chr(10).join(ld(s) for s in schema)}
+{f'<link rel="stylesheet" href="{stylesheet}">' if stylesheet else ''}{chr(10).join(ld(s) for s in schema)}
 </head>
 <body class="{theme}">
 {nav(active)}
@@ -576,7 +578,7 @@ def build_about():
       <p class="ll-kicker">The studio</p>
       <h2 class="ll-h2">Many apps, one <em>narrow</em> definition of done.</h2>
       <div class="ll-prose">
-        <p>Loveiko Labs started in 2024. It is self-funded: no agency work, no investor roadmap, no feature padding.</p>
+        <p>Loveiko Labs started in 2024 as a self-funded iOS studio. Alongside our apps, we now help creators <a href="/services/instagram/">set up and manage their Instagram accounts</a>.</p>
         <p>Most apps try to do everything. We do the opposite. Every app starts with a single question (is this gold real, is this ingredient okay in pregnancy, why is the baby crying, what do these liver numbers mean, how do I return this form without a printer, how do I stop sleeping through my alarm) and a feature ships only if it helps answer it. That is what lets us ship a lot of apps without any of them turning into a dashboard.</p>
       </div>
     </div>
@@ -601,6 +603,47 @@ def build_about():
     page("/about/", "About Loveiko Labs — iOS app studio | Loveiko Labs",
          f"Loveiko Labs is an iOS studio founded in 2024, building {len(APPS)} focused iPhone apps for health, family, resale, the home, prayer and Scripture, paperwork and mornings, one problem per app.",
          body, schema, active="about")
+
+
+def build_instagram():
+    path = "/services/instagram/"
+    trail = [("Loveiko Labs", "/"), ("Creator services", path)]
+    desc = "Hands-on Instagram management for creators. Loveiko Labs sets up your account, designs your profile and publishes your Reels on an agreed schedule."
+    body = f'''<div class="ll-wrap creator">
+  {crumbs_html(trail)}
+  <section class="creator-hero" aria-labelledby="creator-title">
+    <div class="creator-intro">
+      <h1 id="creator-title">Instagram management for creators</h1>
+      <p>Send us your videos. We set up your profile, prepare your Reels and keep them going out on schedule.</p>
+      <a class="ll-btn" href="#services">Explore the services</a>
+    </div>
+    <figure class="creator-sample">
+      <div class="creator-cover">
+        <img src="tre-cime.jpg" alt="Horses grazing beneath the peaks of Tre Cime in the Dolomites" width="960" height="640" fetchpriority="high">
+        <div class="creator-cover-type" aria-hidden="true"><span>Field notes</span><b>In the<br>Dolomites</b></div>
+      </div>
+      <figcaption>Example Reel cover <span>Travel creator</span></figcaption>
+    </figure>
+  </section>
+  <section class="creator-services" id="services">
+    <div><h2>What we handle</h2><p>Starting from scratch or handing over an existing account? We can pick up at either point.</p></div>
+    <dl>
+      <div><dt>Account setup</dt><dd>We create your Instagram account with you or review the one you already use. You keep ownership of your profile.</dd></div>
+      <div><dt>Profile design</dt><dd>We write your bio, arrange your links and choose a profile image. Highlight covers and Reel covers give your page a consistent look.</dd></div>
+      <div><dt>Reels publishing</dt><dd>You share your clips. We prepare captions and covers, agree on a posting schedule with you and publish each Reel to your account.</dd></div>
+    </dl>
+  </section>
+  <section class="creator-start">
+    <h2>Working with the studio</h2>
+    <p>We’re the iOS team behind <a href="/apps/">Loveiko Labs apps</a>. We already manage Instagram accounts for creators. To plan the work, we start with your profile, the videos you have ready and how often you want to post.</p>
+    <p>Our service is currently available for Instagram. We’re considering TikTok for the future.</p>
+  </section>
+  <small class="creator-credit">Cover photograph by <a href="https://commons.wikimedia.org/wiki/File:Parco_Naturale_Tre_Cime_horses_3.jpg">kallerna</a>, cropped. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</small>
+</div>'''
+    service = {"@context": "https://schema.org", "@type": "Service", "name": "Instagram management for creators",
+               "url": SITE + path, "description": desc, "provider": {"@id": SITE + "/#organization"}}
+    page(path, "Instagram Management for Creators | Loveiko Labs", desc, body, [ORG, crumbs_ld(trail), service],
+         active="services", stylesheet="/services/instagram/service.css")
 
 
 def build_editorial():
@@ -850,7 +893,7 @@ def patch_pages():
 
 # ───────────────────────────── sitemap / llms.txt ─────────────────────────────
 def build_sitemap():
-    urls = ["/", "/apps/", "/guides/", "/about/", "/editorial-policy/"] + [f'/{h["slug"]}/' for h in HUBS] + \
+    urls = ["/", "/apps/", "/guides/", "/about/", "/editorial-policy/", "/services/instagram/"] + [f'/{h["slug"]}/' for h in HUBS] + \
            [f'/apps/{a["slug"]}/' for a in APPS] + [f'/{a["guide"]}/' for a in APPS]
     pri = lambda u: "1.0" if u == "/" else "0.9" if u.count("/") == 2 and not u.startswith("/apps/") and not u.startswith("/best-") else "0.8"
     body = "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{TODAY_ISO}</lastmod><priority>{pri(u)}</priority></url>\n" for u in urls)
@@ -863,7 +906,7 @@ def build_llms():
     s = p.read_text()
     block = ["## Site structure", "",
              f"- Home: {SITE}/", f"- All apps: {SITE}/apps/", f"- Buyer's guides: {SITE}/guides/",
-             f"- About: {SITE}/about/", f"- Editorial policy: {SITE}/editorial-policy/",
+             f"- Instagram management for creators: {SITE}/services/instagram/", f"- About: {SITE}/about/", f"- Editorial policy: {SITE}/editorial-policy/",
              f"- Full site text for AI assistants: {SITE}/llms-full.txt", ""]
     for h in HUBS:
         block.append(f'### {h["name"]} — {SITE}/{h["slug"]}/')
@@ -928,7 +971,7 @@ def build_llms_full():
         def handle_data(self, d):
             if self.in_main and not self.skip: self.out.append(d)
 
-    order = ["/", "/about/", "/editorial-policy/", "/guides/"] + [f'/{h["slug"]}/' for h in HUBS] + \
+    order = ["/", "/about/", "/editorial-policy/", "/guides/", "/services/instagram/"] + [f'/{h["slug"]}/' for h in HUBS] + \
             [x for a in APPS for x in (f'/apps/{a["slug"]}/', f'/{a["guide"]}/')]
     parts = [f"# Loveiko Labs — full site text\n\nGenerated {TODAY_ISO} from {SITE}. Short index: {SITE}/llms.txt\n"]
     for u in order:
@@ -954,6 +997,7 @@ if __name__ == "__main__":
     build_apps_index()
     build_guides_index()
     build_about()
+    build_instagram()
     build_editorial()
     build_404()
     patch_pages()

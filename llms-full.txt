@@ -1,6 +1,6 @@
 # Loveiko Labs — full site text
 
-Generated 2026-11-27 from https://loveikolabs.com. Short index: https://loveikolabs.com/llms.txt
+Generated 2026-12-12 from https://loveikolabs.com. Short index: https://loveikolabs.com/llms.txt
 
 
 ---
@@ -177,7 +177,7 @@ The studio
 
 ## Many apps, one narrow definition of done.
 
-Loveiko Labs started in 2024. It is self-funded: no agency work, no investor roadmap, no feature padding.
+Loveiko Labs started in 2024 as a self-funded iOS studio. Alongside our apps, we now help creators set up and manage their Instagram accounts.
 
 Most apps try to do everything. We do the opposite. Every app starts with a single question (is this gold real, is this ingredient okay in pregnancy, why is the baby crying, what do these liver numbers mean, how do I return this form without a printer, how do I stop sleeping through my alarm) and a feature ships only if it helps answer it. That is what lets us ship a lot of apps without any of them turning into a dashboard.
 
@@ -215,7 +215,7 @@ Editorial policy
 
 This page explains who writes the content on loveikolabs.com, where the information comes from, and how we handle disclosure, health topics and corrections.
 
-Last updated November 2026
+Last updated December 2026
 
 ## Who writes these pages
 App pages, hub pages and buyer's guides are written and maintained by the Loveiko Labs team. We are app developers, not clinicians, appraisers or authenticators, and we write from that position.
@@ -287,6 +287,32 @@ How we research and update these pages is described in our editorial policy.
 
 ---
 
+URL: https://loveikolabs.com/services/instagram/
+
+# Instagram management for creators
+
+Send us your videos. We set up your profile, prepare your Reels and keep them going out on schedule.
+ Explore the services
+
+## What we handle
+Starting from scratch or handing over an existing account? We can pick up at either point.
+
+Account setupWe create your Instagram account with you or review the one you already use. You keep ownership of your profile.
+
+Profile designWe write your bio, arrange your links and choose a profile image. Highlight covers and Reel covers give your page a consistent look.
+
+Reels publishingYou share your clips. We prepare captions and covers, agree on a posting schedule with you and publish each Reel to your account.
+
+## Working with the studio
+
+We’re the iOS team behind Loveiko Labs apps. We already manage Instagram accounts for creators. To plan the work, we start with your profile, the videos you have ready and how often you want to post.
+
+Our service is currently available for Instagram. We’re considering TikTok for the future.
+
+ Cover photograph by kallerna, cropped. CC BY-SA 4.0.
+
+---
+
 URL: https://loveikolabs.com/health/
 
 Health · 7 apps
@@ -296,7 +322,7 @@ Health · 7 apps
 Each app here is built around one condition or routine. They keep your symptoms, doses, meals and lab results in one private record, explain the numbers on your own reports in plain language, and turn months of notes into a short summary you can bring to an appointment.
 They do not diagnose, prescribe or replace your clinician. AI answers are grounded in published guidance from bodies such as the FDA, NIH and Mayo Clinic, and every app page lists what the app does not do.
 
-Last reviewed November 2026 · Editorial policy
+Last reviewed December 2026 · Editorial policy
 
 The apps
 
@@ -427,7 +453,7 @@ Pregnancy & Baby · 2 apps
 BumpCheck answers the question every pregnant person asks in a store aisle: is this ingredient okay right now? Scan a barcode, photograph a label or paste a list, and it is checked against public CDC, ACOG and NIH guidance.
 CrySnap listens to a short recording of your baby's cry and suggests the most likely reason, such as hunger, tiredness or gas, with a confidence score and next steps. Neither app replaces your midwife, OB or paediatrician.
 
-Last reviewed November 2026 · Editorial policy
+Last reviewed December 2026 · Editorial policy
 
 The apps
 
@@ -495,7 +521,7 @@ Resale & Valuation · 4 apps
 These apps are for the moment before money changes hands: an estate sale, a marketplace listing, a drawer of inherited pieces. Point your camera, and you get an identification, a market value range and the details worth checking.
 WatchSnap and VeriBag give a photo-based authenticity screening with the reasons behind it. They are a fast first filter, not certified authentication; for high-value purchases we always recommend a professional inspection as well.
 
-Last reviewed November 2026 · Editorial policy
+Last reviewed December 2026 · Editorial policy
 
 The apps
 
@@ -587,7 +613,7 @@ Home & Style · 3 apps
 PestSnap identifies the bug, bite or droppings in a photo and tells you what to do next, from a simple fix to calling a professional. RoofingCalc Pro works offline on a roof or in a truck and turns measurements into squares, pitch, rafters and materials.
 ColorCheck finds your 12-season color palette from a selfie, then gives a BUY or SKIP verdict when you point the camera at a piece of clothing.
 
-Last reviewed November 2026 · Editorial policy
+Last reviewed December 2026 · Editorial policy
 
 The apps
 
@@ -668,7 +694,7 @@ Two Sparrows is a Bible verse widget for your Lock Screen, Home Screen and Stand
 Sakinah explains the salah you already know by heart: Al-Fatiha, the words of the prayer and short surahs, one phrase at a time, with the Arabic text, its meaning and recitation. Prayer times and the qibla are included and stay free.
 Herself is a self-practice tool for calm and confidence. You describe what you want, read aloud for 15 seconds, and hear a one-minute scene of your moment going well in an AI voice made from yours. It is not therapy and does not promise results.
 
-Last reviewed November 2026 · Editorial policy
+Last reviewed December 2026 · Editorial policy
 
 The apps
 
@@ -754,7 +780,7 @@ Work & Documents · 1 app
 Fillsafe is for the form you have to return today: a W-9, a lease application, job paperwork or a school form. Open the PDF or photograph the paper, and the fields are filled with the details you saved on your iPhone. You check every highlighted answer, sign with your finger and share one PDF.
 Your details, documents and signatures stay on your iPhone, encrypted. AI is used to read blank forms and plan where each detail goes; your iPhone writes in the values. Fillsafe is a document tool, not legal, tax or immigration advice, and it does not file forms for you.
 
-Last reviewed November 2026 · Editorial policy
+Last reviewed December 2026 · Editorial policy
 
 The apps
 
@@ -813,7 +839,7 @@ Mornings & Routine · 1 app
 Morno is for people who sleep through alarms or switch them off half-asleep. It rings even in Silent mode and Focus, and stopping the alarm does not end the morning: backup alarms ring every 2 minutes, up to 10 times, until you get out of bed and finish a short mission. Ten minutes later it checks again. Walk 30 steps, or the backup alarms come back.
 Missions are a photo of your spot (coffee machine, kettle, bathroom), push-ups or squats counted by the camera, or 30 steps. Photos and step counts stay on your iPhone; there is no account, no ads, no tracking and no AI. Morno is an alarm clock, not a sleep tracker or a medical device, and it cannot remove the iPhone's Stop button.
 
-Last reviewed November 2026 · Editorial policy
+Last reviewed December 2026 · Editorial policy
 
 The apps
 
