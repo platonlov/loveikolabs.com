@@ -156,6 +156,7 @@ def ld(obj):
 def page(path, title, desc, body, schema=(), theme="", active=None, og_title=None, stylesheet=None, footer_links=""):
     url = SITE + path
     og = SITE + "/icons/og-image.jpg?v=4"
+    verification = '<meta name="facebook-domain-verification" content="qjdf0tlj8b4ny7yfq4m07yoebfhked" />\n' if path == "/" else ""
     head = f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -164,7 +165,7 @@ def page(path, title, desc, body, schema=(), theme="", active=None, og_title=Non
 <title>{title}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{url}">
-{HEAD_COMMON}
+{verification}{HEAD_COMMON}
 <meta property="og:type" content="website">
 <meta property="og:url" content="{url}">
 <meta property="og:site_name" content="Loveiko Labs">
