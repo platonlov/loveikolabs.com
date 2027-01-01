@@ -95,7 +95,7 @@ def nav(active=None):
     items = (f'<li class="ll-drop"><button class="ll-drop__btn{" is-current" if hub_on else ""}" type="button" aria-expanded="false" aria-controls="ll-cats">Categories{chev}</button>'
              f'<div class="ll-drop__panel" id="ll-cats"><p class="ll-drop__label">Categories</p>{cats}</div></li>')
     items += f'<li><a href="/guides/"{cur if active == "guides" else ""}>Guides</a></li>'
-    items += f'<li><a href="/services/instagram/"{cur if active == "services" else ""}>Creator services</a></li>'
+    items += f'<li><a href="/services/instagram/"{cur if active == "services" else ""}>CreatorDesk</a></li>'
     items += f'<li><a href="/about/"{cur if active == "about" else ""}>About</a></li>'
     return f'''<a class="ll-skip" href="#main">Skip to content</a>
 <header class="ll-nav">
@@ -126,7 +126,7 @@ def footer(extra_col="", legal=None):
       <ul>
         <li><a href="/apps/">All apps</a></li>
         <li><a href="/guides/">Buyer's guides</a></li>
-        <li><a href="/services/instagram/">Instagram management</a></li>
+        <li><a href="/services/instagram/">CreatorDesk</a></li>
         <li><a href="/about/">About</a></li>
         <li><a href="/editorial-policy/">Editorial policy</a></li>
         <li><a href="{DEV_URL}" rel="noopener">App Store ↗</a></li>
@@ -155,7 +155,10 @@ def ld(obj):
 
 def page(path, title, desc, body, schema=(), theme="", active=None, og_title=None, stylesheet=None, footer_links=""):
     url = SITE + path
-    og = SITE + "/icons/og-image.jpg?v=4"
+    creator = path.startswith("/services/instagram/")
+    og = SITE + ("/icons/creatordesk-512.png" if creator else "/icons/og-image.jpg?v=4")
+    favicon = ('<link rel="icon" href="/icons/creatordesk-32.png" sizes="32x32" type="image/png">\n'
+               '<link rel="apple-touch-icon" href="/icons/creatordesk-180.png">') if creator else FAVICON
     verification = '<meta name="facebook-domain-verification" content="qjdf0tlj8b4ny7yfq4m07yoebfhked" />\n' if path == "/" else ""
     head = f'''<!DOCTYPE html>
 <html lang="en">
@@ -172,13 +175,13 @@ def page(path, title, desc, body, schema=(), theme="", active=None, og_title=Non
 <meta property="og:title" content="{e(og_title or title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:image" content="{og}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image:width" content="{512 if creator else 1200}">
+<meta property="og:image:height" content="{512 if creator else 630}">
+<meta name="twitter:card" content="{'summary' if creator else 'summary_large_image'}">
 <meta name="twitter:title" content="{e(og_title or title)}">
 <meta name="twitter:description" content="{e(desc)}">
 <meta name="twitter:image" content="{og}">
-{FAVICON}
+{favicon}
 {FONTS}
 <link rel="stylesheet" href="/styles.css?v={ASSET_V}">
 {f'<link rel="stylesheet" href="{stylesheet}">' if stylesheet else ''}{chr(10).join(ld(s) for s in schema)}
@@ -609,23 +612,27 @@ def build_about():
 INSTAGRAM_DATA_LINKS = """<div>
       <strong>CreatorDesk</strong>
       <ul>
-        <li><a href="/services/instagram/creatordesk/">About CreatorDesk</a></li>
+        <li><a href="/services/instagram/creatordesk/">Private preview</a></li>
         <li><a href="/services/instagram/privacy/">Instagram privacy policy</a></li>
         <li><a href="/services/instagram/data-deletion/">Instagram data deletion instructions</a></li>
       </ul>
     </div>"""
 
 
+CREATORDESK_MARK = '<img src="/icons/creatordesk-180.png" alt="" width="48" height="48">'
+
+
 def build_instagram():
     path = "/services/instagram/"
-    trail = [("Loveiko Labs", "/"), ("Creator services", path)]
-    desc = "Hands-on Instagram management for creators. Loveiko Labs sets up your account, designs your profile and publishes your Reels on an agreed schedule."
+    trail = [("Loveiko Labs", "/"), ("CreatorDesk", path)]
+    desc = "CreatorDesk is the Instagram management service from Loveiko Labs. We set up your profile, design Reel covers and publish your videos on an agreed schedule."
     body = f'''<div class="ll-wrap creator">
   {crumbs_html(trail)}
   <section class="creator-hero" aria-labelledby="creator-title">
     <img class="creator-landscape" src="/services/instagram/tre-cime.jpg" alt="" width="960" height="640" fetchpriority="high">
     <div class="creator-intro">
-      <h1 id="creator-title">Instagram management <em>for creators</em></h1>
+      <div class="creator-brand">{CREATORDESK_MARK}<span>Instagram management for creators</span></div>
+      <h1 id="creator-title">Creator<em>Desk</em></h1>
       <p>You make the videos. We design your profile and publish your Reels on schedule.</p>
       <a class="ll-btn" href="#services">Explore the services</a>
     </div>
@@ -652,10 +659,11 @@ def build_instagram():
   </section>
   <small class="creator-credit">Cover photograph by <a href="https://commons.wikimedia.org/wiki/File:Parco_Naturale_Tre_Cime_horses_3.jpg">kallerna</a>, cropped. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</small>
 </div>'''
-    service = {"@context": "https://schema.org", "@type": "Service", "name": "Instagram management for creators",
+    service = {"@context": "https://schema.org", "@type": "Service", "name": "CreatorDesk",
+               "serviceType": "Instagram management for creators", "image": SITE + "/icons/creatordesk-512.png",
                "url": SITE + path, "description": desc, "provider": {"@id": SITE + "/#organization"}}
-    page(path, "Instagram Management for Creators | Loveiko Labs", desc, body, [ORG, crumbs_ld(trail), service],
-         active="services", stylesheet="/services/instagram/service.css?v=2", footer_links=INSTAGRAM_DATA_LINKS)
+    page(path, "CreatorDesk — Instagram Management for Creators | Loveiko Labs", desc, body, [ORG, crumbs_ld(trail), service],
+         active="services", stylesheet="/services/instagram/service.css?v=3", footer_links=INSTAGRAM_DATA_LINKS)
 
 
 def build_instagram_privacy_pages():
@@ -667,7 +675,7 @@ def build_instagram_privacy_pages():
     pages = [
         (
             product,
-            "CreatorDesk",
+            "CreatorDesk private preview",
             "Check Instagram reach, recent Reels and publishing quota for an invited professional account with CreatorDesk by Loveiko Labs.",
             "See your daily reach and recent Reels in one place. This preview is for professional Instagram accounts invited by Loveiko Labs.",
             [
@@ -732,8 +740,8 @@ def build_instagram_privacy_pages():
         ),
     ]
     for path, title, desc, intro, sections in pages:
-        trail = [("Loveiko Labs", "/"), ("Creator services", service), (title, path)]
-        links = [(product, "CreatorDesk"), (privacy, "Privacy policy"), (deletion, "Data deletion")]
+        trail = [("Loveiko Labs", "/"), ("CreatorDesk", service), ("Private preview" if path == product else title, path)]
+        links = [(product, "Private preview"), (privacy, "Privacy policy"), (deletion, "Data deletion")]
         tabs = "".join(f'<a href="{href}"' + (' aria-current="page"' if path == href else '') + f'>{label}</a>' for href, label in links)
         heading = "Creator<em>Desk</em>" if path == product else ("Privacy policy" if path == privacy else "Data deletion")
         marker = "Instagram &nbsp; / &nbsp; Private preview" if path == product else "CreatorDesk &nbsp; / &nbsp; Instagram"
@@ -742,14 +750,14 @@ def build_instagram_privacy_pages():
   {crumbs_html(trail)}
   <nav class="cd-links" aria-label="CreatorDesk">{tabs}</nav>
   <section class="ll-hub-hero">
-    <div class="cd-brand"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="10" fill="#4f46e5"/><path d="M10 9h16q2 0 2 2v14q0 2-2 2H10q-2 0-2-2V11q0-2 2-2ZM8 15h20M15 15v12" stroke="white" stroke-width="2"/></svg>{marker}</div>
+    <div class="cd-brand">{CREATORDESK_MARK}{marker}</div>
     <h1>{heading}</h1>
     <div class="ll-prose"><p>{intro}</p></div>
     {extra}
   </section>
   {"".join(f'<section class="cd-section"><h2>{label}</h2><div>{content}</div></section>' for label, content in sections)}
 </div>'''
-        page(path, f"{title} | Loveiko Labs", desc, body, [crumbs_ld(trail)], stylesheet=product+"desk.css?v=1", footer_links=INSTAGRAM_DATA_LINKS)
+        page(path, f"{title} | Loveiko Labs", desc, body, [crumbs_ld(trail)], stylesheet=product+"desk.css?v=2", footer_links=INSTAGRAM_DATA_LINKS)
 
 
 def build_editorial():
@@ -1013,7 +1021,7 @@ def build_llms():
     s = p.read_text()
     block = ["## Site structure", "",
              f"- Home: {SITE}/", f"- All apps: {SITE}/apps/", f"- Buyer's guides: {SITE}/guides/",
-             f"- Instagram management for creators: {SITE}/services/instagram/", f"- CreatorDesk: {SITE}/services/instagram/creatordesk/", f"- About: {SITE}/about/", f"- Editorial policy: {SITE}/editorial-policy/",
+             f"- CreatorDesk — Instagram management for creators: {SITE}/services/instagram/", f"- CreatorDesk private preview: {SITE}/services/instagram/creatordesk/", f"- About: {SITE}/about/", f"- Editorial policy: {SITE}/editorial-policy/",
              f"- Full site text for AI assistants: {SITE}/llms-full.txt", ""]
     for h in HUBS:
         block.append(f'### {h["name"]} — {SITE}/{h["slug"]}/')
