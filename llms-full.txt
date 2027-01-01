@@ -427,6 +427,8 @@ To identify the destination account, check permissions and submit the requested 
 
 Loveiko Labs staff who manage or support the relevant account use this data to provide the authorized service. Meta manages Instagram and the authorization process. Its APIs supply account data and insights for reporting and would receive the content and publishing requests for Reels.
 
+For ongoing account connections, we use Supabase to store the Instagram username, account and business IDs, access token and expiry date. The sign-in preview and single Reel test do not create an ongoing connection in Supabase.
+
 Hetzner Online GmbH hosts the CreatorDesk application in Germany. Cloudflare, Inc. routes traffic for creatordesk.loveikolabs.com through its global network. This traffic can include your IP address, sign-in response, temporary cookies, profile name, insights and publishing results. Processing may take place outside your country. Our application server exchanges the authorization code directly with Meta and keeps the Instagram access token off the Cloudflare proxy.
 
 ## How long we keep data
