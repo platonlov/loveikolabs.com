@@ -1,6 +1,6 @@
 # Loveiko Labs — full site text
 
-Generated 2026-12-12 from https://loveikolabs.com. Short index: https://loveikolabs.com/llms.txt
+Generated 2027-01-01 from https://loveikolabs.com. Short index: https://loveikolabs.com/llms.txt
 
 
 ---
@@ -307,9 +307,92 @@ Reels publishingYou share your clips. We prepare captions and covers, agree on a
 
 We’re the iOS team behind Loveiko Labs apps. We already manage Instagram accounts for creators. To plan the work, we start with your profile, the videos you have ready and how often you want to post.
 
-Our service is currently available for Instagram. We’re considering TikTok for the future.
+Testing an Instagram connection with our team? See how CreatorDesk checks your account before you sign in.
 
  Cover photograph by kallerna, cropped. CC BY-SA 4.0.
+
+---
+
+URL: https://loveikolabs.com/services/instagram/creatordesk/
+
+# CreatorDesk
+
+CreatorDesk is a workspace Loveiko Labs is testing with Instagram creators. The current sign-in test checks whether the selected professional account can connect for Reels publishing.
+
+Last updated January 1, 2027
+
+## Before you sign in
+Use the test link shared by Loveiko Labs only if you manage the invited Creator or Business account. Choose Instagram in the Meta sign-in window. Our app appears as loveiko-metrics. Check the account and permissions before you continue. If the account is wrong, cancel and start again.
+
+## Why we ask for publishing access
+CreatorDesk checks your username, the permissions you granted and how much of the account’s publishing quota has been used. The publishing permission would let the app submit Reels. This test only checks access. It does not upload videos, publish posts or send messages.
+
+## After the check
+On success, you’ll see the verified username. If the check fails, confirm that you selected only the invited account. For help, email platon@loveikolabs.com without passwords, login codes or access tokens.
+
+The test does not connect your profile to a client project. You can revoke access in Meta. Read our privacy policy or request data deletion.
+
+---
+
+URL: https://loveikolabs.com/services/instagram/privacy/
+
+# CreatorDesk and Instagram privacy policy
+
+Loveiko Labs operates CreatorDesk and the Meta app loveiko-metrics. This policy covers the sign-in test and our separate Instagram services.
+
+Last updated January 1, 2027
+
+## CreatorDesk sign-in test
+When you authorize the test, our server exchanges a code from Meta for an access token. It checks the granted permissions and business ID, then reads IDs and usernames for accounts shared through Meta to find the invited username. It checks publishing quota usage for the matching account. The test does not save the token for later use.
+
+We use temporary cookies to match the sign-in response to your browser (up to ten minutes) and display the result (up to five minutes). Closing the page does not revoke permission in Meta.
+
+## Reporting
+Our existing reporting integration reads profile and media information and insights for an authorized account. We use account identifiers and usernames to identify the account, and media identifiers and metrics to prepare reports about its Instagram performance.
+
+## Planned Reels publishing
+For planned client publishing, an account owner or authorized representative would grant access through Meta. An authorized Loveiko Labs operator would request each post on the client’s behalf.
+
+To identify the destination account, check permissions and submit the requested Reel, we would use the account ID and username, relevant business and permission data, and API access credentials issued by Meta. When provided, we would send the video and caption to Meta. We would use the publishing result, such as a status, error or media ID, to confirm the outcome or troubleshoot a failed post.
+
+## Who handles the data
+Loveiko Labs staff who manage or support the relevant account use this data to provide the authorized service. Meta manages Instagram and the authorization process. Its APIs supply account data and insights for reporting and would receive the content and publishing requests for Reels.
+
+Infrastructure providers supporting the integration may process data as part of running or hosting the service. We use the data to operate and support the authorized integration.
+
+## How long we keep data
+For ongoing services outside the sign-in test, we retain connection details and Meta access credentials as needed to maintain authorized access. We keep reporting data as needed to prepare and refer to reports. For planned publishing, we would keep supplied content and publishing results as needed to complete the requested work, confirm outcomes and troubleshoot.
+
+## Support requests
+If you email us, we use your address, account handle and request details to identify the account, check your authority and respond. You can ask us to include this correspondence in a deletion request.
+
+## Privacy questions and deletion
+Email platon@loveikolabs.com with privacy questions or follow our Instagram data deletion instructions to request removal.
+
+---
+
+URL: https://loveikolabs.com/services/instagram/data-deletion/
+
+# CreatorDesk and Instagram data deletion
+
+You can request deletion after a CreatorDesk test or for an ongoing Instagram service. Look for loveiko-metrics when managing our app’s permissions in Meta.
+
+Last updated January 1, 2027
+
+## Send a deletion request
+Email platon@loveikolabs.com with the subject “Instagram data deletion request.” Include your Instagram @handle, the affected service (CreatorDesk test, reporting, Reels publishing or all services), and whether you want to disconnect the whole account. Leave out passwords, access tokens and login codes.
+
+## If you only tried CreatorDesk
+Include the approximate test date so we can check for related records. The test result cookie expires after five minutes. The test does not save a reusable token or create a client connection. You can still request removal of any related information we hold, including support correspondence.
+
+## How we handle your request
+We may ask you to confirm that you own or are authorized to act for the Instagram account. Once verified, we’ll remove the affected integration’s access and delete associated data we hold for that service, such as stored reporting data or any supplied publishing content and results. For a full disconnection, we’ll also remove stored connection details and access credentials for the account. We’ll follow up by email about the request.
+
+## Revoke access in Meta
+You can also remove loveiko-metrics in the app or business integration settings for the Meta account that granted access. Revoking access stops future use of that authorization. Email us as well if you want us to delete data already stored by Loveiko Labs.
+
+## Posts already on Instagram
+Posts already published remain on Instagram until you remove them there. Use the Instagram account’s controls to delete a post. For details about data the integration handles, see the Instagram privacy policy.
 
 ---
 

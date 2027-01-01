@@ -607,8 +607,9 @@ def build_about():
 
 
 INSTAGRAM_DATA_LINKS = """<div>
-      <strong>Instagram data</strong>
+      <strong>CreatorDesk</strong>
       <ul>
+        <li><a href="/services/instagram/creatordesk/">About CreatorDesk</a></li>
         <li><a href="/services/instagram/privacy/">Instagram privacy policy</a></li>
         <li><a href="/services/instagram/data-deletion/">Instagram data deletion instructions</a></li>
       </ul>
@@ -647,7 +648,7 @@ def build_instagram():
   <section class="creator-start">
     <h2>Working with the studio</h2>
     <p>We’re the iOS team behind <a href="/apps/">Loveiko Labs apps</a>. We already manage Instagram accounts for creators. To plan the work, we start with your profile, the videos you have ready and how often you want to post.</p>
-    <p>Our service is currently available for Instagram. We’re considering TikTok for the future.</p>
+    <p>Testing an Instagram connection with our team? <a href="/services/instagram/creatordesk/">See how CreatorDesk checks your account</a> before you sign in.</p>
   </section>
   <small class="creator-credit">Cover photograph by <a href="https://commons.wikimedia.org/wiki/File:Parco_Naturale_Tre_Cime_horses_3.jpg">kallerna</a>, cropped. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</small>
 </div>'''
@@ -662,13 +663,32 @@ def build_instagram_privacy_pages():
     privacy = service + "privacy/"
     deletion = service + "data-deletion/"
     contact = '<a href="mailto:platon@loveikolabs.com">platon@loveikolabs.com</a>'
+    product = service + "creatordesk/"
     pages = [
         (
-            privacy,
-            "Instagram privacy policy",
-            "How Loveiko Labs handles Instagram data for reporting and planned Reels publishing through loveiko-metrics.",
-            "This policy covers how Loveiko Labs uses data from authorized Instagram professional accounts through our Meta app, loveiko-metrics.",
+            product,
+            "CreatorDesk",
+            "An invitation-only Instagram connection test by Loveiko Labs for professional accounts.",
+            "CreatorDesk is a workspace Loveiko Labs is testing with Instagram creators. The current sign-in test checks whether the selected professional account can connect for Reels publishing.",
             [
+                ("Before you sign in",
+                 """<p>Use the test link shared by Loveiko Labs only if you manage the invited Creator or Business account. Choose Instagram in the Meta sign-in window. Our app appears as <strong>loveiko-metrics</strong>. Check the account and permissions before you continue. If the account is wrong, cancel and start again.</p>"""),
+                ("Why we ask for publishing access",
+                 """<p>CreatorDesk checks your username, the permissions you granted and how much of the account’s publishing quota has been used. The publishing permission would let the app submit Reels. This test only checks access. It does not upload videos, publish posts or send messages.</p>"""),
+                ("After the check",
+                 f"""<p>On success, you’ll see the verified username. If the check fails, confirm that you selected only the invited account. For help, email {contact} without passwords, login codes or access tokens.</p>
+    <p>The test does not connect your profile to a client project. You can revoke access in Meta. Read our <a href="{privacy}">privacy policy</a> or <a href="{deletion}">request data deletion</a>.</p>"""),
+            ],
+        ),
+        (
+            privacy,
+            "CreatorDesk and Instagram privacy policy",
+            "How Loveiko Labs handles data for the CreatorDesk sign-in test, Instagram reporting and planned Reels publishing.",
+            f'Loveiko Labs operates <a href="{product}">CreatorDesk</a> and the Meta app loveiko-metrics. This policy covers the sign-in test and our separate Instagram services.',
+            [
+                ("CreatorDesk sign-in test",
+                 """<p>When you authorize the test, our server exchanges a code from Meta for an access token. It checks the granted permissions and business ID, then reads IDs and usernames for accounts shared through Meta to find the invited username. It checks publishing quota usage for the matching account. The test does not save the token for later use.</p>
+    <p>We use temporary cookies to match the sign-in response to your browser (up to ten minutes) and display the result (up to five minutes). Closing the page does not revoke permission in Meta.</p>"""),
                 ("Reporting",
                  """<p>Our existing reporting integration reads profile and media information and insights for an authorized account. We use account identifiers and usernames to identify the account, and media identifiers and metrics to prepare reports about its Instagram performance.</p>"""),
                 ("Planned Reels publishing",
@@ -678,19 +698,23 @@ def build_instagram_privacy_pages():
                  """<p>Loveiko Labs staff who manage or support the relevant account use this data to provide the authorized service. Meta manages Instagram and the authorization process. Its APIs supply account data and insights for reporting and would receive the content and publishing requests for Reels.</p>
     <p>Infrastructure providers supporting the integration may process data as part of running or hosting the service. We use the data to operate and support the authorized integration.</p>"""),
                 ("How long we keep data",
-                 """<p>We retain connection details and Meta access credentials as needed to maintain authorized access. We keep reporting data as needed to prepare and refer to reports. For planned publishing, we would keep supplied content and publishing results as needed to complete the requested work, confirm outcomes and troubleshoot.</p>"""),
+                 """<p>For ongoing services outside the sign-in test, we retain connection details and Meta access credentials as needed to maintain authorized access. We keep reporting data as needed to prepare and refer to reports. For planned publishing, we would keep supplied content and publishing results as needed to complete the requested work, confirm outcomes and troubleshoot.</p>"""),
+                ("Support requests",
+                 """<p>If you email us, we use your address, account handle and request details to identify the account, check your authority and respond. You can ask us to include this correspondence in a deletion request.</p>"""),
                 ("Privacy questions and deletion",
                  f"""<p>Email {contact} with privacy questions or follow our <a href="{deletion}">Instagram data deletion instructions</a> to request removal.</p>"""),
             ],
         ),
         (
             deletion,
-            "Instagram data deletion instructions",
-            "How to disconnect loveiko-metrics and ask Loveiko Labs to delete stored data associated with your Instagram account.",
-            "You can ask Loveiko Labs to remove access and delete stored data associated with your Instagram account in our Meta app, loveiko-metrics.",
+            "CreatorDesk and Instagram data deletion",
+            "How to disconnect CreatorDesk (loveiko-metrics) and ask Loveiko Labs to delete stored data associated with your Instagram account.",
+            "You can request deletion after a CreatorDesk test or for an ongoing Instagram service. Look for loveiko-metrics when managing our app’s permissions in Meta.",
             [
                 ("Send a deletion request",
-                 f"""<p>Email {contact} with the subject “Instagram data deletion request.” Include your Instagram @handle, the affected service (reporting, Reels publishing or both), and whether you want to disconnect the whole account. Leave out passwords, access tokens and login codes.</p>"""),
+                 f"""<p>Email {contact} with the subject “Instagram data deletion request.” Include your Instagram @handle, the affected service (CreatorDesk test, reporting, Reels publishing or all services), and whether you want to disconnect the whole account. Leave out passwords, access tokens and login codes.</p>"""),
+                ("If you only tried CreatorDesk",
+                 """<p>Include the approximate test date so we can check for related records. The test result cookie expires after five minutes. The test does not save a reusable token or create a client connection. You can still request removal of any related information we hold, including support correspondence.</p>"""),
                 ("How we handle your request",
                  """<p>We may ask you to confirm that you own or are authorized to act for the Instagram account. Once verified, we’ll remove the affected integration’s access and delete associated data we hold for that service, such as stored reporting data or any supplied publishing content and results. For a full disconnection, we’ll also remove stored connection details and access credentials for the account. We’ll follow up by email about the request.</p>"""),
                 ("Revoke access in Meta",
@@ -707,7 +731,7 @@ def build_instagram_privacy_pages():
   <section class="ll-hub-hero">
     <h1>{title}</h1>
     <div class="ll-prose"><p>{intro}</p></div>
-    <p class="ll-updated">Last updated December 12, 2026</p>
+    <p class="ll-updated">Last updated January 1, 2027</p>
   </section>
   {"".join(f'<section class="ll-section"><h2>{heading}</h2>{content}</section>' for heading, content in sections)}
 </div>'''
@@ -961,7 +985,8 @@ def patch_pages():
 
 # ───────────────────────────── sitemap / llms.txt ─────────────────────────────
 def build_sitemap():
-    urls = ["/", "/apps/", "/guides/", "/about/", "/editorial-policy/", "/services/instagram/"] + [f'/{h["slug"]}/' for h in HUBS] + \
+    urls = ["/", "/apps/", "/guides/", "/about/", "/editorial-policy/", "/services/instagram/",
+            "/services/instagram/creatordesk/", "/services/instagram/privacy/", "/services/instagram/data-deletion/"] + [f'/{h["slug"]}/' for h in HUBS] + \
            [f'/apps/{a["slug"]}/' for a in APPS] + [f'/{a["guide"]}/' for a in APPS]
     pri = lambda u: "1.0" if u == "/" else "0.9" if u.count("/") == 2 and not u.startswith("/apps/") and not u.startswith("/best-") else "0.8"
     body = "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{TODAY_ISO}</lastmod><priority>{pri(u)}</priority></url>\n" for u in urls)
@@ -974,7 +999,7 @@ def build_llms():
     s = p.read_text()
     block = ["## Site structure", "",
              f"- Home: {SITE}/", f"- All apps: {SITE}/apps/", f"- Buyer's guides: {SITE}/guides/",
-             f"- Instagram management for creators: {SITE}/services/instagram/", f"- About: {SITE}/about/", f"- Editorial policy: {SITE}/editorial-policy/",
+             f"- Instagram management for creators: {SITE}/services/instagram/", f"- CreatorDesk: {SITE}/services/instagram/creatordesk/", f"- About: {SITE}/about/", f"- Editorial policy: {SITE}/editorial-policy/",
              f"- Full site text for AI assistants: {SITE}/llms-full.txt", ""]
     for h in HUBS:
         block.append(f'### {h["name"]} — {SITE}/{h["slug"]}/')
@@ -1039,7 +1064,8 @@ def build_llms_full():
         def handle_data(self, d):
             if self.in_main and not self.skip: self.out.append(d)
 
-    order = ["/", "/about/", "/editorial-policy/", "/guides/", "/services/instagram/"] + [f'/{h["slug"]}/' for h in HUBS] + \
+    order = ["/", "/about/", "/editorial-policy/", "/guides/", "/services/instagram/",
+            "/services/instagram/creatordesk/", "/services/instagram/privacy/", "/services/instagram/data-deletion/"] + [f'/{h["slug"]}/' for h in HUBS] + \
             [x for a in APPS for x in (f'/apps/{a["slug"]}/', f'/{a["guide"]}/')]
     parts = [f"# Loveiko Labs — full site text\n\nGenerated {TODAY_ISO} from {SITE}. Short index: {SITE}/llms.txt\n"]
     for u in order:
