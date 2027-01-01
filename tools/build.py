@@ -672,7 +672,7 @@ def build_instagram_privacy_pages():
             "See your daily reach and recent Reels in one place. This preview is for professional Instagram accounts invited by Loveiko Labs.",
             [
                 ("Before you sign in",
-                 """<p>Use the test link shared by Loveiko Labs only if you manage the invited Creator or Business account. Choose Instagram in the Meta sign-in window, select your business portfolio and share only the invited profile. Our app appears as <strong>loveiko-metrics</strong>. Check the account and permissions before you continue. If the account is wrong, cancel and start again.</p>"""),
+                 """<p>Use the test link shared by Loveiko Labs only if you manage the invited Creator or Business account. Choose Instagram in the Meta sign-in window, select your business portfolio and share only the invited profile. Our app appears as <strong>CreatorDesk</strong>. Check the account and permissions before you continue. If the account is wrong, cancel and start again.</p>"""),
                 ("Why we ask for publishing access",
                  """<p>CreatorDesk checks your username, the permissions you granted and how much of the account’s publishing quota has been used. The publishing permission would let the app submit Reels. The preview only reads data. It does not upload videos, publish posts or send messages.</p>"""),
                 ("After the check",
@@ -684,7 +684,7 @@ def build_instagram_privacy_pages():
             privacy,
             "CreatorDesk and Instagram privacy policy",
             "How Loveiko Labs handles data for the CreatorDesk sign-in test, Instagram reporting and planned Reels publishing.",
-            f'Loveiko Labs operates <a href="{product}">CreatorDesk</a> and the Meta app loveiko-metrics. This policy covers the sign-in test and our separate Instagram services.',
+            f'Loveiko Labs operates <a href="{product}">CreatorDesk</a> and its Meta integration. This policy covers the sign-in test and our separate Instagram services.',
             [
                 ("CreatorDesk sign-in test",
                  """<p>When you authorize the test, our server exchanges a code from Meta for an access token. It checks the granted permissions and business ID, then reads IDs and usernames for accounts shared through Meta to find the invited username. For the matching account, it checks publishing quota usage and requests daily reach for seven days. It reads the type, link and timestamp of up to 25 recent media items to find up to three Reels. The test does not save the token for later use.</p>
@@ -708,8 +708,8 @@ def build_instagram_privacy_pages():
         (
             deletion,
             "CreatorDesk and Instagram data deletion",
-            "How to disconnect CreatorDesk (loveiko-metrics) and ask Loveiko Labs to delete stored data associated with your Instagram account.",
-            "You can request deletion after a CreatorDesk test or for an ongoing Instagram service. Look for loveiko-metrics when managing our app’s permissions in Meta.",
+            "How to disconnect CreatorDesk and ask Loveiko Labs to delete stored data associated with your Instagram account.",
+            "You can request deletion after a CreatorDesk test or for an ongoing Instagram service. Look for CreatorDesk when managing our app’s permissions in Meta.",
             [
                 ("Send a deletion request",
                  f"""<p>Email {contact} with the subject “Instagram data deletion request.” Include your Instagram @handle, the affected service (CreatorDesk test, reporting, Reels publishing or all services), and whether you want to disconnect the whole account. Leave out passwords, access tokens and login codes.</p>"""),
@@ -718,7 +718,7 @@ def build_instagram_privacy_pages():
                 ("How we handle your request",
                  """<p>We may ask you to confirm that you own or are authorized to act for the Instagram account. Once verified, we’ll remove the affected integration’s access and delete associated data we hold for that service, such as stored reporting data or any supplied publishing content and results. For a full disconnection, we’ll also remove stored connection details and access credentials for the account. We’ll follow up by email about the request.</p>"""),
                 ("Revoke access in Meta",
-                 """<p>You can also remove loveiko-metrics in the app or business integration settings for the Meta account that granted access. Revoking access stops future use of that authorization. Email us as well if you want us to delete data already stored by Loveiko Labs.</p>"""),
+                 """<p>You can also remove CreatorDesk in the app or business integration settings for the Meta account that granted access. Revoking access stops future use of that authorization. Email us as well if you want us to delete data already stored by Loveiko Labs.</p>"""),
                 ("Posts already on Instagram",
                  f"""<p>Posts already published remain on Instagram until you remove them there. Use the Instagram account’s controls to delete a post. For details about data the integration handles, see the <a href="{privacy}">Instagram privacy policy</a>.</p>"""),
             ],

@@ -324,7 +324,7 @@ See your daily reach and recent Reels in one place. This preview is for professi
 
 ## Before you sign in
 
-Use the test link shared by Loveiko Labs only if you manage the invited Creator or Business account. Choose Instagram in the Meta sign-in window, select your business portfolio and share only the invited profile. Our app appears as loveiko-metrics. Check the account and permissions before you continue. If the account is wrong, cancel and start again.
+Use the test link shared by Loveiko Labs only if you manage the invited Creator or Business account. Choose Instagram in the Meta sign-in window, select your business portfolio and share only the invited profile. Our app appears as CreatorDesk. Check the account and permissions before you continue. If the account is wrong, cancel and start again.
 
 ## Why we ask for publishing access
 
@@ -344,7 +344,7 @@ CreatorDesk   /   Instagram
 
 # Privacy policy
 
-Loveiko Labs operates CreatorDesk and the Meta app loveiko-metrics. This policy covers the sign-in test and our separate Instagram services.
+Loveiko Labs operates CreatorDesk and its Meta integration. This policy covers the sign-in test and our separate Instagram services.
 
 Last updated January 1, 2027
 
@@ -390,7 +390,7 @@ CreatorDesk   /   Instagram
 
 # Data deletion
 
-You can request deletion after a CreatorDesk test or for an ongoing Instagram service. Look for loveiko-metrics when managing our app’s permissions in Meta.
+You can request deletion after a CreatorDesk test or for an ongoing Instagram service. Look for CreatorDesk when managing our app’s permissions in Meta.
 
 Last updated January 1, 2027
 
@@ -408,7 +408,7 @@ We may ask you to confirm that you own or are authorized to act for the Instagra
 
 ## Revoke access in Meta
 
-You can also remove loveiko-metrics in the app or business integration settings for the Meta account that granted access. Revoking access stops future use of that authorization. Email us as well if you want us to delete data already stored by Loveiko Labs.
+You can also remove CreatorDesk in the app or business integration settings for the Meta account that granted access. Revoking access stops future use of that authorization. Email us as well if you want us to delete data already stored by Loveiko Labs.
 
 ## Posts already on Instagram
 
