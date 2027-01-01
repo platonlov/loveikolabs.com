@@ -646,7 +646,7 @@ def build_instagram_privacy_pages():
             [
                 ("CreatorDesk sign-in test",
                  """<p>When you authorize the test, our server exchanges a code from Meta for an access token. It checks the granted permissions and business ID, then reads IDs and usernames for accounts shared through Meta to find the invited username. For the matching account, it checks publishing quota usage and requests daily reach for seven days. It reads the type, link and timestamp of up to 25 recent media items to find up to three Reels. The test does not save the token for later use.</p>
-    <p>We use temporary cookies to match the sign-in response to your browser (up to ten minutes) and display the result (up to five minutes). The result can include quota usage, daily reach, Reel dates and links. Choose “Очистить результат” (Clear result) to clear it sooner. Closing the page does not revoke permission in Meta.</p>"""),
+    <p>We use temporary cookies to match the sign-in response to your browser (up to ten minutes) and display the result (up to five minutes). The result can include quota usage, daily reach, Reel dates and links. Choose “Clear results” to clear it sooner. Closing the page does not revoke permission in Meta.</p>"""),
                 ("Reporting",
                  """<p>Our existing reporting integration reads profile and media information and insights for an authorized account. We use account identifiers and usernames to identify the account, and media identifiers and metrics to prepare reports about its Instagram performance.</p>"""),
                 ("Single Reel test",
@@ -675,9 +675,9 @@ def build_instagram_privacy_pages():
                 ("Send a deletion request",
                  f"""<p>Email {contact} with the subject “Instagram data deletion request.” Include your Instagram @handle, the affected service (CreatorDesk test, reporting, Reels publishing or all services), and whether you want to disconnect the whole account. Leave out passwords, access tokens and login codes.</p>"""),
                 ("If you only tried CreatorDesk",
-                 """<p>Include the approximate test date so we can check for related records. Choose “Очистить результат” (Clear result) on the results page or let the result cookie expire after five minutes. The test does not save a reusable token or create a client connection. You can still request removal of any related information we hold, including support correspondence.</p>"""),
+                 """<p>Include the approximate test date so we can check for related records. Choose “Clear results” on the results page or let the result cookie expire after five minutes. The test does not save a reusable token or create a client connection. You can still request removal of any related information we hold, including support correspondence.</p>"""),
                 ("If you used the separate publishing test",
-                 """<p>Choose “Выйти” (Sign out) to end the session, or let it expire after 15 minutes. Mention the Reel test in your request so we can identify the duplicate prevention record and media ID. To remove a public Reel, delete it directly in Instagram.</p>"""),
+                 """<p>Choose “Sign out” to end the session, or let it expire after 15 minutes. Mention the Reel test in your request so we can identify the duplicate prevention record and media ID. To remove a public Reel, delete it directly in Instagram.</p>"""),
                 ("How we handle your request",
                  """<p>We may ask you to confirm that you own or are authorized to act for the Instagram account. Once verified, we’ll remove the affected integration’s access and delete associated data we hold for that service, such as stored reporting data or any supplied publishing content and results. For a full disconnection, we’ll also remove stored connection details and access credentials for the account. We’ll follow up by email about the request.</p>"""),
                 ("Revoke access in Meta",
