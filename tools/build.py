@@ -5,7 +5,7 @@
   python3 tools/build.py --refresh  # also pull ratings + screenshots from the iTunes lookup API
 
 Generated:  /, /health/, /pregnancy-baby/, /resale/, /home-style/, /mind-faith/, /work-documents/, /mornings-routine/, /apps/, /guides/,
-            /about/, /editorial-policy/, sitemap.xml, llms.txt (app list section)
+            /about/, /editorial-policy/, /services/instagram/ and subpages, sitemap.xml, llms.txt (app list section)
 Patched in place (content untouched): /apps/<slug>/ and /best-*/ — nav, footer,
             breadcrumb + BreadcrumbList, hub accent, scripts, App Store ratings.
 """
@@ -13,6 +13,7 @@ import datetime, html, json, re, sys, urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
+import creatordesk as cd  # noqa: E402
 from site_data import HUBS, APPS, HERO_POSTERS, SITE  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -153,10 +154,20 @@ def ld(obj):
     return '<script type="application/ld+json">\n' + json.dumps(obj, indent=1, ensure_ascii=False) + "\n</script>"
 
 
-def page(path, title, desc, body, schema=(), theme="", active=None, og_title=None, stylesheet=None, footer_links=""):
+def page(path, title, desc, body, schema=(), theme="", active=None, og_title=None):
     url = SITE + path
-    creator = path.startswith("/services/instagram/")
-    og = SITE + ("/icons/creatordesk-512.png" if creator else "/icons/og-image.jpg?v=4")
+    creator = path.startswith(cd.HOME)
+    extra_css = ""
+    fonts = FONTS
+    if creator:
+        fonts = f'<link rel="preload" href="{cd.HOME}fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>'
+        extra_css = f'<link rel="stylesheet" href="{cd.HOME}service.css?v=4">\n'
+        if path != cd.HOME:
+            extra_css += f'<link rel="stylesheet" href="{cd.PREVIEW}desk.css?v=3">\n'
+    square_card = creator and path != cd.HOME
+    og = SITE + ("/icons/creatordesk-512.png" if square_card else "/icons/og-image.jpg?v=4")
+    if path == cd.HOME:
+        og = SITE + cd.HOME + "share.jpg"
     favicon = ('<link rel="icon" href="/icons/creatordesk-32.png" sizes="32x32" type="image/png">\n'
                '<link rel="apple-touch-icon" href="/icons/creatordesk-180.png">') if creator else FAVICON
     verification = '<meta name="facebook-domain-verification" content="qjdf0tlj8b4ny7yfq4m07yoebfhked" />\n' if path == "/" else ""
@@ -175,23 +186,23 @@ def page(path, title, desc, body, schema=(), theme="", active=None, og_title=Non
 <meta property="og:title" content="{e(og_title or title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:image" content="{og}">
-<meta property="og:image:width" content="{512 if creator else 1200}">
-<meta property="og:image:height" content="{512 if creator else 630}">
-<meta name="twitter:card" content="{'summary' if creator else 'summary_large_image'}">
+<meta property="og:image:width" content="{512 if square_card else 1200}">
+<meta property="og:image:height" content="{512 if square_card else 630}">
+<meta name="twitter:card" content="{'summary' if square_card else 'summary_large_image'}">
 <meta name="twitter:title" content="{e(og_title or title)}">
 <meta name="twitter:description" content="{e(desc)}">
 <meta name="twitter:image" content="{og}">
 {favicon}
-{FONTS}
+{fonts}
 <link rel="stylesheet" href="/styles.css?v={ASSET_V}">
-{f'<link rel="stylesheet" href="{stylesheet}">' if stylesheet else ''}{chr(10).join(ld(s) for s in schema)}
+{extra_css}{chr(10).join(ld(s) for s in schema)}
 </head>
 <body class="{theme}">
-{nav(active)}
+{cd.header(path) if creator else nav(active)}
 <main id="main">
 {body}
 </main>
-{footer(footer_links)}
+{cd.footer(TODAY.year) if creator else footer()}
 <script src="/site.js?v={ASSET_V}" defer></script>
 </body>
 </html>
@@ -609,87 +620,24 @@ def build_about():
          body, schema, active="about")
 
 
-INSTAGRAM_DATA_LINKS = """<div>
-      <strong>CreatorDesk</strong>
-      <ul>
-        <li><a href="/services/instagram/creatordesk/">Private preview</a></li>
-        <li><a href="/services/instagram/privacy/">Instagram privacy policy</a></li>
-        <li><a href="/services/instagram/data-deletion/">Instagram data deletion instructions</a></li>
-      </ul>
-    </div>"""
-
-
-CREATORDESK_MARK = '<img src="/icons/creatordesk-180.png" alt="" width="48" height="48">'
-
-
 def build_instagram():
-    path = "/services/instagram/"
+    path = cd.HOME
     trail = [("Loveiko Labs", "/"), ("CreatorDesk", path)]
     desc = "CreatorDesk is the Instagram management service from Loveiko Labs. We set up your profile, design Reel covers and publish your videos on an agreed schedule."
-    body = f'''<div class="ll-wrap creator">
-  {crumbs_html(trail)}
-  <section class="creator-hero" aria-labelledby="creator-title">
-    <img class="creator-landscape" src="/services/instagram/tre-cime.jpg" alt="" width="960" height="640" fetchpriority="high">
-    <div class="creator-intro">
-      <div class="creator-brand">{CREATORDESK_MARK}<span>Instagram management for creators</span></div>
-      <h1 id="creator-title">Creator<em>Desk</em></h1>
-      <p>You make the videos. We design your profile and publish your Reels on schedule.</p>
-      <a class="ll-btn" href="#services">Explore the services</a>
-    </div>
-    <figure class="creator-sample">
-      <div class="creator-cover">
-        <img src="/services/instagram/tre-cime.jpg" alt="Horses grazing beneath the peaks of Tre Cime in the Dolomites" width="960" height="640" fetchpriority="high">
-        <div class="creator-cover-type" aria-hidden="true"><span>Field notes</span><b>In the<br>Dolomites</b></div>
-      </div>
-      <figcaption>Example Reel cover <span>9:16</span></figcaption>
-    </figure>
-  </section>
-  <section class="creator-services" id="services">
-    <div><h2>What we handle</h2><p>Starting from scratch or handing over an existing account? We can pick up at either point.</p></div>
-    <dl>
-      <div><dt>Account setup</dt><dd>We create your Instagram account with you or review the one you already use. You keep ownership of your profile.</dd></div>
-      <div><dt>Profile design</dt><dd>We write your bio, arrange your links and choose a profile image. Highlight covers and Reel covers give your page a consistent look.</dd></div>
-      <div><dt>Reels publishing</dt><dd>You share your clips. We prepare captions and covers, agree on a posting schedule with you and publish each Reel to your account.</dd></div>
-    </dl>
-  </section>
-  <section class="creator-start">
-    <h2>Working with the studio</h2>
-    <p>We’re the iOS team behind <a href="/apps/">Loveiko Labs apps</a>. We already manage Instagram accounts for creators. To plan the work, we start with your profile, the videos you have ready and how often you want to post.</p>
-    <p>Testing an Instagram connection with our team? <a href="/services/instagram/creatordesk/">See how CreatorDesk checks your account</a> before you sign in.</p>
-  </section>
-  <small class="creator-credit">Cover photograph by <a href="https://commons.wikimedia.org/wiki/File:Parco_Naturale_Tre_Cime_horses_3.jpg">kallerna</a>, cropped. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</small>
-</div>'''
     service = {"@context": "https://schema.org", "@type": "Service", "name": "CreatorDesk",
                "serviceType": "Instagram management for creators", "image": SITE + "/icons/creatordesk-512.png",
                "url": SITE + path, "description": desc, "provider": {"@id": SITE + "/#organization"}}
-    page(path, "CreatorDesk — Instagram Management for Creators | Loveiko Labs", desc, body, [ORG, crumbs_ld(trail), service],
-         active="services", stylesheet="/services/instagram/service.css?v=3", footer_links=INSTAGRAM_DATA_LINKS)
+    page(path, "CreatorDesk — Instagram Management for Creators | Loveiko Labs", desc, cd.landing(),
+         [ORG, crumbs_ld(trail), service])
+    page(cd.PREVIEW, "CreatorDesk private preview | Loveiko Labs",
+         "Check Instagram reach, recent Reels and publishing quota for an invited professional account with CreatorDesk by Loveiko Labs.",
+         cd.preview(), [crumbs_ld(trail + [("Private preview", cd.PREVIEW)])])
 
 
 def build_instagram_privacy_pages():
-    service = "/services/instagram/"
-    privacy = service + "privacy/"
-    deletion = service + "data-deletion/"
-    contact = '<a href="mailto:platon@loveikolabs.com">platon@loveikolabs.com</a>'
-    product = service + "creatordesk/"
+    privacy, deletion, product = cd.PRIVACY, cd.DELETION, cd.PREVIEW
+    contact = f'<a href="mailto:{cd.EMAIL}">{cd.EMAIL}</a>'
     pages = [
-        (
-            product,
-            "CreatorDesk private preview",
-            "Check Instagram reach, recent Reels and publishing quota for an invited professional account with CreatorDesk by Loveiko Labs.",
-            "See your daily reach and recent Reels in one place. This preview is for professional Instagram accounts invited by Loveiko Labs.",
-            [
-                ("Before you sign in",
-                 """<p>Use the test link shared by Loveiko Labs only if you manage the invited Creator or Business account. Choose Instagram in the Meta sign-in window, select your business portfolio and share only the invited profile. Our app appears as <strong>CreatorDesk</strong>. Check the account and permissions before you continue. If the account is wrong, cancel and start again.</p>"""),
-                ("Why we ask for publishing access",
-                 """<p>CreatorDesk checks your username, the permissions you granted and how much of the account’s publishing quota has been used. The publishing permission would let the app submit Reels. The preview only reads data. It does not upload videos, publish posts or send messages.</p>"""),
-                ("A separate publishing test",
-                 """<p>Only the invited test account can open the publishing controls. The operator reviews one fixed video, its caption and the destination, sends it to Meta for processing, then confirms a single public Reel. Signing in alone does not publish anything.</p>"""),
-                ("After the check",
-                 f"""<p>Check your username, daily reach for the last seven days and up to three recent Reels. A new account may have no results yet. Open a Reel to view it on Instagram. If the check fails, confirm that you selected only the invited account. For help, email {contact} without passwords, login codes or access tokens.</p>
-    <p>The test does not connect your profile to a client project. You can revoke access in Meta. Read our <a href="{privacy}">privacy policy</a> or <a href="{deletion}">request data deletion</a>.</p>"""),
-            ],
-        ),
         (
             privacy,
             "CreatorDesk and Instagram privacy policy",
@@ -740,24 +688,18 @@ def build_instagram_privacy_pages():
         ),
     ]
     for path, title, desc, intro, sections in pages:
-        trail = [("Loveiko Labs", "/"), ("CreatorDesk", service), ("Private preview" if path == product else title, path)]
-        links = [(product, "Private preview"), (privacy, "Privacy policy"), (deletion, "Data deletion")]
-        tabs = "".join(f'<a href="{href}"' + (' aria-current="page"' if path == href else '') + f'>{label}</a>' for href, label in links)
-        heading = "Creator<em>Desk</em>" if path == product else ("Privacy policy" if path == privacy else "Data deletion")
-        marker = "Instagram &nbsp; / &nbsp; Private preview" if path == product else "CreatorDesk &nbsp; / &nbsp; Instagram"
-        extra = ('<a class="cd-start" href="https://app.sergeiloveiko.ru/auth/meta/review">Open preview <span aria-hidden="true">↗</span></a>' if path == product else '<p class="ll-updated">Last updated January 1, 2027</p>')
-        body = f'''<div class="ll-wrap cd-page">
-  {crumbs_html(trail)}
-  <nav class="cd-links" aria-label="CreatorDesk">{tabs}</nav>
-  <section class="ll-hub-hero">
-    <div class="cd-brand">{CREATORDESK_MARK}{marker}</div>
+        trail = [("Loveiko Labs", "/"), ("CreatorDesk", cd.HOME), (title, path)]
+        heading = "Privacy policy" if path == privacy else "Data deletion"
+        body = f'''<div class="cd-wrap cd-policy">
+  {cd.resources(path)}
+  <section class="cd-policy-title">
     <h1>{heading}</h1>
-    <div class="ll-prose"><p>{intro}</p></div>
-    {extra}
+    <p>{intro}</p>
+    <p class="cd-date">Last updated January 1, 2027</p>
   </section>
   {"".join(f'<section class="cd-section"><h2>{label}</h2><div>{content}</div></section>' for label, content in sections)}
 </div>'''
-        page(path, f"{title} | Loveiko Labs", desc, body, [crumbs_ld(trail)], stylesheet=product+"desk.css?v=2", footer_links=INSTAGRAM_DATA_LINKS)
+        page(path, f"{title} | Loveiko Labs", desc, body, [crumbs_ld(trail)])
 
 
 def build_editorial():

@@ -291,62 +291,107 @@ URL: https://loveikolabs.com/services/instagram/
 
 Instagram management for creators
 
-# CreatorDesk
+# You create.
+We publish.
 
-You make the videos. We design your profile and publish your Reels on schedule.
- Explore the services
+Send us your videos. We design your profile, write captions and publish your Reels on a schedule you approve.
 
-## What we handle
-Starting from scratch or handing over an existing account? We can pick up at either point.
+ Get in touch
+ Explore services
 
-Account setupWe create your Instagram account with you or review the one you already use. You keep ownership of your profile.
+## Account setup
 
-Profile designWe write your bio, arrange your links and choose a profile image. Highlight covers and Reel covers give your page a consistent look.
+We set up a new Instagram account with you or review your existing one. You keep ownership.
 
-Reels publishingYou share your clips. We prepare captions and covers, agree on a posting schedule with you and publish each Reel to your account.
+## Profile design
 
-## Working with the studio
+We write your bio, organize your links and design matching covers for your Highlights and Reels.
 
-We’re the iOS team behind Loveiko Labs apps. We already manage Instagram accounts for creators. To plan the work, we start with your profile, the videos you have ready and how often you want to post.
+## Reels publishing
 
-Testing an Instagram connection with our team? See how CreatorDesk checks your account before you sign in.
+We write the caption, pair it with your video and cover, then publish each Reel at the agreed time.
 
- Cover photograph by kallerna, cropped. CC BY-SA 4.0.
+## How it works
+
+### Share your profile
+Tell us what you make, which videos you have ready and how often you’d like to post.
+
+### Plan the week together
+We put your clips in order, prepare the covers and captions, and agree on a posting schedule with you.
+
+### Leave the posting to us
+We publish each Reel to your Instagram account while you work on the next video.
+
+## Common questions
+
+Who runs CreatorDesk?
+
+CreatorDesk is the Instagram management service from Loveiko Labs. The team behind our iPhone apps also manages Instagram accounts for creators.
+
+Can I keep my current account?
+
+Yes. We can work with your existing handle, profile photo and links. If you’re starting fresh, we’ll set up the account with you and help choose a profile photo.
+
+Do I need to post every day?
+
+You choose the pace with us. We build the schedule around the clips you have ready and how often you want to publish.
+
+What is the private preview?
+
+We invite professional Instagram accounts to check their connection and view recent Reels, reach and publishing quota. Signing in doesn’t publish anything or start a client project.
+
+## Let’s plan your Reels.
+
+Email us your Instagram handle and tell us what you’d like to post.
+
+ Contact us
 
 ---
 
 URL: https://loveikolabs.com/services/instagram/creatordesk/
 
-Instagram   /   Private preview
+Instagram account check
 
-# CreatorDesk
+# Private preview
 
-See your daily reach and recent Reels in one place. This preview is for professional Instagram accounts invited by Loveiko Labs.
- Open preview ↗
+Check your Instagram insights with CreatorDesk. This preview is for Creator and Business accounts invited by Loveiko Labs.
+ Open preview
+
+Signing in doesn’t publish anything.
+
+## What you’ll see
+
+Daily reach Accounts reached each day for the last seven days.
+
+Recent Reels Links to up to three of your latest Reels on Instagram.
+
+Publishing quota How much of your account’s publishing limit you’ve used.
 
 ## Before you sign in
 
-Use the test link shared by Loveiko Labs only if you manage the invited Creator or Business account. Choose Instagram in the Meta sign-in window, select your business portfolio and share only the invited profile. Our app appears as CreatorDesk. Check the account and permissions before you continue. If the account is wrong, cancel and start again.
+- Use the test link from Loveiko Labs only if you manage the invited account. The preview opens in Russian on app.sergeiloveiko.ru.
+
+- Choose “Продолжить через Instagram” (Continue with Instagram). In the Meta window, choose Instagram, select your business portfolio and share only the invited profile.
+
+- Look for CreatorDesk and check the account and permissions. If the account is wrong, cancel and start again.
 
 ## Why we ask for publishing access
 
-CreatorDesk checks your username, the permissions you granted and how much of the account’s publishing quota has been used. The publishing permission would let the app submit Reels. The preview only reads data. It does not upload videos, publish posts or send messages.
+CreatorDesk checks your username, the permissions you granted and your publishing quota. The publishing permission would let the app submit Reels. This preview only reads data. It does not upload videos, publish posts or send messages.
 
 ## A separate publishing test
 
-Only the invited test account can open the publishing controls. The operator reviews one fixed video, its caption and the destination, sends it to Meta for processing, then confirms a single public Reel. Signing in alone does not publish anything.
+Only the invited test account can open the publishing controls. The operator reviews one fixed video, its caption and the destination, sends it to Meta for processing, then confirms a single public Reel.
 
 ## After the check
 
-Check your username, daily reach for the last seven days and up to three recent Reels. A new account may have no results yet. Open a Reel to view it on Instagram. If the check fails, confirm that you selected only the invited account. For help, email platon@loveikolabs.com without passwords, login codes or access tokens.
+Check your username and results. A new account may have no results yet. If the check fails, confirm that you selected only the invited account. For help, email platon@loveikolabs.com without passwords, login codes or access tokens.
 
 The test does not connect your profile to a client project. You can revoke access in Meta. Read our privacy policy or request data deletion.
 
 ---
 
 URL: https://loveikolabs.com/services/instagram/privacy/
-
-CreatorDesk   /   Instagram
 
 # Privacy policy
 
@@ -397,8 +442,6 @@ Email platon@loveikolabs.com with privacy questions or follow our Instagram data
 ---
 
 URL: https://loveikolabs.com/services/instagram/data-deletion/
-
-CreatorDesk   /   Instagram
 
 # Data deletion
 

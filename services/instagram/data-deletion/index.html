@@ -24,11 +24,11 @@
 <meta name="twitter:image" content="https://loveikolabs.com/icons/creatordesk-512.png">
 <link rel="icon" href="/icons/creatordesk-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/icons/creatordesk-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Fraunces:ital,opsz,wght@1,9..144,600&display=swap" rel="stylesheet">
+<link rel="preload" href="/services/instagram/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css?v=10">
-<link rel="stylesheet" href="/services/instagram/creatordesk/desk.css?v=2"><script type="application/ld+json">
+<link rel="stylesheet" href="/services/instagram/service.css?v=4">
+<link rel="stylesheet" href="/services/instagram/creatordesk/desk.css?v=3">
+<script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@type": "BreadcrumbList",
@@ -57,57 +57,42 @@
 </head>
 <body class="">
 <a class="ll-skip" href="#main">Skip to content</a>
-<header class="ll-nav">
-  <div class="ll-nav__inner">
-    <a class="ll-logo" href="/" aria-label="Loveiko Labs home"><img class="ll-logo__mark" src="/icons/logo-96.png" width="30" height="30" alt=""><span class="ll-logo__text">Loveiko <span>Labs</span></span></a>
+<header class="ll-nav cd-header">
+  <div class="cd-wrap cd-bar">
+    <div class="cd-brand"><a class="cd-logo" href="/services/instagram/" aria-label="CreatorDesk home">
+      <img src="/icons/creatordesk-180.png" alt="" width="38" height="38">CreatorDesk</a><a class="cd-by" href="/">by Loveiko Labs</a></div>
+    <a class="cd-access" href="/services/instagram/creatordesk/"><svg class="cd-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 15v1.5"/></svg>Private preview</a>
     <button class="ll-nav__toggle" type="button" aria-expanded="false" aria-controls="ll-menu" aria-label="Open menu"><span></span><span></span><span></span></button>
-    <div class="ll-nav__menu" id="ll-menu">
-      <ul class="ll-nav__links"><li class="ll-drop"><button class="ll-drop__btn" type="button" aria-expanded="false" aria-controls="ll-cats">Categories<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="ll-drop__panel" id="ll-cats"><p class="ll-drop__label">Categories</p><a class="t-health" href="/health/"><i></i><span>Health</span><small>7</small></a><a class="t-baby" href="/pregnancy-baby/"><i></i><span>Pregnancy &amp; Baby</span><small>2</small></a><a class="t-resale" href="/resale/"><i></i><span>Resale</span><small>4</small></a><a class="t-home" href="/home-style/"><i></i><span>Home &amp; Style</span><small>3</small></a><a class="t-mind" href="/mind-faith/"><i></i><span>Mind &amp; Faith</span><small>3</small></a><a class="t-work" href="/work-documents/"><i></i><span>Work &amp; Documents</span><small>1</small></a><a class="t-morning" href="/mornings-routine/"><i></i><span>Mornings &amp; Routine</span><small>1</small></a></div></li><li><a href="/guides/">Guides</a></li><li><a href="/services/instagram/">CreatorDesk</a></li><li><a href="/about/">About</a></li></ul>
-      <a class="ll-nav__cta" href="/apps/">All 21 apps</a>
-    </div>
+    <nav class="ll-nav__menu" id="ll-menu" aria-label="CreatorDesk">
+      <a href="/services/instagram/#services">Services</a>
+      <a href="/services/instagram/#process">How it works</a>
+      <a href="/services/instagram/#faq">FAQ</a>
+      <a href="/services/instagram/#contact">Contact</a>
+    </nav>
   </div>
 </header>
 <main id="main">
-<div class="ll-wrap cd-page">
-  <nav class="ll-breadcrumb" aria-label="Breadcrumb"><a href="/">Loveiko Labs</a><span>/</span><a href="/services/instagram/">CreatorDesk</a><span>/</span>CreatorDesk and Instagram data deletion</nav>
-  <nav class="cd-links" aria-label="CreatorDesk"><a href="/services/instagram/creatordesk/">Private preview</a><a href="/services/instagram/privacy/">Privacy policy</a><a href="/services/instagram/data-deletion/" aria-current="page">Data deletion</a></nav>
-  <section class="ll-hub-hero">
-    <div class="cd-brand"><img src="/icons/creatordesk-180.png" alt="" width="48" height="48">CreatorDesk &nbsp; / &nbsp; Instagram</div>
+<div class="cd-wrap cd-policy">
+  <nav class="cd-links" aria-label="Account and privacy"><a href="/services/instagram/creatordesk/">Private preview</a><a href="/services/instagram/privacy/">Privacy policy</a><a href="/services/instagram/data-deletion/" aria-current="page">Data deletion</a></nav>
+  <section class="cd-policy-title">
     <h1>Data deletion</h1>
-    <div class="ll-prose"><p>You can request deletion after a CreatorDesk test or for an ongoing Instagram service. Look for CreatorDesk when managing our app’s permissions in Meta.</p></div>
-    <p class="ll-updated">Last updated January 1, 2027</p>
+    <p>You can request deletion after a CreatorDesk test or for an ongoing Instagram service. Look for CreatorDesk when managing our app’s permissions in Meta.</p>
+    <p class="cd-date">Last updated January 1, 2027</p>
   </section>
   <section class="cd-section"><h2>Send a deletion request</h2><div><p>Email <a href="mailto:platon@loveikolabs.com">platon@loveikolabs.com</a> with the subject “Instagram data deletion request.” Include your Instagram @handle, the affected service (CreatorDesk test, reporting, Reels publishing or all services), and whether you want to disconnect the whole account. Leave out passwords, access tokens and login codes.</p></div></section><section class="cd-section"><h2>If you only tried CreatorDesk</h2><div><p>Include the approximate test date so we can check for related records. Choose “Очистить результат” (Clear result) on the results page or let the result cookie expire after five minutes. The test does not save a reusable token or create a client connection. You can still request removal of any related information we hold, including support correspondence.</p></div></section><section class="cd-section"><h2>If you used the separate publishing test</h2><div><p>Choose “Выйти” (Sign out) to end the session, or let it expire after 15 minutes. Mention the Reel test in your request so we can identify the duplicate prevention record and media ID. To remove a public Reel, delete it directly in Instagram.</p></div></section><section class="cd-section"><h2>How we handle your request</h2><div><p>We may ask you to confirm that you own or are authorized to act for the Instagram account. Once verified, we’ll remove the affected integration’s access and delete associated data we hold for that service, such as stored reporting data or any supplied publishing content and results. For a full disconnection, we’ll also remove stored connection details and access credentials for the account. We’ll follow up by email about the request.</p></div></section><section class="cd-section"><h2>Revoke access in Meta</h2><div><p>You can also remove CreatorDesk in the app or business integration settings for the Meta account that granted access. Revoking access stops future use of that authorization. Email us as well if you want us to delete data already stored by Loveiko Labs.</p></div></section><section class="cd-section"><h2>Posts already on Instagram</h2><div><p>Posts already published remain on Instagram until you remove them there. Use the Instagram account’s controls to delete a post. For details about data the integration handles, see the <a href="/services/instagram/privacy/">Instagram privacy policy</a>.</p></div></section>
 </div>
 </main>
-<footer class="ll-footer">
-  <div class="ll-footer__grid">
-    <div class="ll-footer__about">
-      <a class="ll-logo" href="/" aria-label="Loveiko Labs home"><img class="ll-logo__mark" src="/icons/logo-96.png" width="30" height="30" alt=""><span class="ll-logo__text ll-footer__brand">Loveiko <span>Labs</span></span></a>
-      <p>Focused iPhone apps, each built to solve one problem.</p>
-    </div>
-    <div><strong>Categories</strong><ul><li><a href="/health/">Health</a></li><li><a href="/pregnancy-baby/">Pregnancy &amp; Baby</a></li><li><a href="/resale/">Resale &amp; Valuation</a></li><li><a href="/home-style/">Home &amp; Style</a></li><li><a href="/mind-faith/">Mind &amp; Faith</a></li><li><a href="/work-documents/">Work &amp; Documents</a></li><li><a href="/mornings-routine/">Mornings &amp; Routine</a></li></ul></div>
-    <div>
-      <strong>CreatorDesk</strong>
-      <ul>
-        <li><a href="/services/instagram/creatordesk/">Private preview</a></li>
-        <li><a href="/services/instagram/privacy/">Instagram privacy policy</a></li>
-        <li><a href="/services/instagram/data-deletion/">Instagram data deletion instructions</a></li>
-      </ul>
-    </div>
-    <div>
-      <strong>Studio</strong>
-      <ul>
-        <li><a href="/apps/">All apps</a></li>
-        <li><a href="/guides/">Buyer's guides</a></li>
-        <li><a href="/services/instagram/">CreatorDesk</a></li>
-        <li><a href="/about/">About</a></li>
-        <li><a href="/editorial-policy/">Editorial policy</a></li>
-        <li><a href="https://apps.apple.com/us/developer/id1478618306" rel="noopener">App Store ↗</a></li>
-      </ul>
-    </div>
+<footer class="cd-footer">
+  <div class="cd-wrap">
+    <a class="cd-logo" href="/services/instagram/" aria-label="CreatorDesk home">
+      <img src="/icons/creatordesk-180.png" alt="" width="38" height="38">CreatorDesk</a>
+    <nav aria-label="CreatorDesk resources">
+      <a href="/services/instagram/creatordesk/">Private preview</a>
+      <a href="/services/instagram/privacy/">Privacy policy</a>
+      <a href="/services/instagram/data-deletion/">Data deletion</a>
+    </nav>
+    <a href="/">© 2027 Loveiko Labs</a>
   </div>
-  <div class="ll-footer__legal"><p>App Store and iPhone are trademarks of Apple Inc. Brand names are used for identification only.</p><p>© 2027 Loveiko Labs</p></div>
 </footer>
 <script src="/site.js?v=10" defer></script>
 </body>
