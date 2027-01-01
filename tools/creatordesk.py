@@ -207,7 +207,7 @@ def preview():
       <ul>
         <li>{icon("reach")}<div><strong>Daily reach</strong> Accounts reached each day for the last seven days.</div></li>
         <li>{icon("reel")}<div><strong>Recent Reels</strong> Links to up to three of your latest Reels on Instagram.</div></li>
-        <li>{icon("quota")}<div><strong>Publishing quota</strong> How much of your account’s publishing limit you’ve used.</div></li>
+        <li>{icon("quota")}<div><strong>Publishing activity</strong> How many posts you published through the API in the last 24 hours.</div></li>
       </ul>
       <nav aria-label="Your data">
         <a href="{PRIVACY}">Privacy policy</a>
@@ -218,8 +218,8 @@ def preview():
   <section class="cd-section">
     <h2>Before you sign in</h2>
     <ol>
-      <li>Use the test link from Loveiko Labs only if you manage the invited account. The preview opens in Russian on <strong>app.sergeiloveiko.ru</strong>.</li>
-      <li>Choose “<span lang="ru">Продолжить через Instagram</span>” (Continue with Instagram). In the Meta window, choose Instagram, select your business portfolio and share only the invited profile.</li>
+      <li>If you manage the invited account, choose <strong>Open preview</strong>. You’ll see the Instagram insights page on <strong>app.sergeiloveiko.ru</strong>.</li>
+      <li>Select <strong>Continue via Instagram</strong>. In Meta, choose Instagram, select your business portfolio and share only the invited profile.</li>
       <li>Look for <strong>CreatorDesk</strong> and check the account and permissions. If the account is wrong, cancel and start again.</li>
     </ol>
   </section>
@@ -229,7 +229,7 @@ def preview():
   </section>
   <section class="cd-section">
     <h2>A separate publishing test</h2>
-    <p>Only the invited test account can open the publishing controls. The operator reviews one fixed video, its caption and the destination, sends it to Meta for processing, then confirms a single public Reel.</p>
+    <p>Publishing requires a separate invitation. You can preview the video, check the caption and account, and select <strong>Prepare</strong>. The Reel only goes public if you check the confirmation box and select <strong>Publish one Reel</strong>.</p>
   </section>
   <section class="cd-section">
     <h2>After the check</h2>
