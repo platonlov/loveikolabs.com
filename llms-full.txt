@@ -330,6 +330,10 @@ Use the test link shared by Loveiko Labs only if you manage the invited Creator 
 
 CreatorDesk checks your username, the permissions you granted and how much of the account’s publishing quota has been used. The publishing permission would let the app submit Reels. The preview only reads data. It does not upload videos, publish posts or send messages.
 
+## A separate publishing test
+
+Only the invited test account can open the publishing controls. The operator reviews one fixed video, its caption and the destination, sends it to Meta for processing, then confirms a single public Reel. Signing in alone does not publish anything.
+
 ## After the check
 
 Check your username, daily reach for the last seven days and up to three recent Reels. A new account may have no results yet. Open a Reel to view it on Instagram. If the check fails, confirm that you selected only the invited account. For help, email platon@loveikolabs.com without passwords, login codes or access tokens.
@@ -357,6 +361,12 @@ We use temporary cookies to match the sign-in response to your browser (up to te
 ## Reporting
 
 Our existing reporting integration reads profile and media information and insights for an authorized account. We use account identifiers and usernames to identify the account, and media identifiers and metrics to prepare reports about its Instagram performance.
+
+## Single Reel test
+
+The separate publishing test uses the same account and insights checks. A session cookie identifies the signed-in browser. The server keeps the access token in memory for up to 15 minutes to process the requested steps. The session ends on sign-out or expiry. No client project is created.
+
+When you choose to prepare the sample, we send the video URL and caption to Meta and check its processing status. Publishing requires separate confirmation. We check the owner and link of the resulting Reel. To prevent duplicates and verify the result, we retain a one-way digest of the account ID and the published media ID while the test is enabled. These records can be included in a deletion request.
 
 ## Planned Reels publishing
 
@@ -401,6 +411,10 @@ Email platon@loveikolabs.com with the subject “Instagram data deletion request
 ## If you only tried CreatorDesk
 
 Include the approximate test date so we can check for related records. Choose “Очистить результат” (Clear result) on the results page or let the result cookie expire after five minutes. The test does not save a reusable token or create a client connection. You can still request removal of any related information we hold, including support correspondence.
+
+## If you used the separate publishing test
+
+Choose “Выйти” (Sign out) to end the session, or let it expire after 15 minutes. Mention the Reel test in your request so we can identify the duplicate prevention record and media ID. To remove a public Reel, delete it directly in Instagram.
 
 ## How we handle your request
 
