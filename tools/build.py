@@ -668,15 +668,15 @@ def build_instagram_privacy_pages():
         (
             product,
             "CreatorDesk",
-            "An invitation-only Instagram connection test by Loveiko Labs for professional accounts.",
-            "CreatorDesk is a workspace Loveiko Labs is testing with Instagram creators. The current sign-in test checks whether the selected professional account can connect for Reels publishing.",
+            "Check Instagram reach, recent Reels and publishing quota for an invited professional account with CreatorDesk by Loveiko Labs.",
+            "See your daily reach and recent Reels in one place. This preview is for professional Instagram accounts invited by Loveiko Labs.",
             [
                 ("Before you sign in",
-                 """<p>Use the test link shared by Loveiko Labs only if you manage the invited Creator or Business account. Choose Instagram in the Meta sign-in window. Our app appears as <strong>loveiko-metrics</strong>. Check the account and permissions before you continue. If the account is wrong, cancel and start again.</p>"""),
+                 """<p>Use the test link shared by Loveiko Labs only if you manage the invited Creator or Business account. Choose Instagram in the Meta sign-in window, select your business portfolio and share only the invited profile. Our app appears as <strong>loveiko-metrics</strong>. Check the account and permissions before you continue. If the account is wrong, cancel and start again.</p>"""),
                 ("Why we ask for publishing access",
-                 """<p>CreatorDesk checks your username, the permissions you granted and how much of the account’s publishing quota has been used. The publishing permission would let the app submit Reels. This test only checks access. It does not upload videos, publish posts or send messages.</p>"""),
+                 """<p>CreatorDesk checks your username, the permissions you granted and how much of the account’s publishing quota has been used. The publishing permission would let the app submit Reels. The preview only reads data. It does not upload videos, publish posts or send messages.</p>"""),
                 ("After the check",
-                 f"""<p>On success, you’ll see the verified username. If the check fails, confirm that you selected only the invited account. For help, email {contact} without passwords, login codes or access tokens.</p>
+                 f"""<p>Check your username, daily reach for the last seven days and up to three recent Reels. A new account may have no results yet. Open a Reel to view it on Instagram. If the check fails, confirm that you selected only the invited account. For help, email {contact} without passwords, login codes or access tokens.</p>
     <p>The test does not connect your profile to a client project. You can revoke access in Meta. Read our <a href="{privacy}">privacy policy</a> or <a href="{deletion}">request data deletion</a>.</p>"""),
             ],
         ),
@@ -687,8 +687,8 @@ def build_instagram_privacy_pages():
             f'Loveiko Labs operates <a href="{product}">CreatorDesk</a> and the Meta app loveiko-metrics. This policy covers the sign-in test and our separate Instagram services.',
             [
                 ("CreatorDesk sign-in test",
-                 """<p>When you authorize the test, our server exchanges a code from Meta for an access token. It checks the granted permissions and business ID, then reads IDs and usernames for accounts shared through Meta to find the invited username. It checks publishing quota usage for the matching account. The test does not save the token for later use.</p>
-    <p>We use temporary cookies to match the sign-in response to your browser (up to ten minutes) and display the result (up to five minutes). Closing the page does not revoke permission in Meta.</p>"""),
+                 """<p>When you authorize the test, our server exchanges a code from Meta for an access token. It checks the granted permissions and business ID, then reads IDs and usernames for accounts shared through Meta to find the invited username. For the matching account, it checks publishing quota usage and requests daily reach for seven days. It reads the type, link and timestamp of up to 25 recent media items to find up to three Reels. The test does not save the token for later use.</p>
+    <p>We use temporary cookies to match the sign-in response to your browser (up to ten minutes) and display the result (up to five minutes). The result can include quota usage, daily reach, Reel dates and links. Choose “Очистить результат” (Clear result) to clear it sooner. Closing the page does not revoke permission in Meta.</p>"""),
                 ("Reporting",
                  """<p>Our existing reporting integration reads profile and media information and insights for an authorized account. We use account identifiers and usernames to identify the account, and media identifiers and metrics to prepare reports about its Instagram performance.</p>"""),
                 ("Planned Reels publishing",
@@ -714,7 +714,7 @@ def build_instagram_privacy_pages():
                 ("Send a deletion request",
                  f"""<p>Email {contact} with the subject “Instagram data deletion request.” Include your Instagram @handle, the affected service (CreatorDesk test, reporting, Reels publishing or all services), and whether you want to disconnect the whole account. Leave out passwords, access tokens and login codes.</p>"""),
                 ("If you only tried CreatorDesk",
-                 """<p>Include the approximate test date so we can check for related records. The test result cookie expires after five minutes. The test does not save a reusable token or create a client connection. You can still request removal of any related information we hold, including support correspondence.</p>"""),
+                 """<p>Include the approximate test date so we can check for related records. Choose “Очистить результат” (Clear result) on the results page or let the result cookie expire after five minutes. The test does not save a reusable token or create a client connection. You can still request removal of any related information we hold, including support correspondence.</p>"""),
                 ("How we handle your request",
                  """<p>We may ask you to confirm that you own or are authorized to act for the Instagram account. Once verified, we’ll remove the affected integration’s access and delete associated data we hold for that service, such as stored reporting data or any supplied publishing content and results. For a full disconnection, we’ll also remove stored connection details and access credentials for the account. We’ll follow up by email about the request.</p>"""),
                 ("Revoke access in Meta",
@@ -726,16 +726,23 @@ def build_instagram_privacy_pages():
     ]
     for path, title, desc, intro, sections in pages:
         trail = [("Loveiko Labs", "/"), ("Creator services", service), (title, path)]
-        body = f'''<div class="ll-wrap">
+        links = [(product, "CreatorDesk"), (privacy, "Privacy policy"), (deletion, "Data deletion")]
+        tabs = "".join(f'<a href="{href}"' + (' aria-current="page"' if path == href else '') + f'>{label}</a>' for href, label in links)
+        heading = "Creator<em>Desk</em>" if path == product else ("Privacy policy" if path == privacy else "Data deletion")
+        marker = "Instagram &nbsp; / &nbsp; Private preview" if path == product else "CreatorDesk &nbsp; / &nbsp; Instagram"
+        extra = ('<a class="cd-start" href="https://app.sergeiloveiko.ru/auth/meta/review">Open preview <span aria-hidden="true">↗</span></a>' if path == product else '<p class="ll-updated">Last updated January 1, 2027</p>')
+        body = f'''<div class="ll-wrap cd-page">
   {crumbs_html(trail)}
+  <nav class="cd-links" aria-label="CreatorDesk">{tabs}</nav>
   <section class="ll-hub-hero">
-    <h1>{title}</h1>
+    <div class="cd-brand"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="10" fill="#4f46e5"/><path d="M10 9h16q2 0 2 2v14q0 2-2 2H10q-2 0-2-2V11q0-2 2-2ZM8 15h20M15 15v12" stroke="white" stroke-width="2"/></svg>{marker}</div>
+    <h1>{heading}</h1>
     <div class="ll-prose"><p>{intro}</p></div>
-    <p class="ll-updated">Last updated January 1, 2027</p>
+    {extra}
   </section>
-  {"".join(f'<section class="ll-section"><h2>{heading}</h2>{content}</section>' for heading, content in sections)}
+  {"".join(f'<section class="cd-section"><h2>{label}</h2><div>{content}</div></section>' for label, content in sections)}
 </div>'''
-        page(path, f"{title} | Loveiko Labs", desc, body, [crumbs_ld(trail)], footer_links=INSTAGRAM_DATA_LINKS)
+        page(path, f"{title} | Loveiko Labs", desc, body, [crumbs_ld(trail)], stylesheet=product+"desk.css?v=1", footer_links=INSTAGRAM_DATA_LINKS)
 
 
 def build_editorial():
