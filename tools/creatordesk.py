@@ -6,7 +6,7 @@ PRIVACY = HOME + "privacy/"
 DELETION = HOME + "data-deletion/"
 EMAIL = "platon@loveikolabs.com"
 INQUIRY_EMAIL = "valery@loveikolabs.com"
-SIGN_IN = "https://app.sergeiloveiko.ru/auth/meta/review"
+SIGN_IN = "https://creatordesk.loveikolabs.com/auth/meta/review"
 
 ICONS = {
     "lock": '<rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 15v1.5"/>',
@@ -218,7 +218,7 @@ def preview():
   <section class="cd-section">
     <h2>Before you sign in</h2>
     <ol>
-      <li>If you manage the invited account, choose <strong>Open preview</strong>. You’ll see the Instagram insights page on <strong>app.sergeiloveiko.ru</strong>.</li>
+      <li>If you manage the invited account, choose <strong>Open preview</strong>. You’ll see the Instagram insights page on <strong>creatordesk.loveikolabs.com</strong>.</li>
       <li>Select <strong>Continue via Instagram</strong>. In Meta, choose Instagram, select your business portfolio and share only the invited profile.</li>
       <li>Look for <strong>CreatorDesk</strong> and check the account and permissions. If the account is wrong, cancel and start again.</li>
     </ol>
